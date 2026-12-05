@@ -1,10 +1,11 @@
 ---
-title: Családi költségvetés készítése: havi terv, ami kitart
-description: Családi költségvetés készítése lépésről lépésre: valós bevétel, 8–10 boríték, keret az éves kiadásokra és a gyerekekre, heti rövid ellenőrzéssel.
+title: Családi költségvetés készítése: minta, sablon, lépések
+description: Családi költségvetés készítése: valós bevétel, 8–10 boríték, éves kiadások — mintával három- és négytagú családra, és egy sablonnal, amit átmásolhattok.
 date: 2026-11-13
+updated: 2026-12-05
 key: family-budget
 cluster: family-budget-app
-keywords: családi költségvetés készítése, családi költségvetés, családi költségvetés minta, havi kiadások táblázat, háztartási költségvetés, hogyan vezessük a családi kasszát, költségvetés készítése
+keywords: családi költségvetés készítése, családi költségvetés, családi költségvetés minta, családi költségvetés sablon, háromtagú család havi kiadásai, havi kiadások táblázat, háztartási költségvetés
 ---
 
 A családi költségvetés készítése így néz ki: írjátok fel, mennyi pénz érkezik valójában egy hónapban, osszátok fel 8–10 kategóriára („borítékra”), mindegyiknek legyen kerete, és a keretek összege pontosan egyezzen a bevétellel. Utána minden vásárlást rögtön rögzítsetek, és hetente egyszer nézzétek meg együtt a számokat. Az első hónap pontatlan lesz, a harmadikra a terv a családotokra szabódik.
@@ -100,6 +101,45 @@ A hónap végén vessétek össze a tervet a valósággal, és igazítsátok a k
 
 Ha párként most álltok neki először, a [borítékos költségvetés pároknak](/hu/blog/boritekos-koltsegvetes-paroknak/) cikkben arról is írunk, hogyan egyezzetek meg a borítékokban veszekedés nélkül.
 
+## Családi költségvetés minta háromtagú családra
+
+A fenti példa négy főre szól. Itt ugyanez a terv egy kisebb háztartásra — két felnőtt, egy gyerek —, havi 700 000 forint közös nettó jövedelemmel, a családi pótlékkal együtt:
+
+| Boríték | Havi keret (Ft) |
+|---|---|
+| Lakhatás és rezsi | 250 000 |
+| Élelmiszer | 170 000 |
+| Közlekedés | 50 000 |
+| Gyerekek | 45 000 |
+| Egészség | 15 000 |
+| Étterem és szórakozás | 25 000 |
+| Éves kiadások | 45 000 |
+| Megtakarítás | 50 000 |
+| Saját pénz (2 × 12 500) | 25 000 |
+| Egyéb | 25 000 |
+| **Összesen** | **700 000** |
+
+A borítékok ugyanazok, csak az összegek változnak. Kisebb jövedelemből a lakhatás nagyobb részt visz el, így kevesebb marad élelmiszerre és szórakozásra. Ne a számokat vegyétek át, hanem a felépítést, és a saját számaitokat írjátok be a bankszámlakivonatból.
+
+### Családi költségvetés sablon
+
+Másoljátok át füzetbe, táblázatba vagy egy appba. A hónap elején írjátok be a tervet, a kiadásokat menet közben, és hetente nézzétek meg, mennyi maradt.
+
+| Boríték | Terv | Elköltve | Maradt |
+|---|---|---|---|
+| Lakhatás és rezsi | | | |
+| Élelmiszer | | | |
+| Közlekedés | | | |
+| Gyerekek | | | |
+| Egészség | | | |
+| Étterem és szórakozás | | | |
+| Éves kiadások | | | |
+| Megtakarítás | | | |
+| Saját pénz | | | |
+| Egyéb | | | |
+
+A lakhatás borítékhoz érdemes a [havi fix kiadások](/hu/blog/havi-fix-kiadasok/) teljes listájával kezdeni, hogy semmi ne maradjon ki; az élelmiszerhez nézzétek meg a [havi élelmiszer-költség](/hu/blog/havi-elelmiszer-koltseg/) útmutatót. Ha inkább táblázatban dolgoznátok, a [családi költségvetés táblázat](/hu/blog/csaladi-koltsegvetes-tablazat/) cikk egyszerű felépítést mutat, a [családi költségvetés app](/hu/csaladi-koltsegvetes-app/) oldal pedig azt, hogyan működnek ugyanezek a borítékok egy közös, telefonos költségvetésben.
+
 ## Gyakori hibák a családi költségvetésben
 
 - **Nincs saját pénz.** Ha minden kávét meg kell indokolni, a költségvetés ellenőrzésnek tűnik, és az emberek csendben abbahagyják a rögzítést.
@@ -128,3 +168,11 @@ Vegyétek el egy másik borítékból, és együtt döntsétek el, melyikből. H
 ### Megoldható ingyenes appal?
 
 A Bill Tracker ingyenes csomagja egy munkaterületet, legfeljebb két embert és legfeljebb 10 borítékot tartalmaz, ez két szülőnek elég az ebben a cikkben leírt felosztáshoz. A Premium korlátlan számú embert, munkaterületet és borítékot ad.
+
+### Mennyi pénz kell egy négytagú családnak havonta?
+
+Egyetlen jó szám nincs: a lakhatás, a település és a gyerekek ellátása mindennél jobban befolyásolja ezt. Adjátok össze a saját fix kiadásaitokat, adjatok az élelmiszernek és a közlekedésnek a kivonatok alapján reális keretet, és megvan, mennyi kell a családotoknak. A cikk példái a felépítést mutatják, nem célt.
+
+### Milyen kiadások kerüljenek a családi költségvetésbe?
+
+Lakhatás és rezsi (albérlet vagy hiteltörlesztés, áram, gáz, víz, internet, telefon), élelmiszer, közlekedés, gyerekek, egészség, szórakozás, az éves kiadások havi része, megtakarítás és egy kis saját pénz minden felnőttnek. A [havi fix kiadások](/hu/blog/havi-fix-kiadasok/) listájával ellenőrizhetitek, hogy nem hiányzik-e egy rendszeres fizetés.

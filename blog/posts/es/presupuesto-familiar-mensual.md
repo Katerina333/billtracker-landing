@@ -1,10 +1,11 @@
 ---
-title: Presupuesto familiar mensual: cómo hacerlo paso a paso
-description: Cómo hacer un presupuesto familiar mensual: parte del ingreso real, elige de 8 a 10 sobres, prevé los gastos anuales y de los hijos y revísalo cada semana.
+title: Presupuesto familiar mensual: ejemplo, plantilla y pasos
+description: Cómo hacer un presupuesto familiar mensual: ingreso real, de 8 a 10 sobres y gastos anuales, con ejemplo para familias de 3 y 4 y una plantilla para copiar.
 date: 2026-11-13
+updated: 2026-12-05
 key: family-budget
 cluster: family-budget-app
-keywords: presupuesto familiar mensual, presupuesto familiar, cómo hacer un presupuesto familiar, presupuesto familiar ejemplo, presupuesto familiar ingresos y egresos, control de gastos familiar, presupuesto del hogar
+keywords: presupuesto familiar mensual, presupuesto familiar, presupuesto familiar ejemplo, plantilla de presupuesto familiar, presupuesto familiar ingresos y egresos, cómo hacer un presupuesto familiar, presupuesto del hogar
 ---
 
 Para hacer un presupuesto familiar mensual, apunta lo que tu hogar recibe de verdad cada mes, reparte ese dinero en 8 a 10 categorías ("sobres") con un límite para cada una y comprueba que los límites sumados den exactamente el ingreso. Después, anota cada compra en el momento y revisa las cifras en familia una vez por semana. El primer mes saldrá aproximado; hacia el tercero, el plan ya se ajusta a tu familia.
@@ -100,6 +101,45 @@ A fin de mes, compara lo previsto con lo real y ajusta las cantidades del mes si
 
 ¿Montas el presupuesto en pareja por primera vez? La guía del [método de sobres en pareja](/es/blog/metodo-de-sobres-en-pareja/) explica cómo ponerse de acuerdo en los sobres sin discutir.
 
+## Ejemplo de presupuesto familiar para una familia de tres
+
+El ejemplo de arriba es para cuatro personas. Aquí tienes el mismo plan para un hogar más pequeño —dos adultos y un hijo— con 2.900 € netos al mes:
+
+| Sobre | Presupuesto mensual |
+|---|---|
+| Vivienda y facturas | 1.050 € |
+| Supermercado | 550 € |
+| Transporte | 200 € |
+| Hijos | 180 € |
+| Salud | 40 € |
+| Ocio y comer fuera | 140 € |
+| Gastos anuales | 240 € |
+| Ahorro | 240 € |
+| Dinero personal (2 × 60 €) | 120 € |
+| Otros | 140 € |
+| **Total** | **2.900 €** |
+
+Los sobres son los mismos; solo cambian las cantidades. La vivienda se lleva una parte mayor de un ingreso más pequeño, así que queda menos margen para el súper y el ocio. No copies las cifras, copia la estructura y rellénala con las tuyas, sacadas de tus movimientos del banco. Si vives en otro país, el método funciona igual en pesos o en cualquier moneda.
+
+### Plantilla de presupuesto familiar para copiar
+
+Pásala a una libreta, una hoja de cálculo o una app. Al empezar el mes anota lo previsto, los gastos a medida que ocurren, y revisa cada semana cuánto queda.
+
+| Sobre | Previsto | Gastado | Queda |
+|---|---|---|---|
+| Vivienda y facturas | | | |
+| Supermercado | | | |
+| Transporte | | | |
+| Hijos | | | |
+| Salud | | | |
+| Ocio y comer fuera | | | |
+| Gastos anuales | | | |
+| Ahorro | | | |
+| Dinero personal | | | |
+| Otros | | | |
+
+Para el sobre de vivienda, empieza con una lista completa de [gastos fijos mensuales](/es/blog/gastos-fijos-mensuales/) para que no se escape nada; para el súper, mira la guía del [presupuesto de comida familiar](/es/blog/presupuesto-de-comida-familiar/). Si prefieres una hoja de cálculo, la guía de [control de gastos en Excel](/es/blog/control-de-gastos-excel/) muestra un formato sencillo, y la página de la [app de presupuesto familiar](/es/app-de-presupuesto-familiar/) explica cómo funcionan los mismos sobres en un presupuesto compartido en el móvil.
+
 ## Errores habituales en el presupuesto familiar
 
 - **Sin dinero personal.** Un presupuesto en el que hay que justificar cada café se siente como vigilancia, y la gente deja de anotar en silencio.
@@ -128,3 +168,11 @@ Saca el dinero de otro sobre y acuerda en familia de cuál. Si pasa a menudo, ya
 ### ¿Se puede hacer con una app gratuita?
 
 El plan gratuito de Bill Tracker incluye un espacio, hasta dos personas y hasta 10 sobres, lo que cubre el modelo de esta guía para dos adultos. Premium añade personas, espacios y sobres ilimitados.
+
+### ¿Cuánto necesita una familia de cuatro al mes?
+
+No hay una cifra única: el alquiler o la hipoteca, la ciudad y el cuidado de los hijos cambian la respuesta más que cualquier otra cosa. Suma tus propios gastos fijos, dale al súper y al transporte una cantidad realista según tus movimientos, y tendrás la cifra de tu familia. Los ejemplos de esta guía muestran la estructura, no una meta.
+
+### ¿Qué gastos debe incluir un presupuesto familiar?
+
+Vivienda y facturas (alquiler o hipoteca, luz, gas, agua, internet, móviles), supermercado, transporte, hijos, salud, ocio, una parte mensual de los gastos anuales, ahorro y algo de dinero personal para cada adulto. Una lista de [gastos fijos mensuales](/es/blog/gastos-fijos-mensuales/) te ayuda a comprobar que no falta ningún pago regular.

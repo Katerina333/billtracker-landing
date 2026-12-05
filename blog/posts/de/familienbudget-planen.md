@@ -1,10 +1,11 @@
 ---
-title: Familienbudget planen: Ein Monatsplan, der wirklich hält
-description: Familienbudget planen in sechs Schritten: echtes Netto zählen, 8–10 Umschläge wählen, Jahreskosten und Kinder einplanen und jede Woche kurz prüfen.
+title: Familienbudget planen: Beispiel, Vorlage und 6 Schritte
+description: Familienbudget planen: echtes Netto zählen, 8–10 Umschläge wählen, Jahreskosten einplanen — mit Beispiel für 3 und 4 Personen und einer Vorlage zum Abschreiben.
 date: 2026-11-13
+updated: 2026-12-05
 key: family-budget
 cluster: family-budget-app
-keywords: Familienbudget planen, Budget planen Familie, Haushaltsbudget Familie, Haushaltsbuch Familie, Haushaltsplan erstellen, Budget planen Tipps, Ausgaben tracken Familie
+keywords: Familienbudget planen, Familienbudget, Familienbudget Beispiel, Familienbudget monatlich planen Vorlage, Budget planen Familie, Haushaltsbudget Familie, Haushaltsplan erstellen, Haushaltsbuch Familie
 ---
 
 So plant ihr ein Familienbudget: Schreibt auf, was euer Haushalt in einem Monat wirklich netto bekommt, teilt das Geld auf 8 bis 10 Kategorien („Umschläge“) mit je einem Limit auf, und sorgt dafür, dass die Limits zusammen genau das Einkommen ergeben. Dann erfasst ihr jeden Kauf sofort und schaut einmal pro Woche gemeinsam auf die Zahlen. Der erste Monat wird holprig, ab dem dritten passt der Plan zu eurer Familie.
@@ -100,6 +101,45 @@ Am Monatsende vergleicht ihr Plan und Wirklichkeit und passt die Beträge für d
 
 Plant ihr zum ersten Mal zu zweit? Im Artikel zur [Umschlagmethode für Paare](/de/blog/umschlagmethode-fuer-paare/) geht es darum, wie ihr euch ohne Streit auf die Umschläge einigt.
 
+## Familienbudget-Beispiel für drei Personen
+
+Das Beispiel oben gilt für vier Personen. Hier derselbe Plan für einen kleineren Haushalt — zwei Erwachsene, ein Kind — mit 3.900 € netto im Monat, Kindergeld eingerechnet:
+
+| Umschlag | Budget pro Monat |
+|---|---|
+| Wohnen und Nebenkosten | 1.450 € |
+| Lebensmittel und Drogerie | 650 € |
+| Mobilität | 300 € |
+| Kinder | 200 € |
+| Gesundheit | 60 € |
+| Essen gehen und Freizeit | 150 € |
+| Jährliche Kosten | 300 € |
+| Sparen | 350 € |
+| Eigenes Geld (2 × 80 €) | 160 € |
+| Sonstiges | 280 € |
+| **Summe** | **3.900 €** |
+
+Die Umschläge bleiben gleich, nur die Beträge ändern sich. Die Miete frisst bei kleinerem Einkommen einen größeren Anteil, also bleibt weniger für Lebensmittel und Freizeit. Übernehmt nicht die Zahlen, sondern den Aufbau — und tragt eure eigenen aus den Kontoauszügen ein.
+
+### Vorlage: Familienbudget monatlich planen
+
+Schreibt das in ein Heft, eine Tabelle oder eine App. Zu Monatsbeginn tragt ihr den Plan ein, die Ausgaben laufend, und jede Woche schaut ihr auf den Rest.
+
+| Umschlag | Plan | Ausgegeben | Übrig |
+|---|---|---|---|
+| Wohnen und Nebenkosten | | | |
+| Lebensmittel und Drogerie | | | |
+| Mobilität | | | |
+| Kinder | | | |
+| Gesundheit | | | |
+| Essen gehen und Freizeit | | | |
+| Jährliche Kosten | | | |
+| Sparen | | | |
+| Eigenes Geld | | | |
+| Sonstiges | | | |
+
+Für den Wohnen-Umschlag startet ihr am besten mit einer vollständigen [Fixkosten-Liste](/de/blog/fixkosten-liste/), damit nichts fehlt; für die Lebensmittel hilft der Artikel zu [Lebensmittelkosten für Familien](/de/blog/lebensmittelkosten-familie/). Wer lieber mit Tabellen arbeitet, findet im [Haushaltsbuch in Excel](/de/blog/haushaltsbuch-excel/) einen einfachen Aufbau, und die Seite zur [Haushaltsbuch App für Familien](/de/haushaltsbuch-app-familie/) zeigt, wie dieselben Umschläge in einem gemeinsamen Budget auf dem Handy funktionieren.
+
 ## Typische Fehler im Familienbudget
 
 - **Kein eigenes Geld.** Ein Budget, in dem jeder Kaffee gerechtfertigt werden muss, fühlt sich wie Kontrolle an, und die Leute hören still auf zu erfassen.
@@ -128,3 +168,11 @@ Nehmt das Geld aus einem anderen Umschlag und einigt euch, aus welchem. Passiert
 ### Geht das mit einer kostenlosen App?
 
 Der kostenlose Plan von Bill Tracker umfasst einen Bereich, bis zu zwei Personen und bis zu 10 Umschläge — genug für das Modell in diesem Artikel mit zwei Eltern. Premium bietet unbegrenzt viele Personen, Bereiche und Umschläge.
+
+### Wie viel Geld braucht eine vierköpfige Familie im Monat?
+
+Eine allgemeingültige Zahl gibt es nicht: Miete, Wohnort und Kinderbetreuung verändern die Antwort stärker als alles andere. Zählt eure eigenen Fixkosten zusammen, gebt Lebensmitteln und Mobilität einen realistischen Betrag aus den Kontoauszügen — dann habt ihr eure Zahl. Die Beispiele in diesem Artikel zeigen den Aufbau, kein Ziel.
+
+### Welche Ausgaben gehören in ein Familienbudget?
+
+Wohnen und Nebenkosten (Miete oder Kredit, Strom, Heizung, Internet, Handys), Lebensmittel, Mobilität, Kinder, Gesundheit, Freizeit, ein Monatsanteil der Jahreskosten, Sparen und etwas eigenes Geld für jeden Erwachsenen. Mit einer [Fixkosten-Liste](/de/blog/fixkosten-liste/) prüft ihr, ob eine regelmäßige Zahlung fehlt.

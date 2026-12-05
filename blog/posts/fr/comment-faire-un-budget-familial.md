@@ -1,13 +1,14 @@
 ---
-title: Comment faire un budget familial qui tient toute l'année
-description: Comment faire un budget familial : partir du revenu réel, choisir 8 à 10 enveloppes, prévoir dépenses annuelles et enfants, faire le point chaque semaine.
+title: Comment faire un budget familial : exemples et modèle
+description: Comment faire un budget familial : revenu réel, 8 à 10 enveloppes, dépenses annuelles — avec des exemples pour des familles de 3 et 4 et un modèle à recopier.
 date: 2026-11-13
+updated: 2026-12-05
 key: family-budget
 cluster: family-budget-app
-keywords: comment faire un budget familial, budget familial, budget familial mensuel, budget du foyer, gérer ses dépenses mensuelles, exemple de budget familial, suivre ses dépenses en famille
+keywords: comment faire un budget familial, budget familial, exemple de budget familial, budget familial mensuel, modèle de budget familial, budget familial famille de 3, budget du foyer, gérer ses dépenses mensuelles
 ---
 
-Pour faire un budget familial, notez ce que le foyer touche réellement chaque mois, répartissez cet argent dans 8 à 10 catégories (des « enveloppes ») avec un plafond pour chacune, et vérifiez que les plafonds additionnés donnent exactement le revenu. Ensuite, notez chaque achat sur le moment et regardez les chiffres ensemble une fois par semaine. Le premier mois sera approximatif ; au troisième, le plan collera à votre famille.
+Comment faire un budget familial ? Notez ce que le foyer touche réellement chaque mois, répartissez cet argent dans 8 à 10 catégories (des « enveloppes ») avec un plafond pour chacune, et vérifiez que les plafonds additionnés donnent exactement le revenu. Ensuite, notez chaque achat sur le moment et regardez les chiffres ensemble une fois par semaine. Le premier mois sera approximatif ; au troisième, le plan collera à votre famille.
 
 Un budget familial ne diffère pas d'un budget personnel par les calculs. Plusieurs personnes dépensent le même argent, les enfants apportent des frais que personne n'avait prévus, et les grosses factures tombent une fois par an. Les étapes ci-dessous répondent à ces trois problèmes.
 
@@ -100,6 +101,45 @@ En fin de mois, comparez le prévu et le réel, et ajustez les montants du mois 
 
 Vous montez ce budget à deux pour la première fois ? Notre guide du [budget par enveloppes en couple](/fr/blog/budget-par-enveloppes-en-couple/) explique comment vous mettre d'accord sur les enveloppes sans vous disputer.
 
+## Exemple de budget familial pour une famille de trois
+
+L'exemple ci-dessus concerne quatre personnes. Voici le même plan pour un foyer plus petit — deux adultes et un enfant — avec 3 700 € nets par mois, allocations comprises :
+
+| Enveloppe | Budget mensuel |
+|---|---|
+| Logement et charges | 1 250 € |
+| Courses | 650 € |
+| Transport | 280 € |
+| Enfants | 200 € |
+| Santé | 60 € |
+| Sorties et loisirs | 150 € |
+| Dépenses annuelles | 280 € |
+| Épargne | 350 € |
+| Argent perso (2 × 80 €) | 160 € |
+| Divers | 320 € |
+| **Total** | **3 700 €** |
+
+Les enveloppes ne changent pas, seuls les montants bougent. Le logement pèse plus lourd dans un revenu plus petit, il reste donc moins pour les courses et les sorties. Ne recopiez pas les chiffres, recopiez la structure — et mettez-y les vôtres, tirés de vos relevés.
+
+### Un modèle de budget familial à recopier
+
+Reportez ce tableau dans un carnet, un tableur ou une app. Remplissez le prévu en début de mois, les dépenses au fil de l'eau, et regardez le reste chaque semaine.
+
+| Enveloppe | Prévu | Dépensé | Reste |
+|---|---|---|---|
+| Logement et charges | | | |
+| Courses | | | |
+| Transport | | | |
+| Enfants | | | |
+| Santé | | | |
+| Sorties et loisirs | | | |
+| Dépenses annuelles | | | |
+| Épargne | | | |
+| Argent perso | | | |
+| Divers | | | |
+
+Pour l'enveloppe logement, partez d'une liste complète des [charges fixes mensuelles](/fr/blog/charges-fixes-mensuelles/) pour ne rien oublier ; pour les courses, voyez notre guide du [budget courses en famille](/fr/blog/budget-courses-famille/). Si vous préférez un tableur, le guide [suivi des dépenses sur Excel](/fr/blog/suivi-des-depenses-excel/) propose une mise en page simple, et la page [application budget familial](/fr/application-budget-familial/) montre comment les mêmes enveloppes fonctionnent dans un budget partagé sur téléphone.
+
 ## Les erreurs fréquentes dans un budget familial
 
 - **Pas d'argent perso.** Un budget où chaque café doit être justifié ressemble à de la surveillance, et chacun arrête discrètement de noter.
@@ -128,3 +168,11 @@ Prenez l'argent dans une autre enveloppe et choisissez-la ensemble. Si cela arri
 ### Peut-on le faire avec une app gratuite ?
 
 La version gratuite de Bill Tracker comprend un espace, jusqu'à deux personnes et jusqu'à 10 enveloppes, ce qui couvre le modèle de cet article pour deux parents. Premium ajoute un nombre illimité de personnes, d'espaces et d'enveloppes.
+
+### De combien une famille de quatre a-t-elle besoin par mois ?
+
+Il n'y a pas de chiffre unique : le loyer, la région et la garde des enfants changent la réponse plus que tout le reste. Additionnez vos propres charges fixes, donnez aux courses et au transport un montant réaliste d'après vos relevés, et vous avez le chiffre de votre famille. Les exemples de ce guide montrent la structure, pas un objectif.
+
+### Quelles dépenses mettre dans un budget familial ?
+
+Le logement et les charges (loyer ou crédit, énergie, eau, internet, téléphones), les courses, le transport, les enfants, la santé, les sorties, une part mensuelle des dépenses annuelles, l'épargne et un peu d'argent perso pour chaque adulte. Une liste des [charges fixes mensuelles](/fr/blog/charges-fixes-mensuelles/) aide à vérifier qu'aucun prélèvement régulier ne manque.

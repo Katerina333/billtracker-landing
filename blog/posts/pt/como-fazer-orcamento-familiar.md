@@ -1,13 +1,14 @@
 ---
-title: Como fazer orçamento familiar: um plano mensal que funciona
-description: Como fazer orçamento familiar passo a passo: partir da renda real, escolher 8 a 10 envelopes, prever os gastos anuais e dos filhos e revisar toda semana.
+title: Como fazer orçamento familiar: exemplo, modelo e passo a passo
+description: Como fazer orçamento familiar: renda real, 8 a 10 envelopes e gastos anuais, com exemplo para família de 3 e 4 pessoas e um modelo para copiar.
 date: 2026-11-13
+updated: 2026-12-05
 key: family-budget
 cluster: family-budget-app
-keywords: como fazer orçamento familiar, orçamento familiar, como fazer orçamento mensal familiar, orçamento familiar exemplo, orçamento familiar mensal, controle de gastos da família, planejamento financeiro familiar
+keywords: como fazer orçamento familiar, orçamento familiar, orçamento familiar exemplo, modelo de orçamento familiar, orçamento familiar mensal, orçamento familiar para 3 pessoas, controle de gastos da família, planejamento financeiro familiar
 ---
 
-Para fazer um orçamento familiar, anote quanto a casa realmente recebe no mês, divida esse dinheiro em 8 a 10 categorias ("envelopes") com um limite para cada uma e confira se os limites somados dão exatamente a renda. Depois, registre cada compra na hora e olhem os números juntos uma vez por semana. O primeiro mês vai sair impreciso; lá pelo terceiro, o plano se ajusta à sua família.
+Como fazer orçamento familiar? Anote quanto a casa realmente recebe no mês, divida esse dinheiro em 8 a 10 categorias ("envelopes") com um limite para cada uma e confira se os limites somados dão exatamente a renda. Depois, registre cada compra na hora e olhem os números juntos uma vez por semana. O primeiro mês vai sair impreciso; lá pelo terceiro, o plano se ajusta à sua família.
 
 O orçamento familiar não é diferente do pessoal por causa da conta. É que várias pessoas gastam do mesmo dinheiro, os filhos trazem gastos que ninguém planejou e as contas grandes chegam uma vez por ano. Os passos abaixo foram pensados justamente para esses três problemas.
 
@@ -99,6 +100,45 @@ No fim do mês, comparem o planejado com o real e ajustem os valores do mês seg
 
 Montando o orçamento a dois pela primeira vez? O guia do [método dos envelopes para casais](/pt/blog/metodo-dos-envelopes-para-casais/) mostra como combinar os envelopes sem briga.
 
+## Exemplo de orçamento familiar para 3 pessoas
+
+O exemplo acima é para quatro pessoas. Aqui está o mesmo plano para uma casa menor — dois adultos e um filho — com renda líquida de R$ 7.000 por mês:
+
+| Envelope | Orçamento mensal |
+|---|---|
+| Moradia e contas | R$ 2.600 |
+| Mercado | R$ 1.300 |
+| Transporte | R$ 550 |
+| Filhos | R$ 600 |
+| Saúde | R$ 250 |
+| Lazer e delivery | R$ 300 |
+| Gastos anuais | R$ 550 |
+| Reserva | R$ 400 |
+| Dinheiro pessoal (2 × R$ 80) | R$ 160 |
+| Outros | R$ 290 |
+| **Total** | **R$ 7.000** |
+
+Os envelopes são os mesmos; só os valores mudam. A moradia pesa mais numa renda menor, então sobra menos para mercado e lazer. Não copiem os números — copiem a estrutura e preencham com os de vocês, tirados do extrato e da fatura do cartão. No envelope de gastos anuais entram IPVA, material escolar, férias e as festas de fim de ano.
+
+### Modelo de orçamento familiar para copiar
+
+Passem para um caderno, uma planilha ou um app. No começo do mês, preencham o previsto; os gastos, à medida que acontecem; e toda semana olhem quanto sobra.
+
+| Envelope | Previsto | Gasto | Sobra |
+|---|---|---|---|
+| Moradia e contas | | | |
+| Mercado | | | |
+| Transporte | | | |
+| Filhos | | | |
+| Saúde | | | |
+| Lazer e delivery | | | |
+| Gastos anuais | | | |
+| Reserva | | | |
+| Dinheiro pessoal | | | |
+| Outros | | | |
+
+Para o envelope de moradia, comecem por uma lista completa das [despesas fixas de uma casa](/pt/blog/despesas-fixas-de-uma-casa/), para nada ficar de fora; para o mercado, vejam o guia [quanto gastar no mercado por mês](/pt/blog/quanto-gastar-no-mercado-por-mes/). Se preferirem planilha, o guia da [planilha de controle de gastos](/pt/blog/planilha-de-controle-de-gastos/) mostra um formato simples, e a página do [app de orçamento familiar](/pt/app-orcamento-familiar/) mostra como os mesmos envelopes funcionam num orçamento compartilhado no celular.
+
 ## Erros comuns no orçamento familiar
 
 - **Sem dinheiro pessoal.** Um orçamento em que cada cafezinho precisa de justificativa parece vigilância, e as pessoas param de registrar em silêncio.
@@ -127,3 +167,11 @@ Tirem o dinheiro de outro envelope e combinem de qual. Se acontece com frequênc
 ### Dá para fazer com um app gratuito?
 
 O plano gratuito do Bill Tracker inclui um espaço, até duas pessoas e até 10 envelopes, o que cobre o modelo deste guia para dois adultos. O Premium libera pessoas, espaços e envelopes ilimitados.
+
+### Quanto uma família de 4 pessoas precisa por mês?
+
+Não existe um número único: aluguel ou financiamento, cidade e escola das crianças mudam a resposta mais do que qualquer outra coisa. Somem as despesas fixas de vocês, deem ao mercado e ao transporte um valor realista pelo extrato, e vocês terão o número da família. Os exemplos deste guia mostram a estrutura, não uma meta.
+
+### Quais gastos devem entrar no orçamento familiar?
+
+Moradia e contas (aluguel ou financiamento, condomínio, luz, água, internet, celulares), mercado, transporte, filhos, saúde, lazer, uma parte mensal dos gastos anuais, reserva e um pouco de dinheiro pessoal para cada adulto. Uma lista das [despesas fixas de uma casa](/pt/blog/despesas-fixas-de-uma-casa/) ajuda a conferir se não falta nenhum pagamento regular.

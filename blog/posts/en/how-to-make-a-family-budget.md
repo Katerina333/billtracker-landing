@@ -1,10 +1,11 @@
 ---
-title: How to Make a Family Budget: A Monthly Plan That Lasts
-description: How to make a family budget step by step: count real income, pick 8–10 envelopes, plan for yearly costs and kids, and keep it going with a weekly check.
+title: How to Make a Family Budget: Steps, Examples and a Template
+description: How to make a family budget: count real income, pick 8–10 envelopes, plan yearly costs, then copy the template and examples for a family of three or four.
 date: 2026-11-13
+updated: 2026-12-05
 key: family-budget
 cluster: family-budget-app
-keywords: how to make a family budget, family budget, how to budget as a family, household budget, monthly family budget, family budget example, how to budget for a family of 4
+keywords: how to make a family budget, family budget, family budget example, family budget template, family budget for 4, family budget for 3, how to budget as a family, household budget, monthly family budget
 ---
 
 To make a family budget, write down what your household really brings home in a month, split it into 8 to 10 categories ("envelopes") with a limit each, and make sure the limits add up to exactly that income. Then log every purchase as it happens and look at the numbers together once a week. The first month will be rough; by the third, the plan will fit your family.
@@ -100,6 +101,45 @@ At the end of the month, compare plan and reality and adjust next month's amount
 
 If you're setting this up with a partner for the first time, our guide to [envelope budgeting for couples](/blog/envelope-budgeting-for-couples/) covers how to agree on the envelopes without arguing.
 
+## Family budget example for a family of three
+
+The example above is for four people. Here is the same plan for a smaller household: two adults and one child, with a combined take-home pay of 4,300 a month.
+
+| Envelope | Monthly budget |
+|---|---|
+| Housing and bills | 1,600 |
+| Groceries | 700 |
+| Transport | 330 |
+| Kids | 220 |
+| Health | 80 |
+| Eating out and treats | 180 |
+| Yearly costs | 300 |
+| Savings | 400 |
+| Personal money (2 × 80) | 160 |
+| Everything else | 330 |
+| **Total** | **4,300** |
+
+The envelopes are the same; only the amounts change. Housing takes a bigger share of a smaller income, so there is less room in groceries and eating out. Don't copy these numbers — copy the structure, then fill in your own from last month's statements.
+
+### A family budget template to copy
+
+Write this into a notebook, a spreadsheet or an app. Fill in the plan at the start of the month, the spending as it happens, and look at what's left every week.
+
+| Envelope | Plan | Spent | Left |
+|---|---|---|---|
+| Housing and bills | | | |
+| Groceries | | | |
+| Transport | | | |
+| Kids | | | |
+| Health | | | |
+| Eating out and treats | | | |
+| Yearly costs | | | |
+| Savings | | | |
+| Personal money | | | |
+| Everything else | | | |
+
+For the housing envelope, start from a full [monthly bills list](/blog/monthly-bills-list/) so nothing is missing; for the groceries line, see [how to set a grocery budget for a family](/blog/grocery-budget-for-a-family/). If you prefer a spreadsheet, our [expense tracker spreadsheet](/blog/expense-tracker-spreadsheet/) guide shows a simple layout, and the [family budget app](/family-budget-app/) page shows how the same envelopes work on a shared phone budget.
+
 ## Common mistakes in a family budget
 
 - **No personal money.** A budget where every coffee needs justifying feels like surveillance, and people quietly stop logging.
@@ -128,3 +168,11 @@ Take the money from another envelope and agree which one. If it happens often, i
 ### Can we do this with a free app?
 
 Bill Tracker's free plan includes one space, up to two people and up to 10 envelopes, which covers the setup in this guide for two parents. Premium adds unlimited people, spaces and envelopes.
+
+### How much does a family of four need per month?
+
+There's no single figure: rent, region and childcare change the answer more than anything else. Add up your own monthly bills, give groceries and transport a realistic number from your statements, and you have your family's figure. The examples in this guide show the structure, not a target.
+
+### What expenses should a family budget include?
+
+Housing and bills (rent or mortgage, energy, water, internet, phones), groceries, transport, kids' costs, health, eating out, a monthly share of yearly costs, savings and a little personal money for each adult. A [monthly bills list](/blog/monthly-bills-list/) helps you check you haven't missed a regular payment.

@@ -1,10 +1,11 @@
 ---
-title: Familiebudsjett: slik lager dere et budsjett som holder
-description: Slik lager dere et familiebudsjett: regn ut faktisk inntekt, velg 8–10 konvolutter, sett av til årlige utgifter og barna, og ta en kort sjekk hver uke.
+title: Familiebudsjett: eksempel, mal og slik lager dere det
+description: Slik lager dere et familiebudsjett: faktisk inntekt, 8–10 konvolutter og årlige utgifter — med eksempel for familie på 3 og 4 og en mal dere kan kopiere.
 date: 2026-11-13
+updated: 2026-12-05
 key: family-budget
 cluster: family-budget-app
-keywords: familiebudsjett, hvordan lage budsjett hjemme, budsjett familie, husholdningsbudsjett, familiebudsjett eksempel, månedsbudsjett for familie, hvordan lage budsjett
+keywords: familiebudsjett, budsjett familie, familiebudsjett mal, budsjett familie på 3, budsjett familie på 4, utgifter familie, hjemme budsjett, husholdningsbudsjett, familiebudsjett eksempel
 ---
 
 Et familiebudsjett lager dere slik: skriv ned hva husstanden faktisk får utbetalt i en måned, del pengene inn i 8–10 kategorier («konvolutter») med en grense for hver, og sørg for at grensene til sammen blir nøyaktig like mye som inntekten. Deretter fører dere hvert kjøp med en gang og ser på tallene sammen én gang i uka. Første måned blir upresis; etter tre måneder passer planen familien deres.
@@ -100,6 +101,45 @@ Ved slutten av måneden sammenligner dere plan og virkelighet og justerer neste 
 
 Setter dere opp et budsjett med en partner for første gang? Guiden om [konvoluttbudsjett for par](/nb/blog/konvoluttbudsjett-for-par/) handler om hvordan dere blir enige om konvoluttene uten krangel.
 
+## Budsjett for familie på 3: et eksempel
+
+Eksempelet over gjelder fire personer. Her er den samme planen for en mindre husstand — to voksne og ett barn — med 62 000 kroner utbetalt i måneden til sammen, barnetrygden medregnet.
+
+| Konvolutt | Budsjett per måned (kr) |
+|---|---|
+| Bolig og faste regninger | 23 000 |
+| Mat og dagligvarer | 10 000 |
+| Transport | 4 000 |
+| Barn | 5 500 |
+| Helse | 800 |
+| Kafé og kos | 1 800 |
+| Årlige utgifter | 5 000 |
+| Sparing | 5 500 |
+| Egne penger (2 × 1 200) | 2 400 |
+| Diverse | 4 000 |
+| **Sum** | **62 000** |
+
+Konvoluttene er de samme; det er bare beløpene som endrer seg. Boligen tar en større del av en mindre inntekt, så det blir mindre rom for mat og kos. Ikke kopier tallene — kopier oppsettet, og fyll inn deres egne fra kontoutskriftene. Vil dere sammenligne med et nøytralt anslag, er SIFOs referansebudsjett fra OsloMet et vanlig sted å se, men deres egne tall er alltid utgangspunktet.
+
+### Mal for familiebudsjett dere kan kopiere
+
+Skriv dette inn i en notatbok, et regneark eller en app. Fyll inn planen når måneden starter, det dere bruker etter hvert, og se på hva som er igjen hver uke.
+
+| Konvolutt | Plan | Brukt | Igjen |
+|---|---|---|---|
+| Bolig og faste regninger | | | |
+| Mat og dagligvarer | | | |
+| Transport | | | |
+| Barn | | | |
+| Helse | | | |
+| Kafé og kos | | | |
+| Årlige utgifter | | | |
+| Sparing | | | |
+| Egne penger | | | |
+| Diverse | | | |
+
+Til boligkonvolutten er det lurt å starte med en full liste over [faste utgifter](/nb/blog/faste-utgifter/), så ingenting glipper. Til matkonvolutten: se guiden om [matbudsjett](/nb/blog/matbudsjett/) for familier. Foretrekker dere regneark, viser [budsjettmal i Excel](/nb/blog/budsjett-mal-excel/) et enkelt oppsett, og siden om [familiebudsjett-app](/nb/familiebudsjett-app/) viser hvordan de samme konvoluttene fungerer i et felles budsjett på mobilen.
+
 ## Vanlige feil i et familiebudsjett
 
 - **Ingen egne penger.** Et budsjett der hver kaffe må forsvares, føles som overvåking, og folk slutter stille å føre.
@@ -128,3 +168,11 @@ Ta pengene fra en annen konvolutt og bli enige om hvilken. Skjer det ofte, er de
 ### Går det an med en gratis app?
 
 Gratisversjonen av Bill Tracker har ett område, opptil to personer og opptil 10 konvolutter, som dekker oppsettet i denne guiden for to foreldre. Premium gir ubegrenset med personer, områder og konvolutter.
+
+### Hvor mye trenger en familie på 4 i måneden?
+
+Det finnes ikke ett tall: husleie eller lån, bosted og barnehage endrer svaret mer enn noe annet. Legg sammen deres egne faste utgifter, gi mat og transport et realistisk beløp fra kontoutskriftene, så har dere familiens tall. Eksemplene i guiden viser oppsettet, ikke et mål.
+
+### Hvilke utgifter bør med i et familiebudsjett?
+
+Bolig og faste regninger (husleie eller lån, strøm, kommunale avgifter, internett, mobil), mat, transport, barn, helse, kafé og kos, en månedlig del av de årlige utgiftene, sparing og litt egne penger til hver voksen. En liste over [faste utgifter](/nb/blog/faste-utgifter/) hjelper dere å se at ingen faste betalinger mangler.
