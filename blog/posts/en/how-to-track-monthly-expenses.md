@@ -1,10 +1,11 @@
 ---
 title: How to Track Monthly Expenses by Hand (No Bank Link Needed)
-description: How to track monthly expenses without linking your bank: one place to log, 8–10 categories, a 30-second habit at the till and a 10-minute weekly check.
+description: How to track monthly expenses and household spending without linking your bank: one place, 8–10 categories, a 30-second habit and the best tools compared.
 date: 2026-11-16
+updated: 2026-12-09
 key: track-expenses
 cluster: expense-tracker-no-bank
-keywords: how to track monthly expenses, track expenses, how to track your spending, track expenses without bank, monthly expenses, track cash spending, expense tracking by hand
+keywords: how to track monthly expenses, track expenses, how to track your spending, track expenses without bank, monthly expenses, track cash spending, expense tracking by hand, best ways to track household expenses, how to track monthly spending, track monthly spending and bills
 ---
 
 To track monthly expenses, choose one place to write them down, sort every purchase into one of 8 to 10 categories, and log it within a minute of paying — card or cash. Once a week, spend ten minutes looking at the totals; at the end of the month, compare them with what came in. You don't need to connect your bank for any of this, and typing each expense yourself is exactly what makes you notice where the money goes.
@@ -65,6 +66,17 @@ Pick a fixed moment, such as Sunday morning, and look at three things:
 2. **Gaps.** Compare your tracked total with your account balance. If the balance fell by more than you logged, something is missing — usually cash or a card payment you forgot.
 3. **The week ahead.** Birthdays, a car service, a school trip. Knowing they're coming is half the job.
 
+## Best ways to track household expenses: which tool fits
+
+There is no single best tool — the best one is the one you'll still be using three months from now. Here is how the usual options compare when you track monthly spending and bills for a whole household:
+
+- **Notebook.** Free, private, nothing to set up. The weak spots: it stays at home, totals need a calculator, and only one person can write in it at a time.
+- **Spreadsheet.** Totals and charts at no cost, and easy to adjust. The weak spot: typing on a phone at the till is fiddly, so entries get saved "for later". Our [expense tracker spreadsheet](/blog/expense-tracker-spreadsheet/) guide has a layout that works.
+- **A budgeting app without a bank link.** It's on your phone when you pay, totals per category appear by themselves, and a household can share one list. You still type each expense — which is the point. Here is what that looks like in a [budget app without bank connection](/budget-app-without-bank-connection/).
+- **Your banking app's categories.** Fine for a rough look at card spending, but they miss cash and anything paid from a partner's account, and the categories are the bank's, not yours.
+
+For a household, one question decides it: can everyone who spends money add to the same list in under a minute? If the answer is yes, the tool will work. A [monthly bills list](/blog/monthly-bills-list/) helps you enter the fixed part once, so the daily habit is only about everyday spending.
+
 ## A worked example: one month of tracked expenses
 
 Here is what a month looks like for one person with a take-home pay of 3,200, after four weeks of logging:
@@ -122,3 +134,11 @@ Yes, at least at the start. Small, frequent purchases — coffee, snacks, parkin
 ### Can a couple track expenses together?
 
 Yes, and it works best when both of you log into the same place as you spend. In Bill Tracker, a shared space shows both people's entries, and the free plan includes one space for up to two people.
+
+### What's the easiest way to keep track of monthly spending?
+
+Keep one list on your phone, log each purchase at the till in a few seconds, and look at the category totals once a week. Keep fixed monthly bills apart from everyday spending, so you can see which part you can actually change.
+
+### Is it easy to track expenses with Bill Tracker?
+
+Logging an expense takes three steps: type the amount, pick the envelope, save. The app works offline, needs no account and no bank login, and bills you set to repeat are logged automatically every month.

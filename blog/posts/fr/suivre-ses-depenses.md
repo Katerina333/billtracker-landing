@@ -2,9 +2,10 @@
 title: Suivre ses dépenses chaque mois, sans relier sa banque
 description: Comment suivre ses dépenses mensuelles sans connexion bancaire : un seul endroit, 8 à 10 catégories, une saisie en caisse et un point de 10 minutes par semaine.
 date: 2026-11-16
+updated: 2026-12-09
 key: track-expenses
 cluster: expense-tracker-no-bank
-keywords: suivre ses dépenses, suivre ses dépenses mensuelles, gérer ses dépenses mensuelles, noter ses dépenses, suivre ses dépenses sans banque, dépenses en espèces
+keywords: suivre ses dépenses, suivre ses dépenses mensuelles, gérer ses dépenses mensuelles, noter ses dépenses, suivre ses dépenses sans banque, dépenses en espèces, meilleur moyen de suivre ses dépenses, suivre les dépenses du foyer, carnet tableur ou application
 ---
 
 Pour suivre ses dépenses, il suffit de choisir un seul endroit où les noter, de ranger chaque achat dans l'une de 8 à 10 catégories et de le saisir dans la minute qui suit le paiement, carte ou espèces. Une fois par semaine, vous regardez les totaux pendant dix minutes ; en fin de mois, vous les comparez à ce qui est rentré. Pas besoin de relier votre banque : c'est justement en tapant chaque dépense vous-même que vous voyez où part l'argent.
@@ -65,6 +66,17 @@ Fixez un moment, par exemple le dimanche matin, et regardez trois choses :
 2. **Les trous.** Comparez votre total noté avec le solde du compte. Si le solde a baissé davantage, il manque quelque chose — souvent des espèces ou un paiement par carte oublié.
 3. **La semaine à venir.** Un anniversaire, la révision de la voiture, une sortie scolaire. Les voir venir, c'est déjà la moitié du travail.
 
+## Carnet, tableur ou application : le meilleur moyen de suivre ses dépenses
+
+Il n'existe pas d'outil parfait : le bon, c'est celui que vous utiliserez encore dans trois mois. Voici comment se comparent les solutions habituelles pour suivre les dépenses de tout un foyer :
+
+- **Le carnet.** Gratuit, discret, rien à installer. Ses limites : il reste à la maison, les totaux se font à la calculette, et une seule personne peut écrire dedans à la fois.
+- **Le tableur.** Totaux et graphiques offerts, tout se modifie facilement. Sa limite : saisir sur le téléphone à la caisse est laborieux, alors les tickets restent « pour plus tard ». Notre guide [suivi des dépenses sur Excel](/fr/blog/suivi-des-depenses-excel/) propose une mise en page qui tient la route.
+- **Une application de budget sans connexion bancaire.** Elle est dans votre poche au moment de payer, calcule seule les totaux par catégorie, et tout le foyer peut tenir une seule liste. Vous saisissez quand même chaque dépense — c'est tout l'intérêt. La page [application budget sans connexion bancaire](/fr/application-budget-sans-connexion-bancaire/) montre à quoi ça ressemble.
+- **Les catégories de l'appli de votre banque.** Pratiques pour jeter un œil aux paiements par carte, mais elles ignorent les espèces et tout ce qui part du compte du conjoint, et les catégories sont celles de la banque, pas les vôtres.
+
+Pour un foyer, une seule question tranche : est-ce que chaque personne qui dépense peut ajouter une ligne à la même liste en moins d'une minute ? Si oui, l'outil fera l'affaire. Une liste de vos [charges fixes mensuelles](/fr/blog/charges-fixes-mensuelles/) vous permet de saisir la partie fixe une fois pour toutes.
+
 ## Exemple : un mois de dépenses suivies
 
 Voici le mois d'une personne qui touche 2 600 € net, après quatre semaines de saisie :
@@ -122,3 +134,11 @@ Au début, oui. Les petits achats fréquents — café, viennoiseries, parking �
 ### Peut-on suivre ses dépenses à deux ?
 
 Oui, et ça marche mieux quand chacun saisit au même endroit au moment de payer. Dans Bill Tracker, un espace partagé affiche les saisies des deux, et l'offre gratuite comprend un espace pour deux personnes au maximum.
+
+### Quelle est la façon la plus simple de suivre ses dépenses mensuelles ?
+
+Une seule liste sur le téléphone, chaque achat noté à la caisse en quelques secondes, et un coup d'œil aux totaux par catégorie une fois par semaine. Séparez les charges fixes des dépenses du quotidien : vous verrez tout de suite sur quelle partie vous pouvez agir.
+
+### Est-ce facile de suivre ses dépenses avec Bill Tracker ?
+
+Noter une dépense prend trois gestes : taper le montant, choisir l'enveloppe, enregistrer. L'appli fonctionne hors ligne, sans compte ni identifiants bancaires, et les factures mises en récurrence s'ajoutent automatiquement chaque mois.

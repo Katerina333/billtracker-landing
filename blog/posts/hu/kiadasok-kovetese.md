@@ -2,9 +2,10 @@
 title: Kiadások követése: így vezesd a havi kiadásaidat bank nélkül
 description: Kiadások követése bankkapcsolat nélkül: egyetlen hely, 8–10 kategória, rögzítés rögtön fizetéskor és heti 10 perces átnézés. Lépések és egy valós havi példa.
 date: 2026-11-16
+updated: 2026-12-09
 key: track-expenses
 cluster: expense-tracker-no-bank
-keywords: kiadások követése, havi kiadások, havi kiadások táblázat, kiadások vezetése, készpénzes kiadások, kiadások nyilvántartása
+keywords: kiadások követése, havi kiadások, havi kiadások táblázat, kiadások vezetése, készpénzes kiadások, kiadások nyilvántartása, háztartási kiadások követése, kiadások vezetése füzetben táblázatban vagy appban
 ---
 
 A kiadások követése egyszerű: válassz egyetlen helyet, ahová felírod őket, sorold be minden vásárlásodat 8–10 kategória valamelyikébe, és rögzítsd fizetés után egy percen belül, akár kártyával, akár készpénzzel fizettél. Hetente egyszer nézd át tíz percben az összegeket, a hónap végén pedig vesd össze azzal, ami bejött. Ehhez nem kell a bankodat összekötni semmivel – épp attól látod, hová megy a pénz, hogy minden tételt magad írsz be.
@@ -65,6 +66,17 @@ Válassz egy állandó időpontot, például vasárnap délelőttöt, és nézz 
 2. **Hiányok.** Vesd össze a felírt összeget a számlaegyenleggel. Ha az egyenleg jobban csökkent, valami hiányzik – többnyire készpénz vagy egy elfelejtett kártyás fizetés.
 3. **A jövő hét.** Születésnap, autószerviz, osztálykirándulás. Ha előre tudsz róla, már félig megoldottad.
 
+## Háztartási kiadások követése: füzet, táblázat vagy app?
+
+Tökéletes eszköz nincs – az a legjobb, amit három hónap múlva is használsz még. Így állnak egymáshoz képest a szokásos megoldások, ha egy egész háztartás kiadásait akarod követni:
+
+- **Füzet.** Ingyenes, diszkrét, semmit nem kell beállítani. Gyenge pontjai: otthon marad, az összegeket számológéppel kell kiszámolni, és egyszerre csak egy ember írhat bele.
+- **Excel-táblázat.** Összegek és grafikonok ingyen, minden könnyen átírható. Gyenge pontja: telefonon a kasszánál nehézkes beírni, így a blokkok megint „későbbre” maradnak. A [családi költségvetés táblázat](/hu/blog/csaladi-koltsegvetes-tablazat/) útmutatónkban találsz egy bevált felépítést.
+- **Költségvetés app bankkapcsolat nélkül.** Fizetéskor kéznél van, magától összesíti a kategóriákat, és az egész háztartás egy közös listát vezethet. Beírni ettől még neked kell minden tételt – épp ez a lényeg. Hogy ez hogyan néz ki, a [költségvetés app bankkapcsolat nélkül](/hu/koltsegvetes-app-bankkapcsolat-nelkul/) oldalon látod.
+- **A netbank kategóriái.** Arra jók, hogy nagyjából ránézz a kártyás fizetésekre, de a készpénzt és a párod számlájáról fizetett tételeket nem látják, és a kategóriákat a bank találta ki, nem te.
+
+Egy háztartásnál egyetlen kérdés dönt: mindenki, aki pénzt költ, be tud írni egy tételt ugyanabba a listába egy percen belül? Ha igen, az eszköz működni fog. A [havi fix kiadások](/hu/blog/havi-fix-kiadasok/) listájával a rezsit és a többi állandó tételt egyszer veszed fel, utána csak a napi költéseket kell rögzíteni.
+
 ## Példa: egy hónap kiadásai táblázatban
 
 Így néz ki egy hónap egy havi nettó 520 000 Ft-ot kereső embernél, négy hét rögzítés után:
@@ -122,3 +134,11 @@ Az elején igen. A kis, gyakori vásárlások – kávé, pogácsa, parkolás �
 ### Lehet párban, közösen követni a kiadásokat?
 
 Igen, és akkor működik a legjobban, ha mindketten ugyanoda rögzítetek, rögtön fizetéskor. A Bill Trackerben egy közös munkaterület mutatja mindkettőtök tételeit, az ingyenes csomag pedig egy munkaterületet tartalmaz legfeljebb két főre.
+
+### Mi a legegyszerűbb módja a havi kiadások követésének?
+
+Egyetlen lista a telefonodon, minden vásárlás pár másodperc alatt rögzítve a kasszánál, és hetente egyszer egy pillantás a kategóriánkénti összegekre. A fix kiadásokat tartsd külön a napi költésektől, így látod, melyik részen tudsz valóban változtatni.
+
+### Könnyű követni a kiadásokat a Bill Trackerrel?
+
+Egy kiadás rögzítése három lépés: beírod az összeget, kiválasztod a borítékot, mentesz. Az app offline is működik, nem kell hozzá se fiók, se bankbelépés, az ismétlődőre állított számlák pedig minden hónapban maguktól felkerülnek.
