@@ -1,7 +1,8 @@
 ---
 title: Borítékos módszer app — boríték-költségvetés iPhone-on
-description: Borítékos módszer app a háztartásnak: minden boríték havi keretet kap, a kiadást pár másodperc alatt rögzíted, és látod, mennyi maradt. Bank nélkül is.
+description: Borítékos módszer app a háztartásnak: minden boríték havi keretet kap, a kiadást pár másodperc alatt rögzíted, és látod, mennyi maradt. Nincs bankkapcsolat.
 date: 2026-11-21
+updated: 2026-12-13
 key: envelope-budgeting-app
 keywords: borítékos módszer app, borítékos módszer alkalmazás, borítékos módszer digitálisan, borítékos költségvetés app, ingyenes borítékos módszer app, virtuális borítékok költségvetés, borítékrendszer app, borítékos módszer app pároknak
 h1: Borítékos módszer app az egész háztartásnak
@@ -47,6 +48,23 @@ Egy háztartás a hónap közepén, a mindennapi borítékokkal:
 
 Egy pillantás elég: az élelmiszer és a közlekedés rendben van, de az Étterem, szórakozás borítékban már csak 5 200 Ft maradt két hétre. Pontosan ezt a beszélgetést akarja elindítani a borítékos módszer — mielőtt elfogy a pénz, nem utána.
 
+## Átállás papírborítékról az appra
+
+Már használsz papírborítékokat? Hónap közben is átállhatsz, nem kell elölről kezdened:
+
+1. **Vedd fel a borítékjaidat.** Hozz létre az appban minden papírborítékhoz egyet, ugyanazzal a névvel és ugyanazzal a havi kerettel.
+2. **Számold meg a maradék készpénzt.** A havi keret és a borítékban lévő pénz különbsége az, amit már elköltöttél. Ezt egyszer, egyetlen kiadásként rögzítsd az adott borítékban.
+3. **Innentől írj be minden vásárlást,** akár kártyával, akár készpénzzel fizetsz.
+
+| Boríték | Havi keret (Ft) | Maradék készpénz (Ft) | Kiadásként rögzítendő (Ft) |
+|---|---|---|---|
+| Élelmiszer | 150 000 | 92 000 | 58 000 |
+| Közlekedés | 40 000 | 26 000 | 14 000 |
+| Étterem, szórakozás | 35 000 | 15 000 | 20 000 |
+| **Összesen** | **225 000** | **133 000** | **92 000** |
+
+Ha az appban minden borítéknál ugyanannyi maradt, mint a papírborítékban, készen is vagy. A pénzed ott marad, ahol eddig volt, a tárcádban vagy a bankszámládon: az app csak számon tartja, nem őrzi és nem is mozgatja. Még nem tudod, lemondanál-e a papírról? Olvasd el, hogyan működik a [borítékos módszer készpénz nélkül](/hu/blog/boritekos-modszer-keszpenz-nelkul/).
+
 ## Borítékok kettesben vagy az egész családnak
 
 A borítékok akkor működnek a legjobban, ha mindenki látja őket, aki költ belőlük. A Bill Trackerben egy **munkaterületnek** saját tagjai, borítékai, költségvetése és pénzneme van. Hívd meg a párodat egy linkkel, és mindketten ugyanazokba a borítékokba rögzítetek, ugyanazokat a számokat látjátok. A telefon nélküli gyerekeket vagy nagyszülőket név szerint is hozzáadhatod, az elemzés pedig megmutatja, ki mire költött, személyre vagy borítékra szűrve.
@@ -70,7 +88,7 @@ A Premium korlátlan munkaterületet, személyt és borítékot ad, valamint má
 ## Indulás 3 lépésben
 
 1. **Telepítsd a Bill Trackert iPhone-ra vagy iPadre.** Nincs regisztráció, e-mail-cím vagy jelszó.
-2. **Hozd létre a borítékjaidat.** Tartsd meg a kész kategóriákat vagy nevezd át őket, és adj mindegyiknek akkora keretet, amennyit a múlt hónapban valóban költöttél.
+2. **Hozd létre a borítékjaidat.** Tartsd meg a kész kategóriákat vagy nevezd át őket, és adj mindegyiknek annyi keretet, amennyit a múlt hónapban valóban költöttél.
 3. **Rögzíts minden vásárlást rögtön**, és hetente egyszer nézz rá a borítékokra. A fizetést és a fix számlákat állítsd ismétlődőre, így csak azt kell beírnod, ami változik.
 
 {{app-cta}}
@@ -99,9 +117,9 @@ Automatikusan semmi: a maradék nem kerül át magától. Te döntöd el, mi leg
 
 Igen. Hívd meg a párodat egy linkkel a munkaterületedre. Mindketten ugyanazokba a borítékokba rögzítetek, ugyanazokat a számokat látjátok, az elemzés pedig megmutatja, ki mire költött.
 
-### Kapcsolódik az app a bankomhoz?
+### Mi az a borítékos módszer app?
 
-Nem. A Bill Tracker soha nem kapcsolódik bankhoz vagy kártyához. Minden kiadást te írsz be, és fiókot sem kell létrehozni.
+Olyan költségvetés app, amelyben a havi pénzt kategóriákra osztod, mindegyiknek saját kerete van, és minden vásárlás valamelyikből megy le, akárcsak a papírborítékoknál. A Bill Trackerben minden kiadást te írsz be: az app soha nem kapcsolódik bankhoz vagy kártyához, és fiókot sem kell létrehozni.
 
 ### Van Android-verzió?
 

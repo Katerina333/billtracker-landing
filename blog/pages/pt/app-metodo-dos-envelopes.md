@@ -2,6 +2,7 @@
 title: App método dos envelopes — orçamento em envelopes no iPhone
 description: Um app do método dos envelopes para a casa toda: um valor por envelope, cada gasto anotado em segundos e o saldo sempre à vista. Sem conectar o banco.
 date: 2026-11-21
+updated: 2026-12-13
 key: envelope-budgeting-app
 keywords: app método dos envelopes, aplicativo método dos envelopes, método dos envelopes digital, app orçamento em envelopes, app método dos envelopes gratuito, envelopes virtuais orçamento, aplicativo de envelopes de dinheiro, app método dos envelopes para casal
 h1: O app do método dos envelopes para a casa toda
@@ -47,6 +48,23 @@ Uma casa no meio do mês, com os envelopes do dia a dia:
 
 Dá para ver de cara: mercado e transporte estão dentro do previsto, mas Lazer e delivery só tem R$ 44,10 para duas semanas. É exatamente essa conversa que o método dos envelopes quer provocar — antes de o dinheiro acabar, não depois.
 
+## Como passar dos envelopes de papel para o app
+
+Já usa envelopes com dinheiro vivo? Dá para mudar no meio do mês, sem começar do zero:
+
+1. **Copie seus envelopes.** Crie no app um envelope para cada um de papel, com o mesmo nome e o mesmo valor mensal.
+2. **Conte o dinheiro que sobrou.** O valor do mês menos o que ainda está no envelope é o que você já gastou. Anote isso uma vez só, como um único gasto naquele envelope.
+3. **Daí em diante, anote cada compra,** seja no cartão, no Pix ou em dinheiro.
+
+| Envelope | Valor mensal (R$) | Dinheiro que sobrou (R$) | Anotar como gasto (R$) |
+|---|---|---|---|
+| Mercado | 1.500 | 940 | 560 |
+| Transporte | 450 | 280 | 170 |
+| Lazer e delivery | 400 | 150 | 250 |
+| **Total** | **2.350** | **1.370** | **980** |
+
+Se cada envelope do app mostrar a mesma sobra do envelope de papel, está tudo pronto. O dinheiro continua onde estava, na carteira ou no banco: o app faz as contas, não guarda nem movimenta dinheiro. Ainda em dúvida se vale largar o papel? Compare antes o [método dos envelopes digital e o físico](/pt/blog/metodo-dos-envelopes-digital-ou-fisico/).
+
 ## Envelopes a dois ou para a família toda
 
 Os envelopes funcionam melhor quando todo mundo que gasta consegue vê-los. No Bill Tracker, um **espaço** tem seus próprios membros, envelopes, orçamento e moeda. Convide seu parceiro ou sua parceira por um link: os dois anotam nos mesmos envelopes e veem os mesmos números. Filhos ou avós sem celular podem ser adicionados pelo nome, e as análises mostram quem gastou o quê, com filtro por pessoa ou por envelope.
@@ -55,7 +73,7 @@ Você pode ter espaços separados para a casa, uma viagem ou uma reforma, e troc
 
 ## O que o Bill Tracker não faz
 
-Alguns apps de envelopes fazem mais coisas, e é justo dizer antes de você instalar:
+Alguns apps de envelopes fazem mais coisas, e é bom saber disso antes de instalar:
 
 - **A sobra não passa sozinha para o mês seguinte.** No fim do mês, você decide o que fazer com ela, por exemplo aumentar à mão o valor de um envelope no mês seguinte.
 - **Não tem metas de economia nem plano para quitar dívidas.**
@@ -85,7 +103,7 @@ O Premium libera espaços, pessoas e envelopes ilimitados, além de gastos em ou
 
 ### Existe um app do método dos envelopes gratuito?
 
-O plano gratuito do Bill Tracker permite levar um orçamento com até 10 envelopes em 1 espaço, compartilhado com até 2 pessoas, com análises, contas recorrentes e exportação em CSV. O Premium libera espaços, pessoas e envelopes ilimitados.
+O plano gratuito do Bill Tracker permite levar um orçamento com até 10 envelopes em 1 espaço para até 2 pessoas, com análises, contas recorrentes e exportação em CSV. O Premium libera espaços, pessoas e envelopes ilimitados.
 
 ### Dá para pagar em dinheiro usando envelopes virtuais?
 
@@ -99,9 +117,9 @@ Nada automático: a sobra não é transferida sozinha. Você decide o que fazer,
 
 Sim. Convide seu parceiro para o seu espaço por um link. Os dois anotam nos mesmos envelopes, veem os mesmos números, e as análises mostram quem gastou o quê.
 
-### O app se conecta ao meu banco?
+### O que é um app de orçamento em envelopes?
 
-Não. O Bill Tracker nunca se conecta a banco nem a cartão. Você anota cada gasto, e não é preciso criar conta.
+É um app em que o dinheiro do mês é dividido em categorias, cada uma com seu limite, e cada compra sai de uma delas, como nos envelopes de papel. No Bill Tracker, é você quem anota cada gasto: ele nunca se conecta a banco nem a cartão, e não é preciso criar conta.
 
 ### Tem versão para Android?
 

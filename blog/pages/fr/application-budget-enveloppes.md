@@ -1,9 +1,10 @@
 ---
-title: Application budget enveloppes — vos enveloppes sur iPhone
+title: Application budget enveloppes virtuelles pour iPhone
 description: Application budget enveloppes pour le foyer : un montant par enveloppe, chaque dépense notée en quelques secondes, le reste visible. Sans lien bancaire.
 date: 2026-11-21
+updated: 2026-12-13
 key: envelope-budgeting-app
-keywords: application budget enveloppes, application méthode des enveloppes, budget par enveloppes application, enveloppes virtuelles budget, application budget enveloppes gratuite, budget enveloppes numériques, application enveloppes budget couple, appli budget enveloppes
+keywords: application budget enveloppes, application méthode des enveloppes, budget par enveloppes application, application enveloppes virtuelles, application budget enveloppes gratuite, budget enveloppes numériques, application enveloppes budget couple, appli budget enveloppes
 h1: L'application budget enveloppes pour tout le foyer
 lead: Bill Tracker est une application budget enveloppes : vous répartissez l'argent du mois entre des enveloppes comme les courses, les transports ou les sorties, vous notez chaque achat en quelques secondes et vous voyez ce qu'il reste dans chacune.
 navLabel: Application budget enveloppes
@@ -20,7 +21,7 @@ Les enveloppes en liquide marchent parce qu'on voit l'argent fondre. Seulement, 
 
 - **Peu importe le moyen de paiement.** Carte bancaire, espèces au marché, carte de votre conjoint : vous tapez le montant et vous choisissez l'enveloppe.
 - **Toutes les enveloppes d'un coup d'œil.** Plus besoin de compter les billets : chaque enveloppe affiche ce qui est dépensé et ce qui reste.
-- **Toujours sur vous.** Vos enveloppes sont sur votre téléphone quand vous êtes en caisse, c'est-à-dire au moment où la décision se prend.
+- **Toujours sur vous.** Vos enveloppes sont sur votre téléphone quand vous êtes à la caisse, c'est-à-dire au moment où la décision se prend.
 
 ## Comment fonctionne la méthode des enveloppes dans Bill Tracker
 
@@ -45,7 +46,24 @@ Voici un foyer à la mi-mois, avec ses enveloppes du quotidien :
 | Enfants | 200 | 74,50 | 125,50 |
 | **Total** | **1 130** | **650,10** | **479,90** |
 
-Tout se lit d'un coup : les courses et les transports suivent le plan, mais il ne reste que 22,60 € pour les restos et les sorties d'ici la fin du mois. C'est justement la discussion que la méthode des enveloppes doit provoquer — avant que l'argent soit parti, pas après.
+Tout se lit d'un coup d'œil : les courses et les transports suivent le plan, mais il ne reste que 22,60 € pour les restos et les sorties d'ici la fin du mois. C'est justement la discussion que la méthode des enveloppes doit provoquer — avant que l'argent soit parti, pas après.
+
+## Passer des enveloppes papier à l'application
+
+Vous utilisez déjà des enveloppes en papier ? Vous pouvez changer en cours de mois, sans repartir de zéro :
+
+1. **Recopiez vos enveloppes.** Créez dans l'application une enveloppe pour chacune de celles en papier, avec le même nom et le même montant mensuel.
+2. **Comptez les espèces restantes.** Le montant du mois moins ce qu'il reste dans l'enveloppe, c'est ce que vous avez déjà dépensé. Notez-le en une seule fois, comme une dépense de cette enveloppe.
+3. **Ensuite, notez chaque achat,** qu'il soit payé par carte ou en espèces.
+
+| Enveloppe | Montant mensuel (€) | Espèces restantes (€) | À noter en dépense (€) |
+|---|---|---|---|
+| Courses | 600 | 370 | 230 |
+| Transports | 180 | 110 | 70 |
+| Restos et sorties | 150 | 55 | 95 |
+| **Total** | **930** | **535** | **395** |
+
+Si chaque enveloppe virtuelle affiche le même reste que celle en papier, tout est en place. Votre argent ne bouge pas, il reste dans votre portefeuille ou à la banque : l'application tient les comptes, elle ne garde ni ne transfère d'argent. Vous hésitez encore à abandonner le papier ? Notre comparatif [enveloppes virtuelles ou espèces](/fr/blog/enveloppes-virtuelles-ou-especes/) peut vous aider.
 
 ## Des enveloppes à deux ou pour toute la famille
 
@@ -85,7 +103,7 @@ Premium ajoute des espaces, des personnes et des enveloppes en nombre illimité,
 
 ### Existe-t-il une application budget enveloppes gratuite ?
 
-La version gratuite de Bill Tracker permet de tenir un budget avec jusqu'à 10 enveloppes dans 1 espace, partagé avec jusqu'à 2 personnes, avec les analyses, les dépenses récurrentes et l'export CSV. Premium ajoute des espaces, des personnes et des enveloppes en nombre illimité.
+La version gratuite de Bill Tracker permet de tenir un budget avec jusqu'à 10 enveloppes dans 1 espace, pour 2 personnes maximum, avec les analyses, les dépenses récurrentes et l'export CSV. Premium ajoute des espaces, des personnes et des enveloppes en nombre illimité.
 
 ### Peut-on payer en espèces avec des enveloppes virtuelles ?
 
@@ -99,9 +117,9 @@ Rien d'automatique : le reste n'est pas reporté tout seul. Vous décidez quoi e
 
 Oui. Invitez votre conjoint dans votre espace avec un lien. Vous notez tous les deux dans les mêmes enveloppes, vous voyez les mêmes chiffres, et les analyses montrent qui a dépensé quoi.
 
-### L'application se connecte-t-elle à ma banque ?
+### Qu'est-ce qu'une application d'enveloppes virtuelles ?
 
-Non. Bill Tracker ne se connecte jamais à une banque ni à une carte. Vous saisissez chaque dépense vous-même, et il n'y a aucun compte à créer.
+C'est une application dans laquelle vous répartissez l'argent du mois en catégories, chacune avec sa limite ; chaque achat est déduit de l'une d'elles, comme avec des enveloppes en papier. Dans Bill Tracker, vous saisissez chaque dépense vous-même : aucune connexion à une banque ou à une carte, et aucun compte à créer.
 
 ### Existe-t-il une version Android ?
 

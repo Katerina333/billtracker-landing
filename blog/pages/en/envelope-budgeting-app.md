@@ -1,9 +1,10 @@
 ---
-title: Envelope Budgeting App — The Envelope Method on Your iPhone
+title: Envelope Budgeting App — Your Cash Envelopes, Now on iPhone
 description: An envelope budgeting app for households: give every envelope a monthly amount, log spending in seconds and see what's left. No bank login, free to start.
 date: 2026-11-21
+updated: 2026-12-13
 key: envelope-budgeting-app
-keywords: envelope budgeting app, envelope budget app, digital envelope budgeting, envelope budgeting app free, envelope system app, cash envelope app, envelope budget app for couples, virtual envelope budgeting
+keywords: envelope budgeting app, envelope budget app, digital envelope budgeting, envelope budgeting app free, envelope system budget app, cash envelope app for iPhone, money envelope app, envelope budget app for couples, virtual envelope budgeting
 h1: The envelope budgeting app for your whole household
 lead: Bill Tracker is an envelope budgeting app: split your monthly money into envelopes like groceries, transport and fun, log each purchase in seconds and always see what's left in every envelope.
 navLabel: Envelope budgeting app
@@ -47,6 +48,23 @@ Here's a household two weeks into its budget month, looking at the day-to-day en
 
 One glance says it: groceries and transport are on track, but Eating out has only 31.50 left for the next two weeks. That's the conversation the envelope method is meant to start — before the money is gone, not after.
 
+## Moving your cash envelope system to a budget app
+
+Already using paper envelopes? You can switch in the middle of the month, without starting from scratch:
+
+1. **Copy your envelopes.** Create one in the app for each paper one, with the same name and the same monthly amount.
+2. **Count the cash that's left.** The difference between the monthly amount and what's still in the paper envelope is what you've spent. Log it once, as a single expense in that envelope.
+3. **Log every purchase from then on,** whether you pay by card or in cash.
+
+| Envelope | Monthly amount | Cash left | Log as spent |
+|---|---|---|---|
+| Groceries | 600 | 380 | 220 |
+| Transport | 220 | 140 | 80 |
+| Eating out | 150 | 60 | 90 |
+| **Total** | **970** | **580** | **390** |
+
+If each envelope in the app now shows the same amount left as the paper one, you're set up. Your money stays where it is, in your wallet or at the bank: a money envelope app like this one keeps the count, it doesn't hold or move cash. Not sure you want to give up paper? Compare [cash and digital envelopes](/blog/cash-vs-digital-envelopes/) first.
+
 ## Envelopes for two, or for the whole household
 
 Envelopes work best when everyone who spends from them can see them. In Bill Tracker a **space** has its own members, envelopes, budget and currency. Invite your partner with a link and you both log expenses in the same envelopes and see the same numbers. Kids or grandparents without a phone can be added by name, and insights show who spent what, filtered by person or by envelope.
@@ -85,9 +103,9 @@ Premium adds unlimited spaces, people and envelopes, plus expenses in other curr
 
 ### Is there a free envelope budgeting app?
 
-Bill Tracker's free plan lets you run an envelope budget with up to 10 envelopes in 1 space, shared with up to 2 people, including insights, recurring bills and CSV export. Premium adds unlimited spaces, people and envelopes.
+Bill Tracker's free plan lets you run an envelope budget with up to 10 envelopes in 1 space for up to 2 people, including insights, recurring bills and CSV export. Premium adds unlimited spaces, people and envelopes.
 
-### Can I still use cash with digital envelopes?
+### Can I use it as a cash envelope app and still pay in cash?
 
 Yes. The app doesn't care how you paid: type the amount you spent in cash and choose the envelope, exactly as you would for a card payment.
 
@@ -99,9 +117,9 @@ Nothing automatic — leftover money doesn't roll over by itself. You decide wha
 
 Yes. Invite your partner to your space with a link. You both log expenses in the same envelopes and see the same numbers, and insights show who spent what.
 
-### Does the envelope budgeting app connect to my bank?
+### What is an envelope system budget app?
 
-No. Bill Tracker never connects to a bank or card. You type each expense yourself, and there's no account to create.
+It's a budget app built on the envelope system: the month's money is split into categories, each with its own limit, and every purchase comes out of one of them. In Bill Tracker you type each purchase yourself. It never connects to a bank or card, and there's no account to create.
 
 ### Is there an Android version?
 

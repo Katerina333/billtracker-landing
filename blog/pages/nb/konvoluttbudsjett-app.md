@@ -2,6 +2,7 @@
 title: Konvoluttbudsjett-app — konvoluttmetoden på iPhone
 description: En konvoluttbudsjett-app for hele husstanden: gi hver konvolutt et månedsbeløp, før utgifter på sekunder og se hva som er igjen. Uten bankkobling.
 date: 2026-11-21
+updated: 2026-12-13
 key: envelope-budgeting-app
 keywords: konvoluttbudsjett app, konvoluttmetoden app, digitalt konvoluttbudsjett, budsjett app med konvolutter, konvoluttbudsjett app gratis, digitale konvolutter budsjett, konvoluttmetoden digitalt, konvoluttbudsjett app for par
 h1: Konvoluttbudsjett-appen for hele husstanden
@@ -19,7 +20,7 @@ En konvoluttbudsjett-app tar vare på den gamle ideen med kontantkonvolutter —
 Kontantkonvolutter virker fordi du ser pengene minke. Problemet er at vi betaler nesten alt med kort eller Vipps, deler utgifter med samboeren og ikke har lyst på en skuff full av konvolutter. Et digitalt konvoluttbudsjett beholder det som virker og løser resten:
 
 - **Det spiller ingen rolle hvordan du betalte.** Kort, Vipps, kontanter på loppemarkedet, samboerens kort: du taster beløpet og velger konvolutt.
-- **Alle konvoluttene på ett blikk.** Ingen myntetelling: hver konvolutt viser hva som er brukt og hva som er igjen.
+- **Alle konvoluttene med ett blikk.** Ingen myntetelling: hver konvolutt viser hva som er brukt og hva som er igjen.
 - **Alltid med deg.** Konvoluttene ligger på mobilen når du står i kassa — akkurat når avgjørelsen tas.
 
 ## Slik fungerer konvoluttmetoden i Bill Tracker
@@ -47,6 +48,23 @@ En husstand midt i måneden, med konvoluttene for hverdagen:
 
 Ett blikk holder: mat og transport går etter planen, men Restaurant og fritid har bare 350 kroner igjen for to uker. Det er nettopp den samtalen konvoluttmetoden skal sette i gang — før pengene er borte, ikke etterpå.
 
+## Fra papirkonvolutter til app
+
+Bruker du allerede papirkonvolutter? Du kan bytte midt i måneden uten å begynne på nytt:
+
+1. **Ta med deg konvoluttene.** Lag én konvolutt i appen for hver av dem på papir, med samme navn og samme månedsbeløp.
+2. **Tell kontantene som er igjen.** Månedsbeløpet minus det som ligger i konvolutten, er det du allerede har brukt. Registrer beløpet én gang, som én samlet utgift i den konvolutten.
+3. **Registrer hvert kjøp fra nå av,** enten du betaler med kort, Vipps eller kontanter.
+
+| Konvolutt | Månedsbeløp (kr) | Kontanter igjen (kr) | Føres som utgift (kr) |
+|---|---|---|---|
+| Mat og dagligvarer | 9 000 | 5 600 | 3 400 |
+| Transport | 3 200 | 2 000 | 1 200 |
+| Restaurant og fritid | 2 000 | 700 | 1 300 |
+| **Totalt** | **14 200** | **8 300** | **5 900** |
+
+Viser hver konvolutt i appen det samme som er igjen i papirkonvolutten, er du i gang. Pengene blir der de er, i lommeboka eller i banken: appen holder bare tellingen og verken oppbevarer eller flytter penger. Usikker på om du vil droppe papiret? Les først om [konvoluttmetoden uten kontanter](/nb/blog/konvoluttmetoden-uten-kontanter/).
+
 ## Konvolutter for to eller for hele familien
 
 Konvolutter virker best når alle som bruker av dem, også ser dem. I Bill Tracker har et **område** egne medlemmer, konvolutter, budsjett og valuta. Inviter samboeren med en lenke, så fører dere begge i de samme konvoluttene og ser de samme tallene. Barn eller besteforeldre uten mobil kan legges til med navn, og innsikten viser hvem som brukte hva, filtrert på person eller konvolutt.
@@ -71,7 +89,7 @@ Premium gir ubegrenset med områder, personer og konvolutter, og utgifter i andr
 
 1. **Installer Bill Tracker på iPhone eller iPad.** Ingen konto, ingen e-post, ikke noe passord.
 2. **Lag konvoluttene dine.** Behold de ferdige kategoriene eller gi dem nytt navn, og gi hver et beløp som passer med det du faktisk brukte forrige måned.
-3. **Før hvert kjøp med en gang** og se over konvoluttene én gang i uka. Sett lønn og faste regninger til å gjenta seg, så taster du bare det som endrer seg.
+3. **Registrer hvert kjøp med en gang** og se over konvoluttene én gang i uka. Sett lønn og faste regninger til å gjenta seg, så taster du bare det som endrer seg.
 
 {{app-cta}}
 
@@ -85,7 +103,7 @@ Premium gir ubegrenset med områder, personer og konvolutter, og utgifter i andr
 
 ### Finnes det en gratis konvoluttbudsjett-app?
 
-Med gratisversjonen av Bill Tracker kan du føre et budsjett med opptil 10 konvolutter i 1 område, delt med opptil 2 personer, med innsikt, faste regninger og CSV-eksport. Premium gir ubegrenset med områder, personer og konvolutter.
+Med gratisversjonen av Bill Tracker kan du føre et budsjett med opptil 10 konvolutter i 1 område for opptil 2 personer, med innsikt, faste regninger og CSV-eksport. Premium gir ubegrenset med områder, personer og konvolutter.
 
 ### Kan jeg betale kontant og likevel bruke digitale konvolutter?
 
@@ -99,9 +117,9 @@ Ingenting automatisk: det som er igjen, overføres ikke av seg selv. Du bestemme
 
 Ja. Inviter samboeren til området ditt med en lenke. Dere fører begge i de samme konvoluttene, ser de samme tallene, og innsikten viser hvem som brukte hva.
 
-### Kobles appen til banken min?
+### Hva er en konvoluttbudsjett-app?
 
-Nei. Bill Tracker kobler seg aldri til en bank eller et kort. Du fører hver utgift selv, og du trenger ikke å opprette noen konto.
+Det er en budsjettapp der du fordeler månedens penger på kategorier med hver sin grense, og hvert kjøp trekkes fra én av dem, akkurat som med papirkonvolutter. I Bill Tracker fører du hver utgift selv. Appen kobler seg aldri til en bank eller et kort, og du trenger ikke å opprette noen konto.
 
 ### Finnes det en Android-versjon?
 

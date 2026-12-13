@@ -1,9 +1,10 @@
 ---
-title: Umschlagmethode App — digitale Umschläge für den Haushalt
+title: Umschlagmethode App — Umschläge digital auf dem iPhone
 description: Die Umschlagmethode als App: Jeder Umschlag bekommt ein Monatsbudget, Ausgaben trägst du in Sekunden ein und siehst, was übrig ist. Ohne Kontoanbindung.
 date: 2026-11-21
+updated: 2026-12-13
 key: envelope-budgeting-app
-keywords: Umschlagmethode App, Umschlagmethode digital, Budget App Umschlagmethode, digitale Umschläge App, Umschlagmethode App kostenlos, Cash Stuffing App, Haushaltsbuch App mit Umschlägen, Umschlagmethode App für Paare
+keywords: Umschlagmethode App, Umschlagmethode digital, digitale Umschlagmethode, Budget App Umschlagmethode, digitale Umschläge App, Umschlagmethode App kostenlos, Cash Stuffing App, Haushaltsbuch App mit Umschlägen, Umschlagmethode App für Paare
 h1: Die Umschlagmethode App für den ganzen Haushalt
 lead: Bill Tracker ist eine Umschlagmethode-App: Du teilst dein Monatsgeld auf Umschläge wie Lebensmittel, Mobilität und Freizeit auf, trägst jeden Einkauf in Sekunden ein und siehst bei jedem Umschlag, was noch übrig ist.
 navLabel: Umschlagmethode App
@@ -12,7 +13,7 @@ screen: overview
 order: 4
 ---
 
-Eine Umschlagmethode-App übernimmt die bewährte Idee mit den Bargeld-Umschlägen — jeder Euro hat eine Aufgabe — und lässt das Papier weg. Zu Monatsbeginn legst du fest, wie viel in welchen Umschlag kommt, und jede Ausgabe geht von einem davon ab. Genau darum ist Bill Tracker gebaut: erst die Umschläge, dann alles andere.
+Eine Umschlagmethode-App übernimmt die bewährte Idee mit den Bargeld-Umschlägen — jeder Euro hat eine Aufgabe — und lässt das Papier weg. Zu Monatsbeginn legst du fest, wie viel in welchen Umschlag kommt, und jede Ausgabe geht von einem davon ab. Genau so ist Bill Tracker aufgebaut: erst die Umschläge, dann alles andere.
 
 ## Umschlagmethode digital statt Briefumschläge in der Schublade
 
@@ -46,6 +47,23 @@ Ein Haushalt zur Monatsmitte, mit den Umschlägen für den Alltag:
 | **Summe** | **1.090** | **611,80** | **478,20** |
 
 Ein Blick genügt: Lebensmittel und Mobilität liegen gut im Plan, aber für Essen gehen & Freizeit sind nur noch 28,50 € für zwei Wochen übrig. Genau hier setzt die Umschlagmethode an — bevor das Geld weg ist, nicht danach.
+
+## Vom Papierumschlag in die App umsteigen
+
+Du nutzt schon Umschläge aus Papier? Dann kannst du auch mitten im Monat wechseln, ohne von vorn anzufangen:
+
+1. **Umschläge übernehmen.** Leg in der App für jeden Papierumschlag einen eigenen an, mit demselben Namen und demselben Monatsbetrag.
+2. **Restliches Bargeld zählen.** Monatsbetrag minus Bargeld im Umschlag ergibt, was du schon ausgegeben hast. Trag diese Summe einmal als Ausgabe in den passenden Umschlag ein.
+3. **Ab jetzt jeden Einkauf eintragen,** egal ob du mit Karte oder bar zahlst.
+
+| Umschlag | Monatsbetrag (€) | Bargeld übrig (€) | Als Ausgabe eintragen (€) |
+|---|---|---|---|
+| Lebensmittel | 550 | 340 | 210 |
+| Mobilität | 230 | 150 | 80 |
+| Essen gehen & Freizeit | 160 | 70 | 90 |
+| **Summe** | **940** | **560** | **380** |
+
+Zeigt jeder Umschlag in der App denselben Rest wie sein Gegenstück aus Papier, bist du fertig. Dein Geld bleibt, wo es ist, im Portemonnaie oder auf dem Konto: Die App zählt mit, sie verwahrt oder überweist nichts. Du bist noch unsicher, ob du auf Papier verzichten willst? Hier findest du den Vergleich: [Umschlagmethode digital oder bar](/de/blog/umschlagmethode-digital-oder-bar/).
 
 ## Umschläge zu zweit oder für die ganze Familie
 
@@ -99,9 +117,9 @@ Automatisch nichts — übrig gebliebenes Geld wird nicht automatisch übertrage
 
 Ja. Lade deinen Partner per Link in deinen Bereich ein. Ihr tragt beide in dieselben Umschläge ein, seht dieselben Zahlen, und die Auswertungen zeigen, wer was ausgegeben hat.
 
-### Braucht die Umschlagmethode App eine Kontoanbindung?
+### Was ist die digitale Umschlagmethode?
 
-Nein. Bill Tracker verbindet sich nie mit einer Bank oder Karte. Du trägst jede Ausgabe selbst ein, und ein Benutzerkonto musst du auch nicht anlegen.
+Das Prinzip ist dasselbe wie bei Papierumschlägen: Du teilst dein Monatsgeld auf Kategorien mit festem Betrag auf, und jede Ausgabe geht von einer davon ab. Nur führst du die Umschläge auf dem Handy. In Bill Tracker trägst du jede Ausgabe selbst ein, ganz ohne Kontoanbindung und ohne Benutzerkonto.
 
 ### Gibt es eine Android-Version?
 
