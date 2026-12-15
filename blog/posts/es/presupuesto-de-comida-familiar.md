@@ -1,10 +1,11 @@
 ---
-title: Presupuesto de comida familiar: cómo fijarlo y que dure
-description: Cómo fijar el presupuesto de comida familiar con tus propios tickets, repartirlo por semanas y llegar al siguiente cobro, con ejemplo para una familia de 4.
+title: Presupuesto de comida familiar para 2, 3, 4 o 5 personas
+description: Calcula el presupuesto de comida familiar para 2, 3, 4 o 5 personas con tus propios tickets, repártelo por semanas y llega al siguiente cobro. Con ejemplos.
 date: 2026-11-22
+updated: 2026-12-15
 key: grocery-budget
 cluster: family-budget-app
-keywords: presupuesto de comida familiar, presupuesto comida familia 4, presupuesto de despensa, cuánto gastar en comida al mes, presupuesto semanal de comida, gasto en supermercado familia, cómo ahorrar en la compra
+keywords: presupuesto de comida familiar, cuánto gasta una familia de 4 personas al mes en comida, cuánto gasta una familia de 5 personas al mes en comida, gasto mensual comida familia 3 personas, presupuesto comida 2 personas, presupuesto de despensa, cuánto gastar en comida al mes, presupuesto semanal de comida, cómo ahorrar en la compra
 ---
 
 El presupuesto de comida familiar que funciona sale de tus propios tickets, no de la media de otras familias. Suma lo que tu familia gastó de verdad en comida en los dos últimos meses, recórtalo un poco y divide la cantidad mensual en límites semanales. Después, anota cada compra y revisa la cifra una vez por semana: así el dinero llega hasta el siguiente cobro.
@@ -13,15 +14,15 @@ La comida es uno de los sobres que más fácilmente se descontrolan en una famil
 
 ## Por qué no hay un presupuesto de comida correcto para una familia de 4
 
-Quien busca cuánto gastar en comida al mes con cuatro personas espera una cifra. No hay ninguna que sirva. La ciudad, la edad de los niños, cuánto cocinas en casa, si comen en el comedor escolar o llevan táper, las dietas especiales: todo eso mueve el total mucho más que el número de personas.
+Quien busca cuánto gastar en comida al mes con cuatro personas espera una cifra. No hay ninguna que sirva. La ciudad, la edad de los niños, cuánto cocinas en casa, si comen en el comedor escolar o llevan táper, las dietas especiales: por todo eso, dos familias del mismo tamaño pueden gastar cantidades muy distintas.
 
-Una media puede servir como comprobación aproximada, pero tu propio gasto es mejor punto de partida: ya incluye tu supermercado, tus precios y el apetito de tus hijos. Y es difícil fallar con una cantidad con la que ya has vivido.
+Una media puede servir como comprobación aproximada, pero tu propio gasto es mejor punto de partida: ya incluye tu supermercado, tus precios y el apetito de tus hijos. Y es más fácil cumplir con una cantidad que ya te ha alcanzado otras veces.
 
 ## Paso 1: suma dos meses de gasto real en comida
 
 Revisa los movimientos de la tarjeta y los tickets de los dos últimos meses y saca cada compra de comida. Agrúpalas en unos pocos bloques para ver adónde fue el dinero:
 
-- **La compra grande** de la semana – la despensa, como dicen en México
+- **La compra grande** de la semana (en México, la despensa)
 - **Compras pequeñas** – pan, leche, fruta, "solo un par de cosas"
 - **Limpieza e higiene** – si las compras junto con la comida
 - **Picoteo fuera de casa** – panadería, gasolinera, máquina de la escuela
@@ -44,6 +45,22 @@ Parte de la media y recorta donde se escapa el dinero, no donde está la comida.
 
 Así que la familia fija **un presupuesto de comida de 700 € al mes**. Para cuatro personas son 175 € por persona: una cifra útil para comparar meses o ajustar el presupuesto cuando llega un bebé o el adolescente empieza a comer por dos.
 
+## Presupuesto de comida al mes para 2, 3, 4 o 5 personas
+
+El doble de personas no significa el doble de gasto. Hay cosas que cuestan casi lo mismo, sin importar cuántas personas vivan en casa: productos de limpieza, aceite, harina, especias. Lo demás crece con cada persona que se sienta a la mesa. Por eso conviene dividir la cifra en tres partes: una base común, una parte por adulto y otra por niño.
+
+En el ejemplo, los 700 € salen de 80 € de base común, 180 € por adulto y 130 € por niño. Con el mismo supermercado y las mismas costumbres, otros hogares quedarían así:
+
+| Hogar | Cálculo | Presupuesto de comida al mes |
+|---|---|---|
+| 2 adultos | 80 + 2 × 180 | 440 € |
+| 1 adulto y 1 niño | 80 + 180 + 130 | 390 € |
+| 2 adultos y 1 niño | 80 + 2 × 180 + 130 | 570 € |
+| 2 adultos y 2 niños | 80 + 2 × 180 + 2 × 130 | 700 € |
+| 2 adultos y 3 niños | 80 + 2 × 180 + 3 × 130 | 830 € |
+
+Son los números de una familia de ejemplo, no una norma. Pon tus propias cantidades, en tu moneda: un adolescente suele contar como un adulto, y un niño pequeño, menos que uno en edad escolar. A los dos meses, tus tickets corregirán el cálculo.
+
 ## Paso 3: repártelo por semanas
 
 Un límite mensual cuesta sentirlo un martes. Uno semanal, no. Cuenta las semanas desde el día de cobro y dale una cantidad a cada una:
@@ -59,7 +76,7 @@ Un límite mensual cuesta sentirlo un martes. Uno semanal, no. Cuenta las semana
 
 La primera semana recibe más porque es cuando se llena la alacena. Si tu mes de presupuesto va de cobro a cobro en lugar del día 1 al 31, las semanas coinciden con el momento en que el dinero llega de verdad. Si cobras por quincena, haz lo mismo con dos bloques de dos semanas.
 
-Si una semana termina por debajo del límite, deja la diferencia en el sobre: es tu colchón para la semana de la tarta de cumpleaños o la fiesta del cole.
+Si una semana termina por debajo del límite, deja la diferencia en el sobre: es tu colchón para la semana del pastel de cumpleaños o la fiesta de la escuela.
 
 ## Paso 4: anota cada compra, la haga quien la haga
 
@@ -78,7 +95,7 @@ Una libreta o una hoja de cálculo compartida sirven. Una app en los dos teléfo
 Una vez por semana, mira tres cosas:
 
 1. **Ritmo.** ¿El sobre va más o menos donde dicen las semanas? Si vas por el día 14 desde el cobro y se ha ido el 65 %, las dos semanas siguientes necesitan un plan, no esperanza.
-2. **Compras pequeñas.** ¿Cuántas salidas rápidas al súper hubo? Cinco compras pequeñas de 15 € suelen costar más que lo que se olvidó.
+2. **Compras pequeñas.** ¿Cuántas salidas rápidas al súper hubo? Cinco compras pequeñas de 15 € suelen costar más que el producto que se te olvidó.
 3. **La semana que viene.** Cumpleaños, visitas, una excursión con almuerzo. Apúntalo ya en la lista.
 
 A fin de mes, compara el plan con lo que pasó y ajusta la cantidad del mes siguiente. En Bill Tracker, las estadísticas muestran tus principales categorías de gasto y el cambio respecto al mes anterior, y el filtro por sobre o por persona enseña quién hizo qué compras.
@@ -90,7 +107,7 @@ Nada de esto es obligatorio: elige las dos o tres ideas que encajen con tu famil
 - **Planea las cenas de la semana antes de la compra grande** y haz la lista a partir de ahí.
 - **Una compra grande, una pequeña.** Menos viajes, menos extras en el carrito.
 - **Cocina el doble y congela la mitad** un día más tranquilo.
-- **Mira la nevera antes de escribir la lista.**
+- **Mira el refrigerador (o la nevera) antes de escribir la lista.**
 - **Dales a los niños una pequeña cantidad para golosinas** dentro del sobre Comida: así el "¿me lo compras?" tiene respuesta.
 - **Que lo que no es comida se vea.** Si la limpieza se compra con la comida, decide si comparte sobre o tiene uno propio.
 
@@ -98,9 +115,13 @@ Para el presupuesto completo de la casa alrededor de este sobre, mira la guía d
 
 ## Preguntas frecuentes
 
-### ¿Cuánto debe gastar en comida al mes una familia de 4?
+### ¿Cuánto gasta una familia de 4 personas al mes en comida?
 
 No hay una cantidad correcta para todos: los precios, la edad de los niños y cuánto cocinas en casa lo cambian todo. Suma dos meses de tu propio gasto en comida, saca la media y recórtala un poco. Esa cifra encaja con tu familia mucho mejor que cualquier media nacional.
+
+### ¿Cuánto gasta una familia de 5 personas al mes en comida?
+
+Depende de los precios de tu ciudad, de la edad de los niños y de cuánto cocinas, así que parte de lo que ya gastas y suma una parte por cada niño adicional. En el ejemplo de arriba, la familia pasa de 700 € con dos niños a 830 € con tres.
 
 ### ¿Cómo hago un presupuesto semanal de comida?
 

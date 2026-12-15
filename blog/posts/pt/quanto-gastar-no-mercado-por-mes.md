@@ -1,25 +1,26 @@
 ---
-title: Quanto gastar no mercado por mês: o orçamento da família
-description: Quanto gastar no mercado por mês: calcule pelos cupons da sua família, divida por semana e chegue ao salário com folga. Exemplo para uma família de quatro.
+title: Quanto gastar no mercado por mês: família de 2, 3, 4 ou 5
+description: Quanto gastar no mercado por mês com 2, 3, 4 ou 5 pessoas em casa: calcule pelos cupons da família, divida por semana e chegue ao próximo salário. Com exemplos.
 date: 2026-11-22
+updated: 2026-12-15
 key: grocery-budget
 cluster: family-budget-app
-keywords: quanto gastar no mercado por mês, gastos com mercado, orçamento de mercado, quanto uma família gasta no mercado, gastos com supermercado família de 4, como diminuir gastos com mercado, compra do mês
+keywords: quanto gastar no mercado por mês, quanto uma família de 4 pessoas gasta no mercado, quanto uma família de 3 pessoas gasta no mercado, quanto um casal gasta no mercado por mês, gastos com mercado, orçamento de mercado, gastos com supermercado família de 4, como diminuir gastos com mercado, compra do mês
 ---
 
-Quanto gastar no mercado por mês, quem responde melhor são os cupons fiscais da sua própria família, não a média dos outros. Somem quanto vocês realmente gastaram com mercado nos últimos dois meses, corte um pouco e divida o valor do mês em limites semanais. Depois, anotem cada compra e olhem o número uma vez por semana – é isso que faz o dinheiro durar até o próximo salário.
+Quanto gastar no mercado por mês, quem responde melhor são os cupons fiscais da sua própria família, não a média dos outros. Somem quanto vocês realmente gastaram com mercado nos últimos dois meses, cortem um pouco e dividam o valor do mês em limites semanais. Depois, anotem cada compra e olhem o número uma vez por semana – é isso que faz o dinheiro durar até o próximo salário.
 
 O mercado é um dos envelopes que mais facilmente estouram nas famílias. O motivo é simples: o dinheiro sai em valores pequenos, várias pessoas compram e ninguém vê o total até ele acabar. Os passos abaixo resolvem exatamente isso.
 
 ## Por que não existe um valor certo para uma família de 4
 
-Quem pesquisa quanto uma família gasta no mercado espera um número. Não existe um número útil. Cidade, idade das crianças, quanto vocês cozinham em casa, se as crianças comem na escola ou levam lancheira, restrições alimentares – tudo isso mexe mais no total do que o número de pessoas.
+Quem pesquisa quanto uma família gasta no mercado espera um número. Não existe um número útil. Cidade, idade das crianças, quanto vocês cozinham em casa, se as crianças comem na escola ou levam lancheira, restrições alimentares – por isso, duas famílias do mesmo tamanho podem gastar valores bem diferentes.
 
-Uma média pode servir de checagem grosseira, mas os gastos de vocês são um ponto de partida melhor: já incluem o seu mercado, os seus preços e o apetite dos seus filhos. E é difícil falhar com um valor com o qual vocês já viveram.
+Uma média pode servir de checagem grosseira, mas os gastos de vocês são um ponto de partida melhor: já incluem o seu mercado, os seus preços e o apetite dos seus filhos. E é mais fácil cumprir um valor que já deu para o mês.
 
 ## Passo 1: somem dois meses de gastos reais com mercado
 
-Passem pelos extratos do cartão e pelos cupons dos últimos dois meses e separem cada compra de mercado. Organizem em alguns grupos para ver para onde o dinheiro foi:
+Repassem os extratos do cartão e os cupons dos últimos dois meses e separem cada compra de mercado. Organizem em alguns grupos para ver para onde o dinheiro foi:
 
 - **A compra do mês** – o carrinho grande logo depois do salário
 - **Reposição** – padaria, feira, hortifrúti, o "só umas coisinhas"
@@ -38,13 +39,29 @@ Decidam agora o que conta como mercado e mantenham isso. Restaurante e delivery 
 
 A média é de R$ 1.890 por mês. É o que essa família gasta de verdade, antes de qualquer plano.
 
-## Passo 2: defina o orçamento de mercado do mês
+## Passo 2: definam o orçamento de mercado do mês
 
 Partam da média e cortem onde o dinheiro escapa, não onde está a comida. No exemplo, a compra do mês é estável; quem desequilibra o mês são as reposições e os lanches. Tirar cerca de R$ 90 por mês daí é realista. Cortar 30% no papel costuma significar envelope vazio já na terceira semana.
 
 A família define então **um orçamento de mercado de R$ 1.800 por mês**. Para quatro pessoas, são R$ 450 por pessoa – um número útil para comparar meses ou ajustar o orçamento quando chega um bebê ou o adolescente começa a comer por dois.
 
-## Passo 3: divida por semana
+## Quanto gastar no mercado por mês com 2, 3, 4 ou 5 pessoas
+
+O dobro de gente em casa não significa o dobro de gasto. Algumas coisas custam quase o mesmo para qualquer tamanho de família: produtos de limpeza, óleo, farinha, temperos. O resto cresce a cada pessoa na mesa. Por isso, dividam o valor em três partes: uma base comum, uma parte por adulto e uma por criança.
+
+No exemplo, os R$ 1.800 são R$ 200 de base comum, R$ 460 por adulto e R$ 340 por criança. Com o mesmo mercado e os mesmos hábitos, outras casas ficariam assim:
+
+| Casa | Conta | Orçamento de mercado por mês |
+|---|---|---|
+| 2 adultos | 200 + 2 × 460 | R$ 1.120 |
+| 1 adulto e 1 criança | 200 + 460 + 340 | R$ 1.000 |
+| 2 adultos e 1 criança | 200 + 2 × 460 + 340 | R$ 1.460 |
+| 2 adultos e 2 crianças | 200 + 2 × 460 + 2 × 340 | R$ 1.800 |
+| 2 adultos e 3 crianças | 200 + 2 × 460 + 3 × 340 | R$ 2.140 |
+
+São os números de uma família de exemplo, não uma regra. Coloquem os valores de vocês: um adolescente costuma contar como adulto, e uma criança pequena, menos do que uma em idade escolar. Depois de dois meses, os cupons corrigem a estimativa.
+
+## Passo 3: dividam por semana
 
 Um limite mensal é difícil de sentir numa terça-feira. Um semanal, não. Contem as semanas a partir do dia do salário – o quinto dia útil, para muita gente – e deem um valor a cada uma:
 
@@ -77,7 +94,7 @@ Um caderno ou uma planilha compartilhada resolve. Um app nos dois celulares é m
 
 Uma vez por semana, olhem três coisas:
 
-1. **Ritmo.** O envelope está mais ou menos onde as semanas dizem que deveria estar? Se é o 14º dia depois do salário e 65% já foram, as próximas duas semanas precisam de um plano, não de esperança.
+1. **Ritmo.** O envelope está mais ou menos onde as semanas dizem que deveria estar? Se é o 14º dia depois do salário e 85% já foram, as próximas duas semanas precisam de um plano, não de esperança.
 2. **Reposições.** Quantas idas rápidas ao mercado foram? Cinco reposições de R$ 40 muitas vezes custam mais do que o item esquecido.
 3. **Próxima semana.** Aniversários, visitas, passeio da escola com lanche. Coloquem na lista agora.
 
@@ -92,7 +109,7 @@ Nada disso é regra – escolham as duas ou três ideias que combinam com a fam�
 - **Cozinhem em dobro e congelem metade** num dia mais tranquilo.
 - **Olhem a geladeira e o armário** antes de escrever a lista.
 - **Deem às crianças um valor pequeno para guloseimas** dentro do envelope Mercado – assim o "posso levar?" tem resposta.
-- **Deixem o que não é comida visível.** Se limpeza e higiene vêm junto com a comida, decidam se ficam no mesmo envelope ou num separado.
+- **Deixem visível o que não é comida.** Se limpeza e higiene vêm junto com a comida, decidam se ficam no mesmo envelope ou num separado.
 
 Para o orçamento completo da casa em volta desse envelope, vejam o guia [como fazer orçamento familiar](/pt/blog/como-fazer-orcamento-familiar/); se ainda não sabem para onde vai o dinheiro, comecem pelo [controle de gastos mensais](/pt/blog/controle-de-gastos-mensais/).
 
@@ -101,6 +118,10 @@ Para o orçamento completo da casa em volta desse envelope, vejam o guia [como f
 ### Quanto uma família de 4 pessoas gasta no mercado por mês?
 
 Não existe um valor certo para todo mundo: preços, idade das crianças e quanto vocês cozinham em casa mudam tudo. Somem dois meses dos seus próprios gastos com mercado, tirem a média e cortem um pouco. Esse valor serve muito melhor para a família de vocês do que qualquer média nacional.
+
+### Quanto um casal gasta no mercado por mês?
+
+O melhor número é a média dos últimos dois meses de vocês. Se a base for o orçamento de uma casa maior, não cortem simplesmente pela metade: mantenham a base comum e contem uma parte por pessoa. No exemplo acima, dois adultos ficam em R$ 1.120 por mês, e a família de quatro, em R$ 1.800.
 
 ### Como fazer um orçamento de mercado semanal?
 

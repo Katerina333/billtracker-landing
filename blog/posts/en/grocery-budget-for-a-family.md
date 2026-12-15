@@ -1,19 +1,20 @@
 ---
-title: Grocery Budget for a Family: How to Set One That Lasts
-description: How to set a grocery budget for a family from your own receipts, split it into weekly amounts and keep to it — with a worked example for a family of four.
+title: Grocery Budget for a Family of 2, 3, 4 or 5: Work Out Yours
+description: Work out a grocery budget for a family of 2, 3, 4 or 5 from your own receipts, split it into weekly amounts and make it last to payday — with worked examples.
 date: 2026-11-22
+updated: 2026-12-15
 key: grocery-budget
 cluster: family-budget-app
-keywords: grocery budget for a family, how to budget groceries, grocery budget for family of 4, how much to spend on groceries, weekly grocery budget, monthly grocery budget, food budget for a family
+keywords: grocery budget for a family, how to budget groceries, grocery budget for family of 4, how much should a family of 2 spend on groceries, grocery budget for 2, grocery budget for family of 3, grocery budget for family of 5, how much to spend on groceries, weekly grocery budget, monthly grocery budget
 ---
 
 The right grocery budget for a family is the one that comes from your own receipts, not from someone else's average. Add up what you actually spent on groceries in the last two months, trim it gently, and split the monthly amount into weekly limits. Then log every shop and check the number once a week — that's what makes it last to payday.
 
-Groceries are one of the envelopes families blow most easily, for a simple reason: it's spent in many small amounts, by several people, and nobody sees the total until it's gone. The steps below fix exactly that.
+Groceries are one of the envelopes families blow most easily, for a simple reason: the money is spent in many small amounts, by several people, and nobody sees the total until it's gone. The steps below fix exactly that.
 
 ## Why there's no "right" grocery budget for a family of 4
 
-Searches for "grocery budget for a family of 4" usually hope for one number. There isn't a useful one. Where you live, how old the kids are, how much you cook, whether lunch is eaten at school or packed at home, dietary needs — each of these moves the total more than family size does.
+Searches for "grocery budget for a family of 4" usually hope for one number. There isn't a useful one. Where you live, how old the kids are, how much you cook, whether lunch is eaten at school or packed at home, dietary needs — because of all this, two families of the same size can end up with very different totals.
 
 An average can still be a rough cross-check, but your own spending is a better starting point for two reasons: it already reflects your shop, your prices and your kids' appetites, and it's hard to fail against a number you've already lived with.
 
@@ -43,6 +44,22 @@ The average is 980 a month. That is what this family really spends — before an
 Start from your average and trim where the money leaks, not where the food is. In the example, the big shops are steady; top-ups and snacks are where the month goes off track. A cut of about 3% — 30 a month — taken from those two groups is realistic. Cutting 30% on paper usually means a blown envelope by the third week.
 
 So the family sets a **monthly grocery budget of 950**. For a family of four that's about 240 per person a month — a handy figure to compare months later, or to adjust when a baby arrives or a teenager starts eating twice as much.
+
+## Grocery budget for a family of 2, 3, 4 or 5
+
+When the household changes size, the grocery budget doesn't simply double or halve. Some things cost about the same however many you are: cleaning products, oil, flour, spices. The rest grows with every person at the table. So split your number into three parts: a shared amount, a share per adult and a share per child.
+
+In our example, the 950 breaks down into 90 shared, 250 per adult and 180 per child. With the same shop and the same habits, other households would come out like this:
+
+| Household | How it adds up | Monthly grocery budget |
+|---|---|---|
+| 2 adults | 90 + 2 × 250 | 590 |
+| 1 adult, 1 child | 90 + 250 + 180 | 520 |
+| 2 adults, 1 child | 90 + 2 × 250 + 180 | 770 |
+| 2 adults, 2 children | 90 + 2 × 250 + 2 × 180 | 950 |
+| 2 adults, 3 children | 90 + 2 × 250 + 3 × 180 | 1,130 |
+
+These are one family's numbers, not a norm. Put your own shares in: a teenager usually counts as an adult, a toddler as less than a schoolchild. After two months, your receipts will correct the estimate.
 
 ## Step 3: Split it into weekly amounts
 
@@ -101,6 +118,10 @@ For the whole household budget around this envelope, see our guide on [how to ma
 ### How much should a family of 4 spend on groceries a month?
 
 There's no single right amount — prices, children's ages and how much you cook all change it. Add up two months of your own grocery spending, take the average and trim it slightly. That number fits your family far better than a national average.
+
+### How much should a family of 2 spend on groceries?
+
+Start from your own two-month average. If you're estimating from a bigger household, don't just halve the budget: keep the shared basics in full and count one share per person. In the example above, two adults come to 590 a month, while the family of four spends 950.
 
 ### How do I make a weekly grocery budget?
 

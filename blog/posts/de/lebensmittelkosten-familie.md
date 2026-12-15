@@ -1,10 +1,11 @@
 ---
-title: Lebensmittelkosten für die Familie: ein Budget, das hält
-description: Lebensmittelkosten für die Familie realistisch planen: aus den eigenen Kassenbons, auf Wochen verteilt, bis zum Gehalt – mit Rechenbeispiel für vier Personen.
+title: Lebensmittelkosten Familie: Budget für 2, 3, 4 und 5 Personen
+description: Lebensmittelkosten pro Monat für 2, 3, 4 oder 5 Personen aus den eigenen Kassenbons berechnen, auf Wochen verteilen und bis zum Gehalt auskommen.
 date: 2026-11-22
+updated: 2026-12-15
 key: grocery-budget
 cluster: family-budget-app
-keywords: Lebensmittelkosten Familie, wie viel Geld für Lebensmittel im Monat, Lebensmittelkosten vierköpfige Familie, Lebensmittelbudget, Haushaltsgeld Lebensmittel, Wochenbudget Lebensmittel, Lebensmittelkosten pro Monat
+keywords: Lebensmittelkosten Familie, wie viel Geld für Lebensmittel im Monat, Lebensmittelkosten pro Monat 2 Personen, wie viel Geld für Lebensmittel 2 Personen, Lebensmittelkosten vierköpfige Familie, 5-köpfige Familie Lebensmittel Monat, Lebensmittelbudget, Haushaltsgeld Lebensmittel, Wochenbudget Lebensmittel
 ---
 
 Die Lebensmittelkosten eurer Familie plant ihr am besten mit euren eigenen Kassenbons, nicht mit dem Durchschnitt anderer Haushalte. Rechnet zusammen, was ihr in den letzten zwei Monaten wirklich für Lebensmittel ausgegeben habt, zieht ein wenig ab und teilt den Monatsbetrag in Wochenbeträge auf. Dann tragt ihr jeden Einkauf ein und schaut einmal pro Woche auf den Stand – so reicht das Geld bis zum nächsten Gehalt.
@@ -13,7 +14,7 @@ Lebensmittel gehören zu den Umschlägen, die in Familien am leichtesten vor Mon
 
 ## Warum es die eine richtige Zahl für die Lebensmittelkosten einer vierköpfigen Familie nicht gibt
 
-Wer sucht, wie viel Geld für Lebensmittel im Monat normal ist, hofft meist auf eine Zahl. Eine brauchbare gibt es nicht. Wohnort, Alter der Kinder, wie viel ihr selbst kocht, ob die Kinder in Kita oder Schule mittags essen oder Brotdosen mitnehmen, Unverträglichkeiten – das alles verschiebt die Summe stärker als die Zahl der Personen.
+Wer sucht, wie viel Geld für Lebensmittel im Monat normal ist, hofft meist auf eine Zahl. Eine brauchbare gibt es nicht. Wohnort, Alter der Kinder, wie viel ihr selbst kocht, ob die Kinder in Kita oder Schule mittags essen oder Brotdosen mitnehmen, Unverträglichkeiten – deshalb geben zwei gleich große Familien oft ganz unterschiedlich viel aus.
 
 Ein Durchschnittswert taugt höchstens als grobe Gegenprobe. Eure eigenen Ausgaben sind der bessere Start: Sie enthalten schon euren Supermarkt, eure Preise und den Appetit eurer Kinder. Und an einem Betrag, mit dem ihr schon einmal ausgekommen seid, scheitert ihr nicht so leicht.
 
@@ -43,6 +44,22 @@ Im Schnitt sind das 955 € im Monat. So viel gibt diese Familie tatsächlich au
 Startet beim Durchschnitt und kürzt dort, wo das Geld versickert, nicht dort, wo das Essen ist. Im Beispiel sind die Wocheneinkäufe stabil; Zwischeneinkäufe und Snacks bringen den Monat durcheinander. Dort rund 55 € im Monat einzusparen ist realistisch. 30 % weniger auf dem Papier heißt meistens: In der dritten Woche ist der Umschlag leer.
 
 Die Familie legt also **900 € im Monat für Lebensmittel und Drogerie** fest. Bei vier Personen sind das 225 € pro Kopf – eine praktische Zahl, um Monate zu vergleichen oder das Budget anzupassen, wenn ein Baby kommt oder der Teenager plötzlich für zwei isst.
+
+## Lebensmittelkosten pro Monat für 2, 3, 4 und 5 Personen
+
+Doppelt so viele Personen heißt nicht doppelt so hohe Kosten. Manches kostet fast gleich viel, egal wie viele ihr seid: Putzmittel, Öl, Mehl, Gewürze. Der Rest wächst mit jeder Person am Tisch. Teilt euren Betrag deshalb in drei Teile: einen gemeinsamen Sockel, einen Anteil pro Erwachsenen und einen pro Kind.
+
+Im Beispiel setzen sich die 900 € aus 100 € Sockel, 230 € pro Erwachsenen und 170 € pro Kind zusammen. Mit demselben Supermarkt und denselben Gewohnheiten ergäbe das für andere Haushalte:
+
+| Haushalt | Rechnung | Budget pro Monat |
+|---|---|---|
+| 2 Erwachsene | 100 + 2 × 230 | 560 € |
+| 1 Erwachsener, 1 Kind | 100 + 230 + 170 | 500 € |
+| 2 Erwachsene, 1 Kind | 100 + 2 × 230 + 170 | 730 € |
+| 2 Erwachsene, 2 Kinder | 100 + 2 × 230 + 2 × 170 | 900 € |
+| 2 Erwachsene, 3 Kinder | 100 + 2 × 230 + 3 × 170 | 1.070 € |
+
+Das sind die Zahlen einer Beispielfamilie, kein Richtwert. Setzt eure eigenen Anteile ein: Ein Teenager zählt meist wie ein Erwachsener, ein Kleinkind weniger als ein Schulkind. Nach zwei Monaten korrigieren eure Kassenbons die Schätzung.
 
 ## Schritt 3: Auf Wochen verteilen
 
@@ -101,6 +118,10 @@ Wie das ganze Familienbudget um diesen Umschlag herum aussieht, steht im Artikel
 ### Wie viel Geld braucht eine vierköpfige Familie für Lebensmittel im Monat?
 
 Eine allgemein richtige Summe gibt es nicht – Preise, Alter der Kinder und wie viel ihr selbst kocht, verändern alles. Rechnet zwei Monate eurer eigenen Lebensmittelausgaben zusammen, nehmt den Durchschnitt und kürzt ihn leicht. Dieser Betrag passt viel besser zu eurer Familie als ein bundesweiter Mittelwert.
+
+### Wie viel Geld für Lebensmittel brauchen 2 Personen im Monat?
+
+Am genauesten sagt es euch der Durchschnitt eurer letzten zwei Monate. Wer von einem größeren Haushalt aus schätzt, sollte den Betrag nicht einfach halbieren: Der Sockel bleibt, dazu kommt ein Anteil pro Person. Im Beispiel oben sind das 560 € für zwei Erwachsene, gegenüber 900 € für die vierköpfige Familie.
 
 ### Wie erstelle ich ein Wochenbudget für Lebensmittel?
 

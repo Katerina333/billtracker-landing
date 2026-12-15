@@ -1,10 +1,11 @@
 ---
-title: Matbudsjett for familien: slik setter dere et som holder
-description: Slik lager dere et matbudsjett for familien ut fra egne kvitteringer, deler det på uker og holder det til lønning – med et regneeksempel for 2 voksne og 2 barn.
+title: Matbudsjett for familie på 2, 3, 4 og 5: regn ut deres eget
+description: Matbudsjett for 2 voksne, 2 voksne og 1 barn, 2 voksne og 2 barn eller flere: regn ut beløpet fra egne kvitteringer og del det på uker. Med eksempler i kroner.
 date: 2026-11-22
+updated: 2026-12-15
 key: grocery-budget
 cluster: family-budget-app
-keywords: matbudsjett, matbudsjett familie, matbudsjett 2 voksne og 2 barn, familiebudsjett mat, hvor mye bruker en familie på mat, ukebudsjett mat, budsjett dagligvarer
+keywords: matbudsjett, matbudsjett 2 voksne 2 barn, matbudsjett 2 voksne, matbudsjett 2 voksne 1 barn, matbudsjett 1 voksen 1 barn, matbudsjett familie på 4, matbudsjett familie på 3, hvor mye bruker en familie på 4 på mat i måneden, normalt matbudsjett, ukebudsjett mat
 ---
 
 Et matbudsjett som holder, lager dere ut fra egne kvitteringer, ikke ut fra andres gjennomsnitt. Legg sammen hva familien faktisk har brukt på dagligvarer de siste to månedene, trim litt, og del månedsbeløpet opp i ukebeløp. Deretter fører dere hvert innkjøp og sjekker tallet én gang i uka – da rekker pengene til neste lønning.
@@ -13,9 +14,9 @@ Mat er en av konvoluttene som lettest sprekker i familier. Grunnen er enkel: pen
 
 ## Hvorfor det ikke finnes ett riktig matbudsjett for 2 voksne og 2 barn
 
-De som søker etter «matbudsjett 2 voksne og 2 barn», håper som regel på ett tall. Det finnes ikke ett nyttig tall. Hvor dere bor, hvor gamle barna er, hvor mye dere lager fra bunnen, om barna har med matpakke, allergier og spesialkost – alt dette flytter summen mer enn antall personer gjør.
+De som søker etter «matbudsjett 2 voksne og 2 barn», håper som regel på ett tall. Det finnes ikke ett nyttig tall. Hvor dere bor, hvor gamle barna er, hvor mye dere lager fra bunnen, om barna har med matpakke, allergier og spesialkost – derfor kan to like store familier bruke svært ulike beløp.
 
-SIFOs referansebudsjett kan være en grei sjekk på om dere er i nærheten, men deres egne tall er et bedre utgangspunkt: de tar allerede med butikken dere handler i, prisene der og hvor mye barna faktisk spiser. Og et beløp dere allerede har levd med, er vanskelig å «feile» på.
+[SIFOs referansebudsjett](https://www.oslomet.no/om/sifo/referansebudsjettet) kan være en grei sjekk på om dere er i nærheten. Husk bare at det forutsetter at all mat spises hjemme. Deres egne tall er et bedre utgangspunkt: de tar allerede med butikken dere handler i, prisene der og hvor mye barna faktisk spiser. Og et beløp dere allerede har levd med, er vanskelig å «feile» på.
 
 ## Steg 1: Legg sammen to måneder med faktisk matforbruk
 
@@ -44,6 +45,22 @@ Start med snittet og kutt der pengene lekker, ikke der maten er. I eksempelet er
 
 Familien setter derfor **et matbudsjett på 12 500 kroner i måneden**. For fire personer blir det drøyt 3 100 kroner per person – et nyttig tall når dere skal sammenligne måneder, eller når det kommer en baby eller tenåringen plutselig spiser for to.
 
+## Matbudsjett for 2 voksne, med og uten barn
+
+Matbudsjettet blir ikke dobbelt så stort når husstanden blir det. Noe koster omtrent det samme uansett hvor mange dere er: vaskemidler, olje, mel og krydder. Resten øker for hver person rundt bordet. Del derfor beløpet i tre: en felles del, en del per voksen og en del per barn.
+
+I eksempelet består de 12 500 kronene av 1 500 felles, 3 200 per voksen og 2 300 per barn. Med samme butikk og samme vaner ville andre husstander havnet her:
+
+| Husstand | Slik regner dere | Matbudsjett per måned, kr |
+|---|---|---|
+| 2 voksne | 1 500 + 2 × 3 200 | 7 900 |
+| 1 voksen og 1 barn | 1 500 + 3 200 + 2 300 | 7 000 |
+| 2 voksne og 1 barn | 1 500 + 2 × 3 200 + 2 300 | 10 200 |
+| 2 voksne og 2 barn | 1 500 + 2 × 3 200 + 2 × 2 300 | 12 500 |
+| 2 voksne og 3 barn | 1 500 + 2 × 3 200 + 3 × 2 300 | 14 800 |
+
+Dette er tallene til én familie, ikke en norm. Sett inn deres egne: En tenåring regnes gjerne som en voksen, en toåring som mindre enn et skolebarn. Etter to måneder vil kvitteringene justere anslaget.
+
 ## Steg 3: Del det opp i uker
 
 En månedsramme er vanskelig å kjenne på en tirsdag. En ukeramme er ikke det. Tell ukene fra lønningsdagen og gi hver uke et beløp:
@@ -71,7 +88,7 @@ Planen virker bare hvis konvolutten viser sannheten. Det betyr at hvert dagligva
 
 {{app-cta}}
 
-En notatbok eller et felles regneark fungerer. En app på begge mobilene går fortere: I [Bill Tracker](/nb/familiebudsjett-app/) lager dere en konvolutt for mat med et månedsbudsjett, og alle i familiens område fører et kjøp med beløp → konvolutt → lagre – også uten nett, eller med Siri: «Log expense in Bill Tracker». Alle ser med en gang hva som er igjen. Vil dere se tydelig hvor det lekker, kan dere dele maten i to konvolutter, «Storhandel» og «Småhandel». Appen regner i måneder, så ukerammene fra steg 3 holder dere selv og sammenligner med det som er igjen i konvolutten ved ukessjekken. Ingenting er koblet til banken; dere skriver inn hvert beløp.
+En notatbok eller et felles regneark fungerer. En app på begge mobilene går fortere: I [Bill Tracker](/nb/familiebudsjett-app/) lager dere en konvolutt for mat med et månedsbudsjett, og alle i familiens område fører et kjøp med beløp → konvolutt → lagre – også uten nett, eller med Siri: «Log expense in Bill Tracker». Alle ser med en gang hva som er igjen. Vil dere se tydelig hvor det lekker, kan dere dele maten i to konvolutter, «Storhandel» og «Småhandel». Appen regner i måneder, så ukerammene fra steg 3 må dere holde styr på selv og sammenligne med det som er igjen i konvolutten ved ukessjekken. Ingenting er koblet til banken; dere skriver inn hvert beløp.
 
 ## Steg 5: Ti minutter med matbudsjettet hver uke
 
@@ -101,6 +118,14 @@ For hele familiebudsjettet rundt denne konvolutten, se guiden om [familiebudsjet
 ### Hvor mye bruker en familie på 4 på mat i måneden?
 
 Det finnes ikke ett riktig beløp – priser, barnas alder og hvor mye dere lager selv, endrer alt. Legg sammen to måneder med egne dagligvarekjøp, ta snittet og trim det litt. Det beløpet passer familien deres langt bedre enn et gjennomsnitt.
+
+### Hva er et normalt matbudsjett for 2 voksne?
+
+Det finnes ikke ett normalt beløp, for priser og vaner varierer for mye. Ta snittet av to måneder med egne kvitteringer. Må dere anslå ut fra en større husstand, bør dere ikke bare halvere summen: Behold fellesdelen og regn én del per person. I eksempelet over blir det 7 900 kroner i måneden for to voksne.
+
+### Hvor mye bruker en familie på 5 på mat i måneden?
+
+Ta utgangspunkt i det dere bruker i dag, og legg til én del for hvert ekstra barn. I eksempelet går familien fra 12 500 kroner med to barn til 14 800 kroner med tre. Deres eget beløp avhenger av barnas alder, butikken og hvor mye dere lager selv.
 
 ### Hvordan lager vi et ukebudsjett for mat?
 
