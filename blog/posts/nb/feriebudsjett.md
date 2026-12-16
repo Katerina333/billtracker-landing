@@ -1,13 +1,14 @@
 ---
-title: Feriebudsjett: slik planlegger dere ferien uten å sprenge den
-description: Slik lager dere et feriebudsjett: sett rammen før dere bestiller, del den i poster, gjør den om til et dagsbeløp og før utgiftene underveis på turen.
+title: Feriebudsjett: eksempel for familie og par, mal og dagsbeløp
+description: Feriebudsjett med eksempel for familie på fire og for to på storbytur, en mal dere kan kopiere, og hvordan dere regner ut hvor mye dere kan bruke per dag.
 date: 2026-11-24
+updated: 2026-12-16
 key: vacation-budget
 cluster: travel-budget-app
-keywords: feriebudsjett, budsjett ferie, feriebudsjett familie, budsjett ferie med barn, hvor mye penger trenger man på ferie, feriebudsjett eksempel, lommepenger på ferie per dag
+keywords: feriebudsjett, feriebudsjett eksempel, feriebudsjett familie på fire, budsjett ferie, ferie budsjett, reisebudsjett mal, feriebudsjett familie, budsjett ferie med barn, hvor mye penger trenger man på ferie, lommepenger på ferie per dag
 ---
 
-Et feriebudsjett lager dere best før dere bestiller noe som helst. Rammen deles i to: det dere betaler på forhånd, og pengene dere bruker på selve turen. Den siste delen gjør dere om til et dagsbeløp, og underveis fører dere hver utgift og sammenligner med dagsbeløpet om kvelden. Det er hele metoden – under ser dere hvert steg med ekte tall.
+Et feriebudsjett lager dere best før dere bestiller noe som helst. Rammen deles i to: det dere betaler på forhånd, og pengene dere bruker på selve turen. Den siste delen gjør dere om til et dagsbeløp, og underveis fører dere hver utgift og sammenligner med dagsbeløpet om kvelden. Det er hele metoden – under ser dere hvert steg med talleksempler.
 
 De fleste feriebudsjetter ryker ikke ved bestillingen. De ryker på dag tre, når is, kafé, båtleie og «vi har jo ferie»-middager legger seg oppå hverandre uten at noen ser summen.
 
@@ -20,11 +21,11 @@ Start med hva husstanden faktisk kan sette av til ferien, ikke med drømmehytta.
 
 Gang dem, så har dere et realistisk tak. Kan dere sette av 3 200 kroner i måneden og ferien er ti måneder unna, er rammen 32 000 kroner – og hver bestilling må få plass innenfor den.
 
-For mange arbeidstakere kommer feriepengene i juni, og det er fristende å la dem «være» feriebudsjettet. Det går fint, så lenge dere bestemmer på forhånd hvor stor del av dem som er ferie, og hvor stor del som skal dekke juni-regningene.
+For mange arbeidstakere kommer feriepengene i juni, og det er fristende å la dem «være» feriebudsjettet. Det går fint, så lenge dere bestemmer på forhånd hvor stor del av dem som er ferie, og hvor stor del som skal dekke juniregningene.
 
-Flytter dere pengene til en egen konto hver måned, kan dere føre overføringen som en fast månedlig utgift i en konvolutt som heter «Ferie», så viser hjemmebudsjettet den hver måned. Hvor mye som er spart opp, holder dere selv oversikt over – et notat på mobilen holder.
+Flytter dere pengene til en egen konto hver måned, kan dere føre overføringen som en fast månedlig utgift i en konvolutt som heter «Ferie», så viser hjemmebudsjettet den hver måned. Hvor mye som er spart opp, holder dere selv oversikt over – et notat på mobilen holder. Virker månedsbeløpet for høyt, viser guiden om å [spare til ferie](/nb/blog/spare-til-ferie/) hvor dere kan finne pengene.
 
-## Steg 2: Del feriebudsjettet i poster
+## Steg 2: Del feriebudsjettet i poster – eksempel for familie på fire
 
 Én totalsum er for vag til å styre etter. Skill mellom det dere betaler før avreise, og det dere bruker på stedet. Eksempel: to voksne og to barn, en uke på hytte på Sørlandet, med bil:
 
@@ -45,7 +46,7 @@ Bufferen er ikke valgfri. Noe skjer alltid: en glemt lader, en regnværsdag på 
 
 ## Steg 3: Hvor mye penger trenger dere per dag på ferie?
 
-«13 300 kroner å bruke» sier lite en onsdag ettermiddag. «1 900 kroner om dagen» sier mye. Del hver feriekonvolutt på antall dager:
+«13 300 kroner å bruke» sier lite en onsdag ettermiddag. «1 900 kroner om dagen» sier mye. Del hver feriekonvolutt på antall dager. Her regner vi med sju, fordi familien kommer sent på ettermiddagen og drar hjem om morgenen:
 
 | Konvolutt | Hele turen (kr) | Per dag (kr) |
 |---|---|---|
@@ -69,6 +70,51 @@ En familieferie har kostnader som ikke står på bestillingsbekreftelsen. Gå gj
 
 Legg det som gjelder deres tur, inn i riktig konvolutt nå, mens budsjettet fortsatt er på papiret.
 
+## Mal for feriebudsjett dere kan kopiere
+
+Kopier tabellen til en notatbok eller et regneark før dere bestiller. Den passer like godt til en uke med barna som til en langhelg for to.
+
+| Post | Når dere betaler | Budsjett | Faktisk |
+|---|---|---|---|
+| Reise tur-retur | Før turen | | |
+| Overnatting | Før turen | | |
+| Reiseforsikring, pass | Før turen | | |
+| Innkjøp til turen | Før turen | | |
+| Mat og drikke | På turen | | |
+| Lokal transport | På turen | | |
+| Aktiviteter og billetter | På turen | | |
+| Suvenirer og småting | På turen | | |
+| Depositum og gebyrer | På turen | | |
+| Buffer | Bare ved behov | | |
+| **Sum** | | | |
+
+Fyll den ut i denne rekkefølgen:
+
+1. **Skriv inn totalsummen først.** Det er rammen fra steg 1, og den vokser ikke selv om dere finner et finere hotell.
+2. **Legg inn reise og overnatting til full pris**, med bagasje, sluttvask og gebyrer.
+3. **Sett av bufferen**, og det dere trenger til forsikring og innkjøp.
+4. **Del resten på antall dager.** Da har dere dagsbeløpet.
+5. **Spør dere selv om ferien blir hyggelig på det beløpet.** Hvis ikke, endrer dere datoene, hotellet eller lengden nå, før noe er betalt.
+
+Kolonnen «Faktisk» får dere bruk for i gjennomgangen i steg 5. Vil dere at arket skal summere for dere, kan dere ta utgangspunkt i oppsettet i [budsjettmal i Excel](/nb/blog/budsjett-mal-excel/).
+
+### Feriebudsjett-eksempel: storbytur for to
+
+Her er den samme malen fylt ut for et par som drar til Bergen torsdag morgen og er hjemme mandag kveld:
+
+| Post | Kroner | Per dag (kr) |
+|---|---|---|
+| Flybilletter | 2 400 | — |
+| Hotell (4 netter) | 4 800 | — |
+| Mat og drikke | 5 000 | 1 000 |
+| Lokal transport | 750 | 150 |
+| Museer og billetter | 1 500 | 300 |
+| Kaffe og suvenirer | 1 250 | 250 |
+| Buffer | 800 | — |
+| **Sum** | **16 500** | **1 700** |
+
+Legg merke til at fire netter betyr fem dager med utgifter. Deler dere på netter, får dere 2 125 kroner om dagen, og da er pengene brukt opp før mandag. Tell dagene dere faktisk kjøper mat og billetter.
+
 ## Steg 4: Før utgiftene mens dere er på tur
 
 Planen virker bare hvis dere vet hvor dere står på dag fire – ikke to uker etter at dere er hjemme. Det betyr at hvert kjøp føres med en gang, av den som betalte, enten det er kort, Vipps eller kontanter.
@@ -79,7 +125,7 @@ Planen virker bare hvis dere vet hvor dere står på dag fire – ikke to uker e
 
 {{app-cta}}
 
-En notatbok i sekken fungerer. En app på alles mobil er enklere: I [Bill Tracker](/nb/reisebudsjett-app/) får turen sitt eget område – med egne konvolutter, eget budsjett og egen valuta – så ferien ikke blandes med hverdagsbudsjettet. Alle dere inviterer, fører et kjøp med beløp → konvolutt → lagre, også uten nett på hytta, og alle ser de samme tallene. Appen regner budsjett per konvolutt, ikke per dag, så dagsbeløpene fra steg 3 holder dere selv og sammenligner med det som er igjen hver kveld. Ingenting er koblet til banken; dere skriver inn hvert beløp. Et ekstra område ved siden av hjemmebudsjettet, flere enn to personer på turen og utgifter i andre valutaer er Premium-funksjoner.
+En notatbok i sekken fungerer. En app på alles mobil er enklere: I [Bill Tracker](/nb/reisebudsjett-app/) får turen sitt eget område – med egne konvolutter, eget budsjett og egen valuta – så ferien ikke blandes med hverdagsbudsjettet. Alle dere inviterer, fører et kjøp med beløp → konvolutt → lagre, også uten nett på hytta, og alle ser de samme tallene. Appen regner budsjett per konvolutt, ikke per dag, så dagsbeløpene fra steg 3 holder dere selv styr på, og dere sammenligner dem hver kveld med det som er igjen. Ingenting er koblet til banken; dere skriver inn hvert beløp. Et ekstra område ved siden av hjemmebudsjettet, flere enn to personer på turen og utgifter i andre valutaer er Premium-funksjoner.
 
 ## Steg 5: Et kvarters gjennomgang etter ferien
 
@@ -93,9 +139,17 @@ Skriv ned de faktiske summene – neste års feriebudsjett blir mye mer treffsik
 
 ## FAQ
 
+### Hva skal være med i et feriebudsjett?
+
+Alt turen koster: reise tur-retur, overnatting, forsikring, mat, lokal transport, aktiviteter, suvenirer, gebyrer og en buffer. Ta også med det dere kjøper på forhånd, som solkrem og badetøy. Husleie, strøm og andre regninger dere betaler uansett, hører hjemme i det vanlige budsjettet.
+
+### Hvordan lager vi et feriebudsjett for to?
+
+Bruk samme mal, men bli enige om to ting først: totalsummen, og hva hver av dere ikke vil spare på. Regn ut reise og overnatting for begge, sett av en buffer og del resten på antall dager. Ett felles dagsbeløp er lettere å følge enn to hver for seg.
+
 ### Hvor mye lommepenger trenger man per dag på ferie?
 
-Det finnes ikke ett riktig beløp – sted, hvordan dere spiser og hva dere vil gjøre, endrer alt. Bestem først hele summen dere skal bruke på stedet, trekk fra en buffer og del resten på antall dager. Det dagsbeløpet passer deres tur langt bedre enn andres gjennomsnitt.
+Det finnes ikke ett riktig beløp – sted, hvordan dere spiser og hva dere vil gjøre, endrer alt. Bestem først hele summen dere skal bruke på stedet, trekk fra en buffer og del resten på antall dager. Det dagsbeløpet passer til turen deres langt bedre enn andres gjennomsnitt.
 
 ### Skal reise og overnatting være med i feriebudsjettet?
 
@@ -107,7 +161,7 @@ Planlegg feriekonvoluttene i valutaen dere skal betale i, så tallene stemmer me
 
 ### Hva gjør vi hvis vi har brukt for mye de første dagene?
 
-Regn ut dagsbeløpet på nytt for dagene som er igjen, og bli enige om hvilken konvolutt som må gi seg – som regel suvenirer eller aktiviteter, ikke mat. Bruk bufferen bare til ekte overraskelser, ikke til en planlagt kos.
+Regn ut dagsbeløpet på nytt for dagene som er igjen, og bli enige om hvilken konvolutt som må gi seg – som regel suvenirer eller aktiviteter, ikke mat. Bruk bufferen bare til ekte overraskelser, ikke til noe hyggelig dere allerede hadde planlagt.
 
 ### Kan hele familien føre ett feriebudsjett sammen?
 

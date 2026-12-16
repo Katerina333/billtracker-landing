@@ -1,13 +1,14 @@
 ---
-title: Orçamento de viagem: como planejar e não estourar nas férias
-description: Como montar um orçamento de viagem: defina o valor antes de reservar, divida por categorias, transforme em valor por dia e anote os gastos durante a viagem.
+title: Orçamento de viagem: modelo, exemplos e valor por dia
+description: Orçamento de viagem com modelo para copiar antes de reservar: exemplos para família de quatro e para casal, e a conta para saber quanto dá para gastar por dia.
 date: 2026-11-24
+updated: 2026-12-16
 key: vacation-budget
 cluster: travel-budget-app
-keywords: orçamento de viagem, como fazer orçamento de viagem, quanto levar de dinheiro para viagem, orçamento de viagem em família, gastos de viagem por dia, planejamento financeiro de viagem, orçamento para férias
+keywords: orçamento de viagem, orçamento de viagem modelo, como fazer orçamento de viagem, orçamento de viagem planilha, orçamento de viagem exemplo, quanto levar de dinheiro para viagem, orçamento de viagem em família, orçamento de viagem para casal, gastos de viagem por dia, orçamento para férias
 ---
 
-Um orçamento de viagem começa antes de qualquer reserva. Você define o valor total, separa o que é pago antes (hospedagem, transporte) do que vai gastar lá, e transforma essa segunda parte num valor por dia. Durante a viagem, anota cada gasto e compara, à noite, o que sobrou com esse valor diário. O método é só isso — abaixo, cada passo com números reais.
+Um orçamento de viagem começa antes de qualquer reserva. Vocês definem o valor total, separam o que é pago antes (hospedagem, transporte) do que vão gastar lá, e transformam essa segunda parte num valor por dia. Durante a viagem, anotam cada gasto e comparam, à noite, o que sobrou com esse valor diário. O método é só isso — abaixo, cada passo com números de exemplo.
 
 A maioria dos orçamentos de viagem não estoura na reserva. Estoura no terceiro dia, quando o sorvete, o estacionamento da praia, o milho na areia e os jantares de "estamos de férias" vão somando sem ninguém ver o total.
 
@@ -22,7 +23,7 @@ Multipliquem os dois e vocês têm um teto realista. Se dá para separar R$ 820 
 
 Muita gente usa o 13º salário para as férias de janeiro. Tudo bem, desde que vocês decidam antes quanto dele vai para a viagem e quanto fica para as contas de começo de ano, como IPVA e material escolar.
 
-Se vocês transferem esse dinheiro todo mês para uma conta separada, dá para lançar a transferência como gasto recorrente mensal num envelope "Viagem", e o orçamento da casa mostra isso todo mês. Quanto já foi juntado, vocês acompanham à parte — uma nota no celular resolve.
+Se vocês transferem esse dinheiro todo mês para uma conta separada, dá para lançar a transferência como gasto recorrente mensal num envelope "Viagem", e o orçamento da casa mostra isso todo mês. Quanto já foi juntado, vocês acompanham à parte — uma nota no celular resolve. Se o valor mensal parecer alto demais, o guia de [como juntar dinheiro para viajar](/pt/blog/como-juntar-dinheiro-para-viajar/) mostra de onde tirar.
 
 ## Passo 2: Divida o orçamento de viagem por categorias
 
@@ -41,11 +42,11 @@ Um único valor total é vago demais para guiar. Separe o que é pago antes de s
 
 As duas primeiras linhas — R$ 4.200 — são pagas ainda em casa. As outras cinco — R$ 4.000 — são o dinheiro gasto durante a viagem, e é aí que o orçamento costuma escapar.
 
-A reserva não é luxo. Sempre aparece alguma coisa: o carregador esquecido, um dia de chuva num passeio pago, a farmácia. Alguns por cento de reserva evitam que uma única surpresa derrube o plano inteiro.
+A reserva para imprevistos não é luxo. Sempre aparece alguma coisa: o carregador esquecido, um dia de chuva num passeio pago, a farmácia. Uma folga de alguns por cento evita que uma única surpresa derrube o plano inteiro.
 
 ## Passo 3: Quanto levar de dinheiro por dia de viagem
 
-"R$ 3.710 para gastar" não diz muito numa quarta à tarde. "R$ 530 por dia" diz. Divida cada envelope da viagem pelo número de dias:
+"R$ 3.710 para gastar" não diz muito numa quarta à tarde. "R$ 530 por dia" diz. Divida cada envelope da viagem pelo número de dias. Aqui são sete, porque a família chega no fim da tarde e vai embora de manhã:
 
 | Envelope | Viagem toda | Por dia |
 |---|---|---|
@@ -70,9 +71,54 @@ Viagem em família tem custos que não aparecem na confirmação da reserva. Pas
 
 Coloque agora no envelope certo o que vale para a sua viagem, enquanto o orçamento ainda está no papel.
 
+## Modelo de orçamento de viagem para copiar
+
+Copie esta tabela para um caderno ou uma planilha antes de reservar. Ela serve tanto para uma semana com as crianças quanto para um feriado a dois.
+
+| Item | Quando paga | Planejado | Gasto real |
+|---|---|---|---|
+| Transporte de ida e volta | Antes | | |
+| Hospedagem | Antes | | |
+| Seguro, documentos | Antes | | |
+| Compras para a viagem | Antes | | |
+| Alimentação | Na viagem | | |
+| Transporte local | Na viagem | | |
+| Passeios e ingressos | Na viagem | | |
+| Lembrancinhas e extras | Na viagem | | |
+| Taxas e caução | Na viagem | | |
+| Reserva para imprevistos | Só se precisar | | |
+| **Total** | | | |
+
+Preencha nesta ordem:
+
+1. **Escreva primeiro o total.** É o teto do passo 1, e ele não aumenta porque apareceu uma pousada mais bonita.
+2. **Coloque transporte e hospedagem pelo preço cheio**, com bagagem, taxa de limpeza e taxa de serviço.
+3. **Separe a reserva para imprevistos**, o seguro e as compras para a viagem.
+4. **Divida o que sobrou pelo número de dias.** Esse é o valor por dia.
+5. **Perguntem-se se a viagem seria gostosa com esse valor.** Se não, mudem as datas, a hospedagem ou a duração agora, enquanto nada foi pago.
+
+A coluna "Gasto real" vai servir para o balanço do passo 5. Se preferir que as somas saiam sozinhas, adapte a nossa [planilha de controle de gastos](/pt/blog/planilha-de-controle-de-gastos/).
+
+### Exemplo de orçamento de viagem para casal
+
+O mesmo modelo, preenchido para um casal que vai de ônibus a Paraty num feriado prolongado, chega na quinta de manhã e volta no domingo à noite:
+
+| Item | Valor | Por dia |
+|---|---|---|
+| Passagens de ônibus | R$ 480 | — |
+| Pousada (3 noites) | R$ 1.050 | — |
+| Alimentação | R$ 800 | R$ 200 |
+| Transporte local | R$ 80 | R$ 20 |
+| Passeios | R$ 360 | R$ 90 |
+| Café e lembrancinhas | R$ 160 | R$ 40 |
+| Reserva para imprevistos | R$ 120 | — |
+| **Total** | **R$ 3.050** | **R$ 350** |
+
+Repare que três noites são quatro dias de gastos. Quem divide pelas noites chega a uns R$ 467 por dia e fica sem dinheiro no domingo. Conte os dias em que vocês vão mesmo comprar comida e pagar passeios.
+
 ## Passo 4: Anote os gastos durante a viagem
 
-O plano só funciona se vocês sabem como está o orçamento no quarto dia — não duas semanas depois de voltar. Então cada compra é anotada na hora, por quem pagou, seja no cartão, no Pix ou em dinheiro.
+O plano só funciona se vocês souberem como está o orçamento no quarto dia — não duas semanas depois de voltar. Então cada compra é anotada na hora, por quem pagou, seja no cartão, no Pix ou em dinheiro.
 
 - **Anote logo depois de pagar.** Dez segundos no caixa valem mais que uma hora de adivinhação depois.
 - **Quem paga, anota.** Orçamento de viagem que só uma pessoa atualiza está sempre atrasado.
@@ -87,12 +133,20 @@ Um caderninho na bolsa resolve. Um app no celular de cada um é mais prático: n
 Em casa, abram o espaço da viagem mais uma vez:
 
 1. **Qual envelope estourou?** Na próxima, ele ganha mais.
-2. **Qual sobrou demais?** Passe a diferença para onde faltou.
+2. **Em qual sobrou dinheiro demais?** Passe a diferença para onde faltou.
 3. **O que vocês esqueceram completamente?** Acrescente à lista acima para o ano que vem.
 
 Anote os totais reais — o próximo orçamento de viagem vai ficar muito mais certeiro. Se a viagem é a dois, o guia do [método dos envelopes para casais](/pt/blog/metodo-dos-envelopes-para-casais/) mostra como combinar os envelopes juntos, e [como fazer orçamento familiar](/pt/blog/como-fazer-orcamento-familiar/) ajuda a encaixar o valor mensal da viagem no resto do orçamento da casa.
 
 ## FAQ
+
+### O que colocar no orçamento de viagem?
+
+Tudo o que a viagem custa: transporte de ida e volta, hospedagem, seguro, alimentação, transporte local, passeios, lembrancinhas, taxas e uma reserva para imprevistos. Inclua também o que vocês compram antes, como protetor solar. Aluguel, luz e plano do celular ficam no orçamento da casa, porque seriam pagos de qualquer jeito.
+
+### Como fazer um orçamento de viagem para casal?
+
+Usem o mesmo modelo, mas combinem duas coisas antes: o total e aquilo em que cada um não quer economizar. Calculem transporte e hospedagem para dois, separem a reserva e dividam o resto pelo número de dias. Um único valor diário para o casal é mais fácil de seguir do que dois separados.
 
 ### Quanto levar de dinheiro por dia de viagem?
 
@@ -108,7 +162,7 @@ Planeje os envelopes da viagem na moeda em que vocês vão pagar, assim os núme
 
 ### E se a gente gastou demais nos primeiros dias?
 
-Recalcule o valor por dia para os dias que faltam e decidam juntos qual envelope vai ceder — normalmente lembrancinhas ou passeios, não a comida. Usem a reserva só para imprevistos de verdade, não para um mimo já planejado.
+Recalculem o valor por dia para os dias que faltam e decidam juntos qual envelope vai ceder — normalmente lembrancinhas ou passeios, não a comida. Usem a reserva só para imprevistos de verdade, não para um mimo já planejado.
 
 ### A família toda pode controlar o mesmo orçamento de viagem?
 

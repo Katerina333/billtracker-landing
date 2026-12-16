@@ -1,10 +1,11 @@
 ---
-title: Budget vacances : comment le prévoir et le tenir sur place
-description: Préparer son budget vacances en cinq étapes : fixer le montant avant de réserver, le répartir par poste, en tirer un budget par jour et le suivre sur place.
+title: Budget vacances : modèle, exemples et calcul par jour
+description: Budget vacances : un modèle à copier avant de réserver, un exemple pour une famille de 4 et un autre pour 1 semaine à 2 personnes, et le calcul par jour.
 date: 2026-11-24
+updated: 2026-12-16
 key: vacation-budget
 cluster: travel-budget-app
-keywords: budget vacances, budget vacances famille, budget vacances famille 4 personnes, budget vacances par personne, budget vacances 1 semaine, comment prévoir son budget vacances, budget vacances par jour
+keywords: budget vacances, budget vacances 1 semaine pour 2 personnes, budget vacances famille, budget vacances famille 4 personnes, modèle budget vacances, gérer son budget vacances, comment prévoir son budget vacances, budget vacances par personne, budget vacances par jour, budget voyage
 ---
 
 Un budget vacances se fixe avant de réserver quoi que ce soit. Répartissez ensuite le montant en deux : ce qui se paie à l'avance et l'argent que vous dépenserez sur place, puis transformez cette seconde partie en budget par jour. Pendant le séjour, vous notez chaque dépense et comparez le soir ce qui reste avec ce montant quotidien. C'est toute la méthode ; voici chaque étape avec des chiffres concrets.
@@ -20,7 +21,7 @@ Partez de ce que le foyer peut réellement mettre de côté pour le séjour, pas
 
 Multipliez-les : vous avez un plafond réaliste. Si vous pouvez mettre 215 € de côté par mois et que les vacances sont dans dix mois, le budget vacances est de 2 150 € – et chaque réservation doit tenir dedans.
 
-Si vous virez cet argent chaque mois sur un compte à part, vous pouvez noter le virement comme dépense récurrente mensuelle dans une enveloppe « Vacances » : votre budget du foyer le montre chaque mois. Le total déjà mis de côté, c'est vous qui le suivez – une note dans le téléphone suffit.
+Si vous virez cet argent chaque mois sur un compte à part, vous pouvez noter le virement comme dépense récurrente mensuelle dans une enveloppe « Vacances » : votre budget du foyer le montre chaque mois. Le total déjà mis de côté, c'est vous qui le suivez – une note dans le téléphone suffit. Si la somme mensuelle paraît trop élevée, notre guide pour [économiser pour les vacances](/fr/blog/economiser-pour-les-vacances/) montre où la trouver.
 
 ## Étape 2 : répartir le budget vacances par poste
 
@@ -44,7 +45,7 @@ La marge n'est pas un luxe. Il y a toujours un imprévu : le chargeur oublié, l
 
 ## Étape 3 : calculer son budget vacances par jour
 
-« 973 € à dépenser » ne dit pas grand-chose un mercredi après-midi. « 139 € par jour », si. Divisez chaque enveloppe du séjour par le nombre de jours :
+« 973 € à dépenser » ne dit pas grand-chose un mercredi après-midi. « 139 € par jour », si. Divisez chaque enveloppe du séjour par le nombre de jours. Ici, on en compte sept, car la famille arrive en fin d'après-midi et repart le matin :
 
 | Enveloppe | Tout le séjour | Par jour |
 |---|---|---|
@@ -69,9 +70,54 @@ Des vacances en famille ont des coûts qui n'apparaissent sur aucune confirmatio
 
 Si vous réglez une partie du séjour en chèques-vacances, notez-la aussi : c'est une dépense de vacances comme une autre. Ajoutez dès maintenant ce qui concerne votre séjour à la bonne enveloppe, tant que le budget est encore sur le papier.
 
+## Préparer son budget vacances : un modèle à copier
+
+Recopiez ce tableau dans un carnet ou un tableur avant de réserver. Il convient aussi bien à une semaine avec les enfants qu'à un week-end à deux.
+
+| Poste | Quand le payer | Prévu | Réel |
+|---|---|---|---|
+| Transport aller-retour | Avant | | |
+| Logement | Avant | | |
+| Assurance, papiers | Avant | | |
+| Achats pour le départ | Avant | | |
+| Courses et repas | Sur place | | |
+| Transports sur place | Sur place | | |
+| Activités et sorties | Sur place | | |
+| Souvenirs et petits plaisirs | Sur place | | |
+| Taxe de séjour, caution | Sur place | | |
+| Marge de sécurité | En cas d'imprévu | | |
+| **Total** | | | |
+
+Remplissez-le dans cet ordre :
+
+1. **Inscrivez d'abord le total.** C'est le plafond de l'étape 1, et il ne bouge pas parce qu'une plus jolie location se présente.
+2. **Ajoutez le transport et le logement au prix complet**, avec les bagages, le ménage et les frais de réservation.
+3. **Mettez la marge de côté**, ainsi que l'assurance et les achats pour le départ.
+4. **Divisez le reste par le nombre de jours.** Vous obtenez votre budget par jour.
+5. **Demandez-vous si vous passeriez de bonnes vacances avec ce montant.** Sinon, changez les dates, le logement ou la durée maintenant, tant que rien n'est payé.
+
+La colonne « Réel » servira au bilan de l'étape 5. Pour que les totaux se calculent tout seuls, adaptez le tableau de notre guide sur le [suivi des dépenses dans Excel](/fr/blog/suivi-des-depenses-excel/).
+
+### Exemple : budget vacances d'une semaine pour 2 personnes
+
+Le même modèle, rempli pour un couple qui loue un studio au Pays basque et voyage en train :
+
+| Poste | Montant | Par jour |
+|---|---|---|
+| Billets de train | 180 € | — |
+| Studio (7 nuits) | 560 € | — |
+| Courses et restaurants | 420 € | 60 € |
+| Bus et vélos | 70 € | 10 € |
+| Activités et sorties | 175 € | 25 € |
+| Glaces, marché et souvenirs | 70 € | 10 € |
+| Marge de sécurité | 55 € | — |
+| **Total** | **1 530 €** | **105 €** |
+
+Ici, le couple arrive en fin d'après-midi et repart le matin : sept nuits correspondent à sept jours de dépenses. En arrivant le matin et en repartant le soir, il faudrait compter huit jours, soit environ 92 € par jour avec les mêmes enveloppes. Comptez toujours les jours où vous achetez vraiment des repas et des billets.
+
 ## Étape 4 : suivre les dépenses pendant les vacances
 
-Le plan ne marche que si vous savez où vous en êtes le quatrième jour – pas deux semaines après le retour. Chaque achat est donc noté tout de suite, par la personne qui a payé, en carte comme en espèces.
+Le plan ne marche que si vous savez où vous en êtes le quatrième jour – pas deux semaines après le retour. Chaque achat est donc noté tout de suite, par la personne qui a payé, par carte comme en espèces.
 
 - **Notez juste après avoir payé.** Dix secondes à la caisse valent mieux qu'une heure de devinettes plus tard.
 - **Qui paie, note.** Un budget de séjour tenu par une seule personne a toujours du retard.
@@ -85,13 +131,21 @@ Un carnet dans le sac suffit. Une app sur le téléphone de chacun est plus simp
 
 Une fois rentrés, rouvrez l'espace du séjour :
 
-1. **Quelle enveloppe a débordé ?** Prévoyez-lui davantage la prochaine fois.
+1. **Quelle enveloppe a débordé ?** Prévoyez un peu plus pour celle-ci la prochaine fois.
 2. **Pour laquelle aviez-vous prévu trop large ?** Déplacez la différence là où il manquait de l'argent.
 3. **Qu'avez-vous complètement oublié ?** Ajoutez-le à la liste ci-dessus pour l'an prochain.
 
 Notez les vrais totaux : le prochain budget vacances n'en sera que plus juste. Si vous partez à deux, notre guide sur le [budget par enveloppes en couple](/fr/blog/budget-par-enveloppes-en-couple/) montre comment vous mettre d'accord sur les enveloppes, et [comment faire un budget familial](/fr/blog/comment-faire-un-budget-familial/) aide à caser l'épargne vacances mensuelle dans le reste du budget du foyer.
 
 ## FAQ
+
+### Que faut-il inclure dans un budget vacances ?
+
+Tout ce que coûte le séjour : transport aller-retour, logement, assurance, repas, déplacements sur place, activités, souvenirs, taxe de séjour et une marge. Ajoutez ce que vous achetez avant de partir, comme la crème solaire. Le loyer, l'électricité ou le forfait mobile restent dans le budget habituel, puisque vous les payez de toute façon.
+
+### Comment gérer son budget vacances à deux ?
+
+Mettez-vous d'accord sur deux choses avant de réserver : le total, et ce sur quoi chacun ne veut pas rogner. Comptez ensuite le transport et le logement pour deux, gardez une marge et divisez le reste par le nombre de jours. Un seul montant quotidien commun est plus facile à tenir que deux budgets séparés.
 
 ### Quel budget vacances prévoir par jour ?
 

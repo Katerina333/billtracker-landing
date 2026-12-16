@@ -1,15 +1,16 @@
 ---
-title: Presupuesto para viaje: cómo hacerlo y que alcance hasta el final
-description: Cómo hacer un presupuesto para viaje: fija el total antes de reservar, repártelo por categorías, conviértelo en un monto diario y anota los gastos en el viaje.
+title: Presupuesto para viaje: plantilla, ejemplos y gasto por día
+description: Presupuesto para viaje con plantilla para copiar antes de reservar: ejemplos para una familia de cuatro y para dos, y cómo calcular cuánto gastar por día.
 date: 2026-11-24
+updated: 2026-12-16
 key: vacation-budget
 cluster: travel-budget-app
-keywords: presupuesto para viaje, cómo hacer un presupuesto de vacaciones, presupuesto de vacaciones, cuánto dinero llevar de viaje, presupuesto de viaje en familia, gastos de viaje por día, planificar gastos de vacaciones
+keywords: presupuesto para viaje, presupuesto de viaje, presupuesto de viaje plantilla, presupuesto de viaje ejemplo, cómo hacer un presupuesto de vacaciones, presupuesto de vacaciones, gastos de viaje, cuánto dinero llevar de viaje, presupuesto de viaje en familia, gastos de viaje por día
 ---
 
-Un presupuesto para viaje se hace antes de reservar nada. Fijas el total, separas lo que pagas por adelantado (alojamiento, transporte) de lo que gastarás allí, y conviertes esa segunda parte en un monto por día. Durante el viaje anotas cada gasto y, por la noche, comparas lo que queda con ese monto diario. Ese es todo el método; abajo tienes cada paso con números reales.
+Un presupuesto para viaje se hace antes de reservar nada. Fijas el total, separas lo que pagas por adelantado (alojamiento, transporte) de lo que gastarás allí, y conviertes esa segunda parte en un monto por día. Durante el viaje anotas cada gasto y, por la noche, comparas lo que queda con ese monto diario. Ese es todo el método; abajo tienes cada paso con números de ejemplo.
 
-La mayoría de los presupuestos de vacaciones no se rompen al reservar. Se rompen el tercer día, cuando los helados, el aparcamiento de la playa y las cenas de "estamos de vacaciones" se van sumando sin que nadie vea el total.
+La mayoría de los presupuestos de vacaciones no se descuadran al reservar. Se descuadran el tercer día, cuando los helados, el aparcamiento de la playa y las cenas de "estamos de vacaciones" se van sumando sin que nadie vea el total.
 
 ## Paso 1: Fija tu presupuesto para el viaje antes de reservar
 
@@ -22,7 +23,7 @@ Multiplícalos y tendrás un techo realista. Si puedes apartar 230 € al mes y 
 
 Si cuentas con la paga extra o el aguinaldo para las vacaciones, decide antes qué parte va al viaje y qué parte cubre los gastos de ese mes. Así el dinero extra no desaparece en la primera semana.
 
-Si cada mes transfieres ese dinero a una cuenta aparte, puedes anotar la transferencia como gasto recurrente mensual en un sobre "Vacaciones", y tu presupuesto de casa lo mostrará cada mes. Cuánto llevas juntado lo sigues tú — basta una nota en el móvil.
+Si cada mes transfieres ese dinero a una cuenta aparte, puedes anotar la transferencia como gasto recurrente mensual en un sobre "Vacaciones", y tu presupuesto de casa lo mostrará cada mes. Cuánto llevas juntado lo sigues tú — basta una nota en el móvil. Si la cantidad mensual te parece demasiado alta, la guía de [cómo ahorrar para un viaje](/es/blog/como-ahorrar-para-un-viaje/) te muestra de dónde sacarla.
 
 ## Paso 2: Reparte el presupuesto de vacaciones por categorías
 
@@ -46,7 +47,7 @@ El colchón no es un lujo. Siempre surge algo: el cargador olvidado, un día de 
 
 ## Paso 3: Cuánto dinero llevar de viaje por día
 
-"1.050 € para gastar" no dice mucho un miércoles por la tarde. "150 € al día", sí. Divide cada sobre del viaje entre el número de días:
+"1.050 € para gastar" no dice mucho un miércoles por la tarde. "150 € al día", sí. Divide cada sobre del viaje entre el número de días. Aquí son siete, porque la familia llega a última hora de la tarde y se va por la mañana:
 
 | Sobre | Todo el viaje | Por día |
 |---|---|---|
@@ -71,6 +72,51 @@ Un viaje en familia tiene costos que no aparecen en ninguna confirmación de res
 
 Añade ahora al sobre correcto lo que aplique a tu viaje, mientras el presupuesto sigue en papel.
 
+## Plantilla de presupuesto de viaje para copiar
+
+Copia esta tabla en una libreta o en una hoja de cálculo antes de reservar. Sirve igual para una semana con los niños que para una escapada de dos.
+
+| Gasto | Cuándo se paga | Previsto | Real |
+|---|---|---|---|
+| Transporte de ida y vuelta | Antes | | |
+| Alojamiento | Antes | | |
+| Seguro, documentos | Antes | | |
+| Compras para el viaje | Antes | | |
+| Comida y bebida | En el viaje | | |
+| Transporte local | En el viaje | | |
+| Excursiones y entradas | En el viaje | | |
+| Recuerdos y caprichos | En el viaje | | |
+| Tasas y fianzas | En el viaje | | |
+| Colchón para imprevistos | Solo si hace falta | | |
+| **Total** | | | |
+
+Rellénala en este orden:
+
+1. **Escribe primero el total.** Es el techo del paso 1, y no sube porque haya aparecido un hotel más bonito.
+2. **Pon el transporte y el alojamiento a su precio completo**, con equipaje, limpieza y gastos de gestión.
+3. **Aparta el colchón**, el seguro y las compras para el viaje.
+4. **Divide lo que queda entre el número de días.** Ese es tu monto diario.
+5. **Pregúntate si disfrutarías del viaje con esa cantidad.** Si no, cambia las fechas, el alojamiento o la duración ahora, mientras no has pagado nada.
+
+La columna "Real" te servirá para el repaso del paso 5. Si prefieres que las sumas salgan solas, adapta la plantilla de nuestra guía de [control de gastos en Excel](/es/blog/control-de-gastos-excel/).
+
+### Ejemplo de presupuesto de viaje para dos
+
+La misma plantilla, completada para una pareja que aprovecha un fin de semana largo: llega el jueves por la mañana y vuelve el domingo por la noche.
+
+| Gasto | Cantidad | Por día |
+|---|---|---|
+| Billetes de tren | 120 € | — |
+| Hotel (3 noches) | 270 € | — |
+| Comida y bebida | 240 € | 60 € |
+| Transporte local | 32 € | 8 € |
+| Museos y entradas | 80 € | 20 € |
+| Café y recuerdos | 48 € | 12 € |
+| Colchón para imprevistos | 45 € | — |
+| **Total** | **835 €** | **100 €** |
+
+Fíjate en que tres noches son cuatro días de gastos. Si divides entre las noches, te salen unos 133 € al día y el domingo te quedas sin dinero. Cuenta los días en los que de verdad vas a comprar comida y entradas.
+
 ## Paso 4: Anota los gastos durante el viaje
 
 El plan solo funciona si sabes cómo vas el cuarto día, no dos semanas después de volver. Así que cada compra la anota al momento quien pagó, con tarjeta o en efectivo.
@@ -94,6 +140,14 @@ Ya en casa, abre una vez más el espacio del viaje:
 Apunta los totales reales: el próximo presupuesto de vacaciones será mucho más preciso. Si viajas en pareja, nuestra guía del [método de sobres en pareja](/es/blog/metodo-de-sobres-en-pareja/) explica cómo acordar los sobres juntos, y el [presupuesto familiar mensual](/es/blog/presupuesto-familiar-mensual/) te ayuda a encajar el ahorro mensual del viaje en el resto del presupuesto de casa.
 
 ## FAQ
+
+### ¿Qué gastos de viaje hay que incluir en el presupuesto?
+
+Todo lo que cuesta el viaje: transporte de ida y vuelta, alojamiento, seguro, comida, transporte local, excursiones, recuerdos, tasas y un colchón para imprevistos. Suma también lo que compras antes, como el protector solar. El alquiler, la luz o el teléfono se quedan en el presupuesto de casa, porque los pagas igualmente.
+
+### ¿Cómo hago un presupuesto de viaje para dos personas?
+
+Usa la misma plantilla, pero acuerda antes dos cosas con la otra persona: el total y en qué no quiere recortar cada uno. Calcula el transporte y el alojamiento para dos, aparta el colchón y divide el resto entre los días. Un solo monto diario compartido es más fácil de seguir que dos por separado.
 
 ### ¿Cuánto dinero llevar de viaje por día?
 

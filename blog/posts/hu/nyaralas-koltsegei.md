@@ -1,13 +1,14 @@
 ---
-title: Nyaralás költségei: így tervezzétek meg a keretet előre
-description: Hogyan tervezzétek meg a nyaralás költségeit: keret foglalás előtt, tételekre bontva, napi összegre váltva – és vezetve a kiadásokat az út alatt is.
+title: Nyaralás költségei: sablon, példák és napi költőpénz
+description: Nyaralás költségei egy táblázatban: másolható sablon a tervezéshez, példa négyfős családnak és párnak, és hogyan számoljátok ki a napi költőpénzt.
 date: 2026-11-24
+updated: 2026-12-16
 key: vacation-budget
 cluster: travel-budget-app
-keywords: nyaralás költségei, nyaralás költségvetés, mennyi pénz kell nyaralásra, utazási költségvetés tervezése, családi nyaralás költségei, napi költőpénz nyaraláson, balatoni nyaralás költségei
+keywords: nyaralás költségei, nyaralás költségvetés, utazási költségvetés tervezése, nyaralás költségvetés sablon, utazási költségvetés minta, mennyi pénz kell nyaralásra, családi nyaralás költségei, napi költőpénz nyaraláson, balatoni nyaralás költségei
 ---
 
-A nyaralás költségeit érdemes még foglalás előtt egyetlen keretbe foglalni. Ezt két részre bontjátok – amit előre kifizettek, és amit az út alatt költötök el –, a második részből pedig napi összeget csináltok. Útközben minden kiadást rögzítetek, és esténként összevetitek a maradékot a napi kerettel. Ennyi a módszer; lent valós számokkal mutatjuk meg minden lépését.
+A nyaralás költségeit érdemes még foglalás előtt egyetlen keretbe foglalni. Ezt két részre bontjátok – amit előre kifizettek, és amit az út alatt költötök el –, a második részből pedig napi összeget csináltok. Útközben minden kiadást rögzítetek, és esténként összevetitek a maradékot a napi kerettel. Ennyi a módszer; lent számpéldákkal mutatjuk meg minden lépését.
 
 A nyaralási keret ritkán a foglalásnál borul. Inkább a harmadik napon, amikor a fagyi, a lángos, a parkolás és a „most nyaralunk” vacsorák csendben összeadódnak.
 
@@ -20,7 +21,7 @@ Abból induljatok ki, amennyit a család valóban félre tud tenni az útra, ne 
 
 Szorozzátok össze, és megvan a reális plafon. Ha havi 82 000 forintot tudtok félretenni, és tíz hónap van hátra, a keret 820 000 forint – ebbe kell beleférnie minden foglalásnak.
 
-Ha a pénzt minden hónapban külön számlára utaljátok, az utalást rögzíthetitek havi ismétlődő kiadásként egy „Nyaralásra” borítékban, így az otthoni költségvetés minden hónapban mutatja. Azt, hogy mennyi gyűlt már össze, ti vezetitek – egy jegyzet a telefonon elég.
+Ha a pénzt minden hónapban külön számlára utaljátok, az utalást rögzíthetitek havi ismétlődő kiadásként egy „Nyaralásra” borítékban, így az otthoni költségvetés minden hónapban mutatja. Azt, hogy mennyi gyűlt már össze, ti vezetitek – egy jegyzet a telefonon elég. Ha a havi összeg túl soknak tűnik, a [spórolás nyaralásra](/hu/blog/sporolas-nyaralasra/) című cikkünk segít előteremteni.
 
 ## 2. lépés: Bontsátok tételekre a nyaralás költségeit
 
@@ -44,7 +45,7 @@ A tartalék nem luxus. Mindig közbejön valami: otthon maradt töltő, esős na
 
 ## 3. lépés: Mennyi a napi költőpénz nyaraláson?
 
-„315 000 forint költőpénz” szerda délután semmit sem mond. „Napi 45 000” már igen. Osszátok el az út alatti borítékokat a napok számával:
+„315 000 forint költőpénz” szerda délután semmit sem mond. „Napi 45 000” már igen. Osszátok el az út alatti borítékokat a napok számával. Itt hét nappal számolunk, mert a család késő délután érkezik, és reggel indul haza:
 
 | Boríték | Egész útra (Ft) | Naponta (Ft) |
 |---|---|---|
@@ -68,6 +69,51 @@ A családi útnak vannak olyan költségei, amelyek nem szerepelnek a foglalási
 - **A hazaérkezés utáni hét** – üres a hűtő, és az első bevásárlás általában nagyobb a szokásosnál.
 
 Ha a szállást vagy az éttermet SZÉP-kártyával fizetitek, az is a nyaralás költsége – írjátok be a megfelelő borítékba. Ami a ti utatokra igaz, azt most tegyétek a helyére, amíg a keret még papíron van.
+
+## Utazási költségvetés tervezése: másolható sablon
+
+Másoljátok át ezt a táblázatot egy füzetbe vagy Excelbe, még foglalás előtt. Ugyanúgy jó egy hét családi nyaraláshoz, mint egy kettesben töltött hétvégéhez.
+
+| Tétel | Mikor fizetitek | Terv | Tény |
+|---|---|---|---|
+| Utazás oda-vissza | Indulás előtt | | |
+| Szállás | Indulás előtt | | |
+| Biztosítás, okmányok | Indulás előtt | | |
+| Bevásárlás az útra | Indulás előtt | | |
+| Étel és ital | Az út alatt | | |
+| Helyi közlekedés, parkolás | Az út alatt | | |
+| Programok és belépők | Az út alatt | | |
+| Ajándékok, apróságok | Az út alatt | | |
+| Idegenforgalmi adó, kaució | Az út alatt | | |
+| Tartalék | Csak ha kell | | |
+| **Összesen** | | | |
+
+Ebben a sorrendben töltsétek ki:
+
+1. **Először a végösszeget írjátok be.** Ez az 1. lépésben kiszámolt plafon, és nem nő meg attól, hogy találtatok egy szebb szállást.
+2. **Jöhet az utazás és a szállás, teljes áron** – poggyásszal, takarítási és foglalási díjjal együtt.
+3. **Tegyétek félre a tartalékot**, valamint a biztosítás és az útra szánt bevásárlás árát.
+4. **A maradékot osszátok el a napok számával.** Ez a napi keretetek.
+5. **Kérdezzétek meg magatoktól, jól éreznétek-e magatokat ennyiből.** Ha nem, most változtassatok az időponton, a szálláson vagy a napok számán, amíg semmit sem fizettetek ki.
+
+A „Tény” oszlop az 5. lépés visszatekintéséhez kell. Ha azt szeretnétek, hogy a táblázat magától számoljon, induljatok ki a [családi költségvetés táblázatból](/hu/blog/csaladi-koltsegvetes-tablazat/).
+
+### Utazási költségvetés minta: hosszú hétvége Egerben kettesben
+
+Ugyanez a sablon egy párnak, akik csütörtök délelőtt érkeznek, és vasárnap este indulnak haza:
+
+| Tétel | Összeg (Ft) | Naponta (Ft) |
+|---|---|---|
+| Vonatjegy | 16 000 | — |
+| Szállás (3 éjszaka) | 75 000 | — |
+| Étel és ital | 48 000 | 12 000 |
+| Helyi közlekedés | 6 000 | 1 500 |
+| Fürdő és belépők | 24 000 | 6 000 |
+| Kávé, ajándékok | 12 000 | 3 000 |
+| Tartalék | 9 000 | — |
+| **Összesen** | **190 000** | **22 500** |
+
+Figyeljetek rá, hogy a három éjszaka négy napnyi költést jelent. Ha az éjszakák számával osztanátok, napi 30 000 forint jönne ki, és vasárnapra elfogyna a pénz. Azokat a napokat számoljátok, amikor tényleg ételt és belépőt vesztek.
 
 ## 4. lépés: Rögzítsétek a kiadásokat már útközben
 
@@ -93,13 +139,21 @@ Jegyezzétek fel a valós összegeket – a jövő évi nyaralás költségveté
 
 ## FAQ
 
+### Mit tartalmazzon egy utazási költségvetés?
+
+Mindent, amibe az út kerül: utazás oda-vissza, szállás, biztosítás, étel, helyi közlekedés, programok, ajándékok, idegenforgalmi adó és tartalék. Írjátok hozzá azt is, amit előre vesztek meg, például a naptejet. Ami otthon is menne, mint a rezsi vagy a telefonszámla, az nem tartozik ide.
+
+### Hogyan készüljön a nyaralás költségvetése két főre?
+
+Ugyanezzel a sablonnal, de előbb két dologban egyezzetek meg: mennyi a végösszeg, és melyikőtök min nem szeretne spórolni. Számoljátok ki az utazást és a szállást kettőtökre, tegyetek félre tartalékot, a maradékot pedig osszátok el a napok számával. Egy közös napi keretet könnyebb tartani, mint két külön összeget.
+
 ### Mennyi pénz kell nyaralásra naponta?
 
-Nincs egyetlen jó összeg – a célpont, az étkezés módja és a programok mindent megváltoztatnak. Először döntsétek el a teljes helyben elkölthető összeget, vonjátok le a tartalékot, a maradékot pedig osszátok el a napok számával. Ez a napi szám sokkal jobban illik a ti utatokhoz, mint bármilyen átlag.
+Nincs egyetlen jó összeg – az úti cél, az étkezés módja és a programok mindent megváltoztatnak. Először döntsétek el a teljes helyben elkölthető összeget, vonjátok le a tartalékot, a maradékot pedig osszátok el a napok számával. Ez a napi szám sokkal jobban illik a ti utatokhoz, mint bármilyen átlag.
 
 ### A szállás és az utazás is a nyaralás költségvetésébe tartozik?
 
-Igen. Mindent, amibe az út kerül, egy összegbe vegyetek fel, azt is, amit hónapokkal előre fizettek ki. Utána bontsátok szét az előre kifizetett és a helyben elköltött részre, hogy lássátok, mennyi marad valójában érkezéskor.
+Igen. Mindent, amibe az út kerül, egyetlen összegbe számoljatok bele, azt is, amit hónapokkal előre fizettek ki. Utána bontsátok szét az előre kifizetett és a helyben elköltött részre, hogy lássátok, mennyi marad valójában érkezéskor.
 
 ### Hogyan tervezzük a nyaralás költségeit külföldön, más pénznemben?
 
@@ -107,7 +161,7 @@ Az út alatti borítékokat abban a pénznemben tervezzétek, amiben fizetni fog
 
 ### Mi a teendő, ha az első napokban túlköltekeztünk?
 
-Számoljátok újra a napi keretet a hátralévő napokra, és döntsétek el közösen, melyik boríték enged – általában az ajándékok vagy a programok, nem az étel. A tartalékot csak valódi meglepetésekre használjátok, ne egy előre tervezett kényeztetésre.
+Számoljátok újra a napi keretet a hátralévő napokra, és döntsétek el közösen, melyik boríték enged – általában az ajándékok vagy a programok, nem az étel. A tartalékot csak valódi meglepetésekre használjátok, ne egy előre betervezett élményre.
 
 ### Vezetheti a nyaralás költségvetését az egész család együtt?
 

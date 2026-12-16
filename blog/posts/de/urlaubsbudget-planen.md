@@ -1,13 +1,14 @@
 ---
-title: Urlaubsbudget planen: So reicht das Geld bis zum letzten Tag
-description: Urlaubsbudget planen in fünf Schritten: Betrag vor der Buchung festlegen, in Posten aufteilen, in ein Tagesbudget umrechnen und unterwegs mitschreiben.
+title: Urlaubsbudget planen: Vorlage, Beispiele und Budget pro Tag
+description: Urlaubsbudget planen mit Vorlage zum Kopieren: Beispiele für eine 4-köpfige Familie und zu zweit, dazu die einfache Rechnung für euer Budget pro Tag.
 date: 2026-11-24
+updated: 2026-12-16
 key: vacation-budget
 cluster: travel-budget-app
-keywords: Urlaubsbudget planen, Urlaubsbudget, Urlaubsbudget Familie, Urlaubsbudget pro Tag, Budgetplanung für Familienurlaub, Urlaubsbudget 4-köpfige Familie, Urlaubskasse
+keywords: Urlaubsbudget planen, Urlaubsbudget, Urlaubsbudget berechnen, Reisebudget Vorlage, Urlaubsbudget Familie, Urlaubsbudget pro Tag, Budgetplanung für Familienurlaub, Urlaubsbudget 4-köpfige Familie, Reisebudget planen, Urlaubskasse
 ---
 
-Ein Urlaubsbudget plant ihr am besten, bevor ihr irgendetwas bucht. Den Gesamtbetrag teilt ihr in zwei Teile – was ihr vorab bezahlt und was ihr vor Ort ausgebt – und rechnet den zweiten Teil in ein Tagesbudget um. Unterwegs tragt ihr jede Ausgabe ein und vergleicht abends den Rest mit diesem Tagesbetrag. Das ist die ganze Methode; unten seht ihr jeden Schritt mit echten Zahlen.
+Ein Urlaubsbudget zu planen lohnt sich am meisten, bevor ihr irgendetwas bucht. Den Gesamtbetrag teilt ihr in zwei Teile – was ihr vorab bezahlt und was ihr vor Ort ausgebt – und rechnet den zweiten Teil in ein Tagesbudget um. Unterwegs tragt ihr jede Ausgabe ein und vergleicht abends den Rest mit diesem Tagesbetrag. Das ist die ganze Methode; unten seht ihr jeden Schritt mit Beispielzahlen.
 
 Die meisten Urlaubsbudgets scheitern nicht bei der Buchung. Sie scheitern am dritten Tag, wenn Eis, Fischbrötchen, Strandkorb und „wir haben doch Urlaub“-Abendessen sich still aufaddieren.
 
@@ -20,7 +21,7 @@ Startet mit dem, was euer Haushalt wirklich für die Reise zurücklegen kann –
 
 Multipliziert beides, und ihr habt eine ehrliche Obergrenze. Könnt ihr 230 € im Monat zurücklegen und der Urlaub ist zehn Monate entfernt, liegt das Urlaubsbudget bei 2.300 € – und jede Buchung muss da hineinpassen.
 
-Überweist ihr das Geld jeden Monat auf ein eigenes Konto, könnt ihr die Überweisung als monatlich wiederkehrende Ausgabe in einem Umschlag „Urlaubskasse“ eintragen. Dann zeigt euer Haushaltsbudget sie jeden Monat. Wie viel schon zusammengekommen ist, haltet ihr selbst fest – eine Notiz im Handy reicht.
+Überweist ihr das Geld jeden Monat auf ein eigenes Konto, könnt ihr die Überweisung als monatlich wiederkehrende Ausgabe in einem Umschlag „Urlaubskasse“ eintragen. Dann zeigt euer Haushaltsbudget sie jeden Monat. Wie viel schon zusammengekommen ist, haltet ihr selbst fest – eine Notiz im Handy reicht. Wirkt der Monatsbetrag zu hoch, zeigt der Ratgeber [Für Urlaub sparen](/de/blog/fuer-urlaub-sparen/), wo er herkommen kann.
 
 ## Schritt 2: Das Urlaubsbudget in Posten aufteilen
 
@@ -44,7 +45,7 @@ Der Puffer ist kein Luxus. Irgendwas ist immer: das vergessene Ladekabel, ein Re
 
 ## Schritt 3: Das Urlaubsbudget pro Tag berechnen
 
-„861 € zum Ausgeben“ ist am Mittwochnachmittag schwer greifbar. „123 € pro Tag“ nicht. Teilt jeden Urlaubsumschlag durch die Zahl der Tage:
+„861 € zum Ausgeben“ ist am Mittwochnachmittag schwer greifbar. „123 € pro Tag“ nicht. Teilt jeden Urlaubsumschlag durch die Zahl der Tage. Hier sind es sieben, weil die Familie am späten Nachmittag ankommt und morgens abreist:
 
 | Umschlag | Ganze Reise | Pro Tag |
 |---|---|---|
@@ -68,6 +69,53 @@ Ein Familienurlaub hat Kosten, die in keiner Buchungsbestätigung stehen. Geht d
 - **Die Woche danach** – der Kühlschrank ist leer, und der erste Einkauf fällt oft größer aus als sonst.
 
 Was auf eure Reise zutrifft, gehört jetzt in den passenden Umschlag – solange das Budget noch auf dem Papier steht.
+
+## Reisebudget-Vorlage zum Kopieren
+
+Übertragt diese Tabelle in ein Notizbuch oder nach Excel, bevor ihr bucht. Sie passt für eine Woche mit Kindern genauso wie für ein langes Wochenende zu zweit.
+
+| Posten | Wann bezahlt | Geplant | Tatsächlich |
+|---|---|---|---|
+| An- und Abreise | Vorab | | |
+| Unterkunft | Vorab | | |
+| Versicherung, Ausweise | Vorab | | |
+| Einkäufe für die Reise | Vorab | | |
+| Essen & Trinken | Vor Ort | | |
+| Nahverkehr, Parken | Vor Ort | | |
+| Ausflüge & Eintritt | Vor Ort | | |
+| Mitbringsel & Kleinkram | Vor Ort | | |
+| Kurtaxe, Kaution | Vor Ort | | |
+| Puffer | Nur bei Bedarf | | |
+| **Summe** | | | |
+
+### So berechnet ihr das Urlaubsbudget mit der Vorlage
+
+Füllt die Tabelle in dieser Reihenfolge aus:
+
+1. **Tragt zuerst die Gesamtsumme ein.** Das ist die Obergrenze aus Schritt 1, und sie wächst nicht, nur weil ein schöneres Hotel auftaucht.
+2. **Setzt Anreise und Unterkunft mit dem vollen Preis an**, also mit Gepäck, Endreinigung und Buchungsgebühren.
+3. **Zieht den Puffer ab**, ebenso Versicherung und Einkäufe für die Reise.
+4. **Teilt den Rest durch die Zahl der Tage.** Das ist euer Budget pro Tag.
+5. **Fragt euch, ob der Urlaub mit diesem Betrag Spaß macht.** Wenn nicht, ändert jetzt Termin, Unterkunft oder Dauer, solange noch nichts bezahlt ist.
+
+Die Spalte „Tatsächlich“ braucht ihr für den Rückblick in Schritt 5. Soll die Tabelle selbst rechnen, könnt ihr das Layout aus unserem Ratgeber zum [Haushaltsbuch in Excel](/de/blog/haushaltsbuch-excel/) anpassen.
+
+### Beispiel: Städtereise zu zweit
+
+Dieselbe Vorlage, ausgefüllt für ein Paar, das am Donnerstagmorgen nach Hamburg fährt und am Montagabend zurückkommt:
+
+| Posten | Betrag | Pro Tag |
+|---|---|---|
+| Bahntickets | 140 € | — |
+| Hotel (4 Nächte) | 440 € | — |
+| Essen & Trinken | 300 € | 60 € |
+| Nahverkehr | 40 € | 8 € |
+| Museen & Hafenrundfahrt | 110 € | 22 € |
+| Kaffee & Mitbringsel | 50 € | 10 € |
+| Puffer | 60 € | — |
+| **Summe** | **1.140 €** | **100 €** |
+
+Vier Nächte bedeuten hier fünf Tage, an denen ihr Geld ausgebt. Teilt ihr durch die Nächte, kommt ihr auf 125 € pro Tag, und für den Montag bleibt nichts übrig. Zählt also die Tage, an denen ihr wirklich Essen und Tickets kauft.
 
 ## Schritt 4: Ausgaben direkt im Urlaub mitschreiben
 
@@ -93,6 +141,14 @@ Schreibt die echten Summen auf – das nächste Urlaubsbudget wird dadurch viel 
 
 ## FAQ
 
+### Was gehört alles in ein Reisebudget?
+
+Alles, was die Reise kostet: An- und Abreise, Unterkunft, Versicherung, Essen, Nahverkehr, Ausflüge, Mitbringsel, Kurtaxe und ein Puffer. Dazu kommt, was ihr vorher kauft, etwa Sonnencreme oder Regenjacken. Miete, Strom und Handyvertrag zahlt ihr ohnehin, die bleiben im normalen Haushaltsbudget.
+
+### Wie plant man ein Urlaubsbudget zu zweit?
+
+Mit derselben Vorlage, aber einigt euch vorher auf zwei Dinge: die Gesamtsumme und das, woran ihr jeweils nicht sparen wollt. Rechnet Anreise und Unterkunft für beide zusammen, legt einen Puffer zurück und teilt den Rest durch die Zahl der Tage. Ein gemeinsamer Tagesbetrag ist leichter einzuhalten als zwei getrennte.
+
 ### Wie viel Urlaubsbudget pro Tag ist realistisch?
 
 Den einen richtigen Betrag gibt es nicht – Reiseziel, Verpflegung und Pläne verändern alles. Legt zuerst fest, wie viel ihr insgesamt vor Ort ausgeben wollt, zieht einen Puffer ab und teilt den Rest durch die Zahl der Tage. Dieser Tagesbetrag passt viel besser zu eurer Reise als irgendein Durchschnitt.
@@ -111,4 +167,4 @@ Rechnet das Tagesbudget für die verbleibenden Tage neu aus und entscheidet geme
 
 ### Kann die ganze Familie ein Urlaubsbudget gemeinsam führen?
 
-Ja. In Bill Tracker trägt jede Person, die ihr in den Reisebereich einladet, auf dem eigenen Handy ein, und die Auswertungen zeigen, wer was ausgegeben hat. Kinder ohne Handy könnt ihr mit Namen hinzufügen. Die kostenlose Version umfasst einen Bereich für bis zu zwei Personen; Premium bringt mehr Bereiche, Personen und Umschläge.
+Ja. In Bill Tracker trägt jede Person, die ihr in den Reisebereich einladet, ihre Ausgaben auf dem eigenen Handy ein, und die Auswertungen zeigen, wer was ausgegeben hat. Kinder ohne Handy könnt ihr mit Namen hinzufügen. Die kostenlose Version umfasst einen Bereich für bis zu zwei Personen; Premium bringt mehr Bereiche, Personen und Umschläge.
