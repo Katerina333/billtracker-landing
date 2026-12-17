@@ -1,9 +1,10 @@
 ---
-title: Travel Budget App — One Shared Budget for Every Trip
-description: A travel budget app for couples, families and friends: one space per trip with its own envelopes, budget and currency. Log spending offline, no bank link.
+title: Travel Budget App — Track Trip Expenses, See What's Left
+description: A travel budget app that tracks trip expenses by envelope: log each purchase offline, see what's left for the trip, share one budget with everyone on it.
 date: 2026-11-23
+updated: 2026-12-17
 key: travel-budget-app
-keywords: travel budget app, trip budget app, vacation budget app, travel expenses app, holiday budget app, travel budget app for couples, travel budget app free, shared travel budget app
+keywords: travel budget app, travel expense tracker app, trip expense tracker app, trip budget app, vacation budget app, holiday budget app, travel budget app for couples, travel budget app free, app to track travel expenses
 h1: The travel budget app that keeps every trip in its own budget
 lead: Bill Tracker is a travel budget app for households: give each trip its own space with envelopes, a budget and a currency, log every purchase in seconds — even offline — and see what's left for the rest of the holiday.
 navLabel: Travel budget app
@@ -48,6 +49,28 @@ Two adults, a seven-day trip, accommodation paid up front. Here's the trip space
 
 Three days to go and 237.60 left for food and drinks — about 79 a day. That's a number you can plan dinner around, and it's far better to see it on day four than on the bank statement afterwards.
 
+## How to track travel expenses day by day
+
+Keeping track of a trip comes down to three small habits, and none of them needs a spreadsheet:
+
+- **Before you leave, log what's already paid.** Flights, the accommodation, tickets booked online. That way the trip total is honest from day one.
+- **On the road, log at the till.** Cash, your card, your partner's card — it all goes into the same envelopes. If something slips by, add it in the evening.
+- **Each evening, work out tomorrow's amount.** Take what's left in the envelope and divide it by the days still to come. The app shows what's spent and what's left; the division takes a few seconds in your head.
+
+Here's how the Food & drinks envelope from the example moves over the last days of the trip:
+
+| Evening of | Spent that day | Left in the envelope | Per day from here |
+|---|---|---|---|
+| Day 4 | 58.20 | 237.60 | 79.20 |
+| Day 5 | 92.40 | 145.20 | 72.60 |
+| Day 6 | 61.20 | 84.00 | 84.00 |
+
+Day five included a long dinner by the harbour, so day six was a little quieter, and there's a comfortable amount left for the last day. One expensive evening isn't a problem when you see it the same night.
+
+Budgets in Bill Tracker run by the month, and the month can start on any day, so a trip that runs past the 1st doesn't have to be split in two — just pick a start day early enough to cover the prepaid costs you log before leaving. Back home, look at the totals per envelope or export every transaction to CSV: those are the real numbers to plan the next trip with.
+
+One limit worth knowing: Bill Tracker is made for private trips. It doesn't store receipt photos, so for business travel claims, use whatever your employer asks for.
+
 ## Paying in another currency
 
 Each space has its own currency, so a trip space can simply use the currency of the country you're visiting. If you cross a border on a day trip and pay in a third currency, Premium lets you log that expense in the currency you actually paid. It's kept exactly as you typed it, with no conversion, and listed separately from the budget totals — Bill Tracker doesn't fetch exchange rates or convert anything, so there are no surprises from a rate you didn't choose.
@@ -56,7 +79,7 @@ Each space has its own currency, so a trip space can simply use the currency of 
 
 When several people travel together, the trip space shows everything that was spent and who spent it. Insights filter by person, so it's easy to see that one of you has paid for most of the dinners.
 
-What the app doesn't do is calculate who owes whom or settle debts. It's a shared budget, not a bill-splitting calculator. Many groups find that's enough: they agree on a trip budget, see who paid what at the end, and settle up by hand.
+What the app doesn't do is calculate who owes whom or settle debts. It's a shared budget, not a bill-splitting calculator. Many groups find that's enough: they agree on a trip budget, see who paid what at the end, and settle up by hand. Our [group trip budget guide](/blog/group-trip-budget/) shows how to do that step by step.
 
 ## Free or Premium for a trip
 
@@ -74,9 +97,9 @@ Premium adds unlimited spaces, people and envelopes, plus expenses in other curr
 
 ## Guides for the money side of a trip
 
-- [How to make a family budget](/blog/how-to-make-a-family-budget/) — the monthly plan your holiday has to fit into.
+- [How to budget for a vacation](/blog/how-to-budget-for-a-vacation/) — a travel budget template with worked examples.
+- [How to save for a vacation](/blog/how-to-save-for-a-vacation/) — a monthly plan for the months before you go.
 - [How to track monthly expenses by hand](/blog/how-to-track-monthly-expenses/) — the logging habit that also works on the road.
-- [Envelope budgeting categories](/blog/envelope-budgeting-categories/) — how many envelopes you really need, at home or away.
 
 ## FAQ
 
@@ -96,9 +119,9 @@ No. Each space has its own currency. With Premium you can log an expense in a di
 
 Bill Tracker shows who spent what in a shared trip space, but it doesn't calculate who owes whom or settle debts. You can use the totals per person and settle up by hand.
 
-### Will the trip mix with my home budget?
+### How do I calculate travel expenses per day?
 
-Not if you give it its own space: each space has separate envelopes, budget and currency. Keeping a second space next to your home budget needs Premium.
+Add up everything spent so far, subtract it from the trip budget and divide what's left by the days remaining. With 237.60 left for food and three days to go, that's 79.20 a day. Bill Tracker shows what's left in each envelope; you do the division yourself.
 
 ### Is there an Android version?
 

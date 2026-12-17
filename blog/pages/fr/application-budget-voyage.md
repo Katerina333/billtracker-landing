@@ -1,9 +1,10 @@
 ---
-title: Application budget voyage — un budget partagé pour chaque voyage
-description: Une application budget voyage pour couples, familles et amis : un espace par voyage avec ses enveloppes, son budget et sa devise. Saisie hors ligne.
+title: Application budget voyage : suivi des dépenses jour par jour
+description: Application budget voyage pour couples, familles et amis : notez les dépenses du séjour hors ligne, voyez ce qu'il reste par enveloppe et partagez le budget.
 date: 2026-11-23
+updated: 2026-12-17
 key: travel-budget-app
-keywords: application budget voyage, application budget vacances, application dépenses voyage, appli budget voyage, application gestion budget voyage, application budget voyage gratuite, budget vacances en couple application
+keywords: application budget voyage, application suivi dépenses voyage, application dépenses voyage, application budget vacances, appli budget voyage, application gestion budget voyage, application budget voyage gratuite, application budget voyage entre amis
 h1: L'application budget voyage où chaque séjour a son propre budget
 lead: Bill Tracker est une application budget voyage pour le foyer : chaque séjour a son propre espace avec ses enveloppes, son budget et sa devise. Notez chaque dépense en quelques secondes — même hors ligne — et voyez ce qu'il reste pour la fin des vacances.
 navLabel: Application budget voyage
@@ -46,7 +47,29 @@ Deux adultes, une semaine en Bretagne, la location payée d'avance. Voici l'espa
 | Divers | 80 | 17,90 | 62,10 |
 | **Total** | **2 200** | **1 603,40** | **596,60** |
 
-Encore trois jours et 286,50 € pour les repas — un peu moins de 100 € par jour. Avec ce chiffre, on peut décider du restaurant de ce soir, et mieux vaut le voir le quatrième jour que sur le relevé au retour.
+Encore trois jours et 286,50 € pour les repas — un peu moins de 100 € par jour. Avec ce chiffre, on peut choisir le restaurant de demain, et mieux vaut le voir le quatrième jour que sur le relevé au retour.
+
+## Suivi des dépenses de voyage : la méthode jour par jour
+
+Pour suivre les dépenses d'un voyage, trois petites habitudes suffisent, sans aucun tableur :
+
+- **Avant le départ, notez ce qui est déjà payé.** La location, les billets de train, les visites réservées en ligne. Le total du séjour est juste dès le premier jour.
+- **Sur place, notez au moment de payer.** Espèces, votre carte, celle de votre conjoint : tout va dans les mêmes enveloppes. Un oubli ? Ajoutez-le le soir.
+- **Chaque soir, calculez le montant du lendemain.** Prenez ce qu'il reste dans l'enveloppe et divisez par le nombre de jours restants. L'application affiche ce qui est dépensé et ce qu'il reste ; la division se fait de tête.
+
+Voici comment évolue l'enveloppe Repas de l'exemple sur les derniers jours :
+
+| Le soir du | Dépensé ce jour-là (€) | Reste dans l'enveloppe (€) | Par jour ensuite (€) |
+|---|---|---|---|
+| Jour 4 | 64,00 | 286,50 | 95,50 |
+| Jour 5 | 112,50 | 174,00 | 87,00 |
+| Jour 6 | 79,00 | 95,00 | 95,00 |
+
+Le cinquième jour, c'était plateau de fruits de mer ; le sixième, pique-nique à midi, et il reste de quoi bien manger le dernier jour. Une soirée chère n'a rien de grave quand on s'en rend compte le soir même.
+
+Dans Bill Tracker, le budget fonctionne au mois, et ce mois peut commencer n'importe quel jour : un séjour à cheval sur deux mois n'a donc pas à être coupé en deux. Choisissez simplement un jour de début assez tôt pour inclure les frais payés d'avance. Au retour, regardez les totaux par enveloppe ou exportez toutes les opérations en CSV : vous aurez de vrais chiffres pour préparer le prochain voyage.
+
+Une limite à connaître : Bill Tracker est fait pour les voyages privés. L'application n'enregistre pas de photos de reçus ; pour des notes de frais professionnelles, suivez plutôt la procédure de votre employeur.
 
 ## Payer dans une autre devise
 
@@ -56,7 +79,7 @@ Chaque espace a sa propre devise : un espace pour un séjour en Suisse peut teni
 
 Quand vous voyagez à plusieurs, l'espace du voyage montre tout ce qui a été dépensé et par qui. Les statistiques se filtrent par personne : on voit tout de suite que l'un de vous a payé la plupart des dîners.
 
-En revanche, l'application ne calcule pas qui doit combien à qui et ne règle pas les dettes. C'est un budget partagé, pas une appli pour partager les dépenses. Pour beaucoup de groupes, cela suffit : on se met d'accord sur un budget, on regarde à la fin qui a payé quoi, et on fait les comptes entre soi, à la main.
+En revanche, l'application ne calcule pas qui doit combien à qui et ne règle pas les dettes. C'est un budget partagé, pas une appli pour diviser l'addition. Pour beaucoup de groupes, cela suffit : on se met d'accord sur un budget, on regarde à la fin qui a payé quoi, et on fait les comptes entre soi, à la main. Notre guide du [budget vacances entre amis](/fr/blog/budget-vacances-entre-amis/) explique comment faire, étape par étape.
 
 ## Gratuit ou Premium pour un voyage
 
@@ -74,9 +97,9 @@ Premium débloque les espaces, personnes et enveloppes illimités, ainsi que les
 
 ## Guides pour l'argent du voyage
 
-- [Comment faire un budget familial](/fr/blog/comment-faire-un-budget-familial/) — le plan mensuel dans lequel les vacances doivent tenir.
+- [Budget vacances](/fr/blog/budget-vacances/) — un modèle à copier et des exemples chiffrés.
+- [Économiser pour les vacances](/fr/blog/economiser-pour-les-vacances/) — un plan mensuel pour les mois avant le départ.
 - [Suivre ses dépenses chaque mois](/fr/blog/suivre-ses-depenses/) — l'habitude de tout noter, qui marche aussi en voyage.
-- [Catégories de la méthode des enveloppes](/fr/blog/methode-des-enveloppes-categories/) — combien d'enveloppes il vous faut vraiment, à la maison comme en vacances.
 
 ## FAQ
 
@@ -96,9 +119,9 @@ Non. Chaque espace a sa propre devise. Avec Premium, vous pouvez noter une dépe
 
 Bill Tracker montre qui a dépensé quoi dans un espace de voyage partagé, mais ne calcule pas qui doit quoi à qui et ne règle pas les dettes. Vous pouvez vous appuyer sur les totaux par personne et faire les comptes à la main.
 
-### Le voyage se mélange-t-il avec le budget de la maison ?
+### Comment calculer ses dépenses de voyage par jour ?
 
-Pas s'il a son propre espace : chaque espace a ses enveloppes, son budget et sa devise. Un deuxième espace à côté du budget de la maison demande Premium.
+Retirez du budget tout ce qui a déjà été dépensé, puis divisez le reste par le nombre de jours à venir. Avec 286,50 € pour les repas et trois jours devant vous, cela fait 95,50 € par jour. Bill Tracker affiche ce qu'il reste dans chaque enveloppe ; la division, c'est à vous de la faire.
 
 ### Existe-t-il une version Android ?
 

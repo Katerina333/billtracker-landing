@@ -1,9 +1,10 @@
 ---
-title: Reisebudsjett app — ett felles budsjett for hver tur
-description: Reisebudsjett app for par, familier og venner: et eget område for hver tur med egne konvolutter, eget budsjett og egen valuta. Før utgifter offline, uten bank.
+title: Reisebudsjett app – før reiseutgiftene og se hva som er igjen
+description: Reisebudsjett app for par, familier og venner: før reiseutgiftene uten nett, se hva som er igjen i hver konvolutt, og del ett budsjett med hele reisefølget.
 date: 2026-11-23
+updated: 2026-12-17
 key: travel-budget-app
-keywords: reisebudsjett app, feriebudsjett app, app for reiseutgifter, budsjett ferie app, reisebudsjett, feriebudsjett familie, felles reisebudsjett app
+keywords: reisebudsjett app, feriebudsjett app, app for reiseutgifter, oversikt over reiseutgifter, budsjett ferie app, reisebudsjett, feriebudsjett familie, felles reisebudsjett app
 h1: Reisebudsjett app som gir hver tur sitt eget budsjett
 lead: Bill Tracker er en reisebudsjett app for husstanden: hver tur får sitt eget område med konvolutter, budsjett og valuta. Før hvert kjøp på sekunder – også uten nett – og se hva som er igjen til resten av ferien.
 navLabel: Reisebudsjett app
@@ -48,6 +49,28 @@ To voksne, en uke i Lofoten, overnattingen betalt på forhånd. Her er turens om
 
 Tre dager igjen og 3 240 kroner til mat og drikke – rundt 1 080 kroner dagen. Det er et tall dere kan planlegge middagen etter, og det er langt bedre å se det på dag fire enn på kontoutskriften etterpå.
 
+## Slik holder dere oversikt over reiseutgiftene dag for dag
+
+Det skal bare tre små vaner til, og ingen av dem krever regneark:
+
+- **Før avreise: registrer det som allerede er betalt.** Overnatting, flybilletter, aktiviteter bestilt på nett. Da stemmer totalen fra første dag.
+- **Underveis: før utgiften når dere betaler.** Kort, Vipps, kontanter – alt havner i de samme konvoluttene. Glemmer dere noe, legger dere det inn om kvelden.
+- **Hver kveld: regn ut beløpet for i morgen.** Ta det som er igjen i konvolutten, og del på dagene som gjenstår. Appen viser hva som er brukt og hva som er igjen; delingen tar dere i hodet.
+
+Slik utvikler konvolutten Mat og drikke fra eksempelet seg de siste dagene:
+
+| Kvelden | Brukt den dagen (kr) | Igjen i konvolutten (kr) | Per dag herfra (kr) |
+|---|---|---|---|
+| Dag 4 | 720 | 3 240 | 1 080 |
+| Dag 5 | 1 340 | 1 900 | 950 |
+| Dag 6 | 850 | 1 050 | 1 050 |
+
+Dag fem ble det middag på brygga, dag seks matpakke til lunsj, og til siste dag er det godt med penger igjen. Én dyr kveld er ikke noe problem når dere ser det samme kveld.
+
+Budsjettet i Bill Tracker går per måned, og måneden kan starte på hvilken som helst dag. En tur som går over et månedsskifte, trenger altså ikke å deles i to. Velg bare en startdag som er tidlig nok til å få med det dere har betalt på forhånd. Når dere er hjemme igjen, kan dere se på summene per konvolutt eller eksportere alt til CSV – da har dere ekte tall å planlegge neste tur med.
+
+Én begrensning er verdt å vite om: Bill Tracker er laget for private reiser, ikke for reiseregning på jobb. Appen lagrer ikke bilder av kvitteringer, så på tjenestereise bruker du løsningen arbeidsgiveren din har.
+
 ## Når dere betaler i en annen valuta
 
 Hvert område har sin egen valuta, så en tur til Sverige kan ha et område i svenske kroner og en tur til Spania et område i euro. Tar dere en dagstur over grensen og betaler i en tredje valuta, kan dere med Premium føre utgiften i valutaen dere faktisk betalte i. Den lagres akkurat slik dere skrev den, uten omregning, og vises separat fra budsjettsummene. Bill Tracker henter ingen valutakurser og regner ikke om noe – så ingen overraskelser fra en kurs dere ikke valgte selv.
@@ -56,13 +79,13 @@ Hvert område har sin egen valuta, så en tur til Sverige kan ha et område i sv
 
 Når flere reiser sammen, viser turens område alt som er brukt og hvem som brukte det. Innsikten kan filtreres på person, så det er lett å se at én av dere har tatt de fleste middagene.
 
-Det appen ikke gjør, er å regne ut hvem som skylder hvem, eller gjøre opp gjeld. Det er et felles budsjett, ikke en kalkulator for å splitte regninger. Mange reisefølger synes det holder: de blir enige om et budsjett for turen, ser til slutt hvem som har betalt hva, og gjør opp seg imellom selv.
+Det appen ikke gjør, er å regne ut hvem som skylder hvem, eller gjøre opp gjeld. Det er et felles budsjett, ikke en kalkulator for å splitte regninger. Mange reisefølger synes det holder: de blir enige om et budsjett for turen, ser til slutt hvem som har betalt hva, og gjør opp seg imellom selv. I guiden [ferie med venner](/nb/blog/ferie-med-venner/) ser dere hvordan det gjøres, steg for steg.
 
 ## Gratis eller Premium for en tur
 
 Gratisversjonen har 1 område, opptil 2 personer, opptil 10 konvolutter, innsikt, faste utgifter og CSV-eksport. Et par kan føre et reisebudsjett i kroner der – men med bare ett område deler turen plass med det daglige budsjettet, og utgifter i andre valutaer krever Premium.
 
-Premium gir ubegrenset antall områder, personer og konvolutter, og utgifter i andre valutaer. Det er det som lar dere ha et eget reiseområde ved siden av hjemmebudsjettet eller reise flere enn to. Å bli med i noen andres område via invitasjon er alltid gratis. Premium finnes som månedlig eller årlig abonnement eller som engangskjøpet Lifetime, og det er en gratis prøveperiode.
+Premium gir ubegrenset antall områder, personer og konvolutter, og utgifter i andre valutaer. Med det kan dere ha et eget reiseområde ved siden av hjemmebudsjettet eller reise flere enn to. Å bli med i noen andres område via invitasjon er alltid gratis. Premium finnes som månedlig eller årlig abonnement eller som engangskjøpet Lifetime, og det er en gratis prøveperiode.
 
 ## Kom i gang på 3 steg
 
@@ -74,9 +97,9 @@ Premium gir ubegrenset antall områder, personer og konvolutter, og utgifter i a
 
 ## Guider til økonomien på reisen
 
-- [Familiebudsjett](/nb/blog/familiebudsjett/) – månedsplanen ferien må få plass i.
+- [Feriebudsjett](/nb/blog/feriebudsjett/) – en mal dere kan kopiere, og eksempler med tall.
+- [Spare til ferie](/nb/blog/spare-til-ferie/) – en månedsplan for tiden før avreise.
 - [Oversikt over utgifter](/nb/blog/oversikt-over-utgifter/) – vanen med å føre utgifter, som også fungerer på tur.
-- [Kategorier i konvoluttbudsjettet](/nb/blog/konvoluttbudsjett-kategorier/) – hvor mange konvolutter dere egentlig trenger, hjemme og borte.
 
 ## FAQ
 
@@ -96,9 +119,9 @@ Nei. Hvert område har sin egen valuta. Med Premium kan du føre en utgift i en 
 
 Bill Tracker viser hvem som brukte hva i et felles reiseområde, men regner ikke ut hvem som skylder hvem, og gjør ikke opp gjeld. Dere kan se på summene per person og gjøre opp selv.
 
-### Blandes turen med hjemmebudsjettet?
+### Hvordan regner jeg ut reiseutgifter per dag?
 
-Ikke hvis den får sitt eget område: hvert område har egne konvolutter, eget budsjett og egen valuta. Et område nummer to ved siden av hjemmebudsjettet krever Premium.
+Trekk alt dere har brukt så langt, fra reisebudsjettet, og del resten på dagene som er igjen. Med 3 240 kroner til mat og tre dager igjen blir det 1 080 kroner per dag. Bill Tracker viser hva som er igjen i hver konvolutt; selve delingen gjør dere selv.
 
 ### Finnes det en Android-versjon?
 

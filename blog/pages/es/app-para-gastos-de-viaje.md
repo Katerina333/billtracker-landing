@@ -1,9 +1,10 @@
 ---
-title: App para gastos de viaje — un presupuesto compartido por viaje
-description: Una app para gastos de viaje pensada para parejas, familias y amigos: un espacio por viaje con sus sobres, presupuesto y moneda. Anota sin conexión.
+title: App para gastos de viaje: controla lo gastado y lo que queda
+description: App para gastos de viaje en pareja, familia o grupo: registra cada gasto sin conexión, controla cuánto queda en cada sobre y comparte un solo presupuesto.
 date: 2026-11-23
+updated: 2026-12-17
 key: travel-budget-app
-keywords: app para gastos de viaje, app control de gastos de viaje, app para registrar gastos de viaje, app para presupuesto de viaje, app para gastos de vacaciones, app para gastos de viaje en pareja, app para gastos de viaje gratis
+keywords: app para gastos de viaje, app control de gastos de viaje, aplicación control de gastos de viaje, app para registrar gastos de viaje, app para calcular gastos de viaje, rastreador de gastos de viaje, app para gastos de viaje en grupo, app para gastos de viaje compartidos, app para gastos de viaje gratis
 h1: La app para gastos de viaje en la que cada viaje tiene su presupuesto
 lead: Bill Tracker es una app para gastos de viaje pensada para todo el hogar: cada viaje tiene su propio espacio con sobres, presupuesto y moneda. Anota cada gasto en segundos — incluso sin conexión — y ve cuánto te queda para el resto de las vacaciones.
 navLabel: App para gastos de viaje
@@ -46,7 +47,29 @@ Dos adultos, una semana en la costa, el alojamiento pagado por adelantado. Este 
 | Recuerdos | 80 | 15,00 | 65,00 |
 | **Total** | **2.030** | **1.452,90** | **577,10** |
 
-Quedan tres días y 268,60 € para comida: unos 90 € al día. Con esa cifra ya puedes decidir dónde cenar esta noche, y es mucho mejor verla el cuarto día que en el estado de cuenta al volver.
+Quedan tres días y 268,60 € para comida: unos 90 € al día. Con esa cifra ya puedes decidir dónde cenar mañana, y es mucho mejor verla el cuarto día que en el estado de cuenta al volver.
+
+## Control de gastos de viaje: cómo calcular lo que queda cada día
+
+Para llevar el control de los gastos de un viaje bastan tres costumbres, sin hojas de cálculo:
+
+- **Antes de salir, registra lo que ya está pagado.** El alojamiento, los vuelos, las excursiones reservadas en línea. Así el total es real desde el primer día.
+- **Durante el viaje, anota al momento de pagar.** Efectivo, tu tarjeta, la de tu pareja: todo va a los mismos sobres. Si algo se te pasa, añádelo por la noche.
+- **Cada noche, calcula el monto de mañana.** Toma lo que queda en el sobre y divídelo entre los días que faltan. La aplicación muestra lo gastado y lo que queda; la división la haces tú en unos segundos.
+
+Así cambia el sobre de Comida del ejemplo en los últimos días:
+
+| Noche del | Gastado ese día (€) | Queda en el sobre (€) | Por día desde ahora (€) |
+|---|---|---|---|
+| Día 4 | 54,60 | 268,60 | 89,53 |
+| Día 5 | 102,60 | 166,00 | 83,00 |
+| Día 6 | 71,00 | 95,00 | 95,00 |
+
+El quinto día hubo cena de mariscos; el sexto, una comida sencilla en la playa, y para el último queda dinero de sobra. Una noche cara no es un problema si te das cuenta esa misma noche.
+
+En Bill Tracker el presupuesto va por meses, y el mes puede empezar cualquier día, así que un viaje que cae entre dos meses no tiene por qué quedar partido en dos. Solo elige un día de inicio que también incluya lo que pagaste por adelantado. Al volver, mira los totales por sobre o exporta todos los movimientos a CSV: son los números reales con los que planear el próximo viaje.
+
+Un límite que conviene conocer: Bill Tracker está pensada para viajes personales. No guarda fotos de recibos, así que para justificar gastos de empresa usa lo que te pida tu trabajo.
 
 ## Si pagas en otra moneda
 
@@ -56,7 +79,7 @@ Cada espacio tiene su propia moneda, así que el espacio de un viaje a Londres p
 
 Cuando viajan varias personas, el espacio del viaje muestra todo lo que se ha gastado y quién lo gastó. Las estadísticas se filtran por persona, así que enseguida se ve que alguien ha pagado casi todas las cenas.
 
-Lo que la app no hace es calcular quién le debe cuánto a quién ni saldar deudas. Es un presupuesto compartido, no una app para dividir cuentas. A muchos grupos les basta: acuerdan un presupuesto para el viaje, al final miran quién pagó qué y hacen cuentas entre ellos, a mano.
+Lo que la app no hace es calcular quién le debe cuánto a quién ni saldar deudas. Es un presupuesto compartido, no una app para dividir cuentas. A muchos grupos les basta: acuerdan un presupuesto para el viaje, al final miran quién pagó qué y hacen cuentas entre ellos, a mano. En la guía para [dividir gastos de viaje](/es/blog/dividir-gastos-de-viaje/) tienes el paso a paso.
 
 ## Gratis o Premium para un viaje
 
@@ -74,9 +97,9 @@ Premium desbloquea espacios, personas y sobres ilimitados, y gastos en otras mon
 
 ## Guías para el dinero del viaje
 
-- [Presupuesto familiar mensual](/es/blog/presupuesto-familiar-mensual/) — el plan del mes en el que tienen que caber las vacaciones.
+- [Presupuesto para un viaje](/es/blog/presupuesto-para-viaje/) — una plantilla para copiar y ejemplos con números.
+- [Cómo ahorrar para un viaje](/es/blog/como-ahorrar-para-un-viaje/) — un plan mensual para los meses previos.
 - [Control de gastos mensuales a mano](/es/blog/control-de-gastos-mensuales/) — el hábito de anotar que también funciona de viaje.
-- [Categorías del método de los sobres](/es/blog/metodo-de-los-sobres-categorias/) — cuántos sobres necesitas de verdad, en casa o de viaje.
 
 ## FAQ
 
@@ -96,9 +119,9 @@ No. Cada espacio tiene su propia moneda. Con Premium puedes anotar un gasto en o
 
 Bill Tracker muestra quién gastó qué en un espacio de viaje compartido, pero no calcula quién le debe a quién ni salda deudas. Puedes usar los totales por persona y hacer cuentas a mano.
 
-### ¿El viaje se mezcla con el presupuesto de casa?
+### ¿Cómo calcular los gastos de viaje por día?
 
-No, si le das su propio espacio: cada espacio tiene sus sobres, su presupuesto y su moneda. Tener un segundo espacio junto al de casa requiere Premium.
+Resta del presupuesto todo lo que ya gastaste y divide el resto entre los días que faltan. Si quedan 268,60 € para comida y tres días por delante, son unos 90 € al día. Bill Tracker funciona como un rastreador manual de gastos de viaje: muestra lo que queda en cada sobre, y la división la haces tú.
 
 ### ¿Hay versión para Android?
 

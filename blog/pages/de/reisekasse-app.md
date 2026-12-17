@@ -1,9 +1,10 @@
 ---
-title: Reisekasse App — ein gemeinsames Urlaubsbudget pro Reise
-description: Die Reisekasse App für Paare, Familien und Freunde: ein eigener Bereich pro Reise mit Umschlägen, Budget und Währung. Offline eintragen, ohne Kontoanbindung.
+title: Reisekasse App — Reiseausgaben erfassen, Budget im Blick
+description: Reisekasse App für Paare, Familien und Freunde: Reiseausgaben offline erfassen, pro Umschlag sehen, was übrig ist, und ein Urlaubsbudget gemeinsam führen.
 date: 2026-11-23
+updated: 2026-12-17
 key: travel-budget-app
-keywords: Reisekasse App, Urlaubskasse App, Reisebudget App, Urlaubsbudget App, gemeinsame Urlaubskasse App, Reisekosten App privat, Reisekasse App iPhone
+keywords: Reisekasse App, Urlaubskasse App, Reisekasse App kostenlos, Reisekasse App iPhone, Reiseausgaben App, Reisebudget App, Urlaubsbudget App, gemeinsame Urlaubskasse App, Reisekosten App privat
 h1: Die Reisekasse App, in der jede Reise ihr eigenes Budget hat
 lead: Bill Tracker ist eine Reisekasse App für den ganzen Haushalt: Jede Reise bekommt einen eigenen Bereich mit Umschlägen, Budget und Währung. Ausgaben in Sekunden eintragen — auch offline — und sehen, was für die restlichen Urlaubstage übrig ist.
 navLabel: Reisekasse App
@@ -27,7 +28,7 @@ Die Lösung ist keine Tabelle, die man „nach dem Urlaub“ ausfüllt, sondern 
 ## So funktioniert Bill Tracker als Reisekasse
 
 - **Ein eigener Bereich für die Reise.** Ein Bereich hat eigene Mitglieder, Umschläge, ein eigenes Budget und eine eigene Währung. Legt „Ostsee, Juli“ neben eurem Haushaltsbereich an und wechselt mit einem Tippen.
-- **Umschläge für den Urlaub.** Startet mit fertigen Kategorien oder legt eigene an — Unterkunft, Essen & Trinken, Fahrt & Maut, Ausflüge, Sonstiges — und gebt jedem Umschlag einen Betrag. Oder setzt ein Gesamtbudget für die ganze Reise.
+- **Umschläge für den Urlaub.** Startet mit fertigen Kategorien oder legt eigene an — Unterkunft, Essen & Trinken, Fahrt & Parken, Ausflüge, Sonstiges — und gebt jedem Umschlag einen Betrag. Oder setzt ein Gesamtbudget für die ganze Reise.
 - **Eintragen in Sekunden, auch offline.** Betrag, Umschlag, speichern, auf einem großen Ziffernblock. Das Eintragen klappt ohne Netz — auf der Fähre, in den Bergen oder ohne Roaming. Per Siri geht es sogar, ohne die App zu öffnen.
 - **Alle, die mitfahren, tragen ein.** Ladet Partner oder Mitreisende per Link ein: Alle tragen Ausgaben ein und alle sehen dieselben Zahlen. Kinder könnt ihr mit Namen hinzufügen.
 - **Auswertungen für jeden Zeitraum.** Die größten Ausgabenkategorien und wer was ausgegeben hat, gefiltert nach Person oder Umschlag.
@@ -41,12 +42,34 @@ Zwei Erwachsene, eine Woche an der Ostsee, die Ferienwohnung ist vorab bezahlt. 
 |---|---|---|---|
 | Unterkunft | 1.200 | 1.200,00 | 0,00 |
 | Essen & Trinken | 600 | 286,40 | 313,60 |
-| Fahrt & Maut | 250 | 112,00 | 138,00 |
+| Fahrt & Parken | 250 | 112,00 | 138,00 |
 | Ausflüge | 300 | 145,00 | 155,00 |
 | Sonstiges | 100 | 23,80 | 76,20 |
 | **Summe** | **2.450** | **1.767,20** | **682,80** |
 
 Noch drei Tage, und für Essen & Trinken sind 313,60 € übrig — gut 100 € pro Tag. Mit dieser Zahl lässt sich das Abendessen planen, und am vierten Tag ist sie viel nützlicher als auf dem Kontoauszug danach.
+
+## Reiseausgaben erfassen: so behaltet ihr Tag für Tag den Überblick
+
+Für die Reisekasse reichen drei kleine Gewohnheiten, ganz ohne Tabelle:
+
+- **Vor der Abfahrt eintragen, was schon bezahlt ist.** Ferienwohnung, Bahntickets, online gebuchte Ausflüge. So stimmt die Summe vom ersten Tag an.
+- **Unterwegs direkt an der Kasse eintragen.** Bargeld, eure Karten, der Fünfer fürs Parken — alles landet in denselben Umschlägen. Was durchrutscht, tragt ihr abends nach.
+- **Abends den Betrag für morgen ausrechnen.** Nehmt, was im Umschlag übrig ist, und teilt es durch die restlichen Tage. Die App zeigt, was ausgegeben und was übrig ist; das Teilen geht schnell im Kopf.
+
+So entwickelt sich der Umschlag „Essen & Trinken“ aus dem Beispiel an den letzten Tagen:
+
+| Abend von | An dem Tag ausgegeben (€) | Noch im Umschlag (€) | Pro Tag ab jetzt (€) |
+|---|---|---|---|
+| Tag 4 | 71,20 | 313,60 | 104,53 |
+| Tag 5 | 118,60 | 195,00 | 97,50 |
+| Tag 6 | 84,00 | 111,00 | 111,00 |
+
+Am fünften Tag wart ihr schön Fisch essen, am sechsten gab es mittags nur Brötchen am Strand, und für den letzten Tag bleibt genug. Ein teurer Abend ist kein Problem, wenn ihr es noch am selben Tag merkt.
+
+Das Budget läuft in Bill Tracker monatsweise, und der Monat kann an jedem beliebigen Tag beginnen. Eine Reise über den Monatswechsel muss also nicht in zwei Teile zerfallen — wählt den Starttag nur so früh, dass auch die vorab eingetragenen Kosten in denselben Monat fallen. Wieder zu Hause seht ihr die Summen pro Umschlag oder exportiert alle Buchungen als CSV — die beste Grundlage für die nächste Reise.
+
+Eine Grenze solltet ihr kennen: Bill Tracker ist für private Reisen gedacht. Belegfotos speichert die App nicht. Für die Reisekostenabrechnung im Job nehmt ihr also besser das, was der Arbeitgeber vorgibt.
 
 ## Wenn ihr in einer anderen Währung bezahlt
 
@@ -56,7 +79,7 @@ Jeder Bereich hat seine eigene Währung, ein Bereich für die Schweiz-Reise kann
 
 Reisen mehrere zusammen, zeigt der Reisebereich alles, was ausgegeben wurde, und wer es ausgegeben hat. Die Auswertungen lassen sich nach Person filtern — so sieht man schnell, dass eine Person die meisten Abendessen bezahlt hat.
 
-Was die App nicht macht: ausrechnen, wer wem wie viel schuldet, oder Schulden ausgleichen. Bill Tracker ist ein gemeinsames Budget, kein Rechner zum Aufteilen von Rechnungen. Vielen Gruppen reicht das: Sie einigen sich auf ein Reisebudget, schauen am Ende, wer was bezahlt hat, und rechnen untereinander von Hand ab.
+Was die App nicht macht: ausrechnen, wer wem wie viel schuldet, oder Schulden ausgleichen. Bill Tracker ist ein gemeinsames Budget, kein Rechner zum Aufteilen von Rechnungen. Vielen Gruppen reicht das: Sie einigen sich auf ein Reisebudget, schauen am Ende, wer was bezahlt hat, und rechnen untereinander von Hand ab. Wie das Schritt für Schritt geht, steht im Ratgeber [Gruppenreise: Kosten aufteilen](/de/blog/gruppenreise-kosten-aufteilen/).
 
 ## Kostenlos oder Premium für die Reise
 
@@ -74,9 +97,9 @@ Premium bringt unbegrenzt viele Bereiche, Personen und Umschläge sowie Ausgaben
 
 ## Ratgeber rund ums Geld auf Reisen
 
-- [Familienbudget planen](/de/blog/familienbudget-planen/) — der Monatsplan, in den auch der Urlaub passen muss.
+- [Urlaubsbudget planen](/de/blog/urlaubsbudget-planen/) — mit Vorlage und durchgerechneten Beispielen.
+- [Für den Urlaub sparen](/de/blog/fuer-urlaub-sparen/) — ein Monatsplan für die Zeit vor der Reise.
 - [Haushaltsbuch führen](/de/blog/haushaltsbuch-fuehren/) — die Gewohnheit, Ausgaben einzutragen, die auch unterwegs funktioniert.
-- [Umschlagmethode-Kategorien](/de/blog/umschlagmethode-kategorien/) — wie viele Umschläge ihr wirklich braucht, zu Hause und unterwegs.
 
 ## FAQ
 
@@ -96,9 +119,9 @@ Nein. Jeder Bereich hat seine eigene Währung. Mit Premium könnt ihr eine Ausga
 
 Bill Tracker zeigt im gemeinsamen Reisebereich, wer was ausgegeben hat, rechnet aber nicht aus, wer wem etwas schuldet, und gleicht keine Schulden aus. Ihr könnt die Summen pro Person nehmen und von Hand abrechnen.
 
-### Vermischt sich die Reise mit dem Haushaltsbuch?
+### Wie berechne ich die Reiseausgaben pro Tag?
 
-Nicht, wenn sie einen eigenen Bereich bekommt: Jeder Bereich hat eigene Umschläge, ein eigenes Budget und eine eigene Währung. Für einen zweiten Bereich neben dem Haushaltsbuch braucht ihr Premium.
+Zieht alles, was ihr bisher ausgegeben habt, vom Reisebudget ab und teilt den Rest durch die verbleibenden Tage. Sind für Essen noch 313,60 € übrig und drei Tage vor euch, macht das gut 104 € pro Tag. Bill Tracker zeigt, was in jedem Umschlag übrig ist; geteilt wird im Kopf.
 
 ### Gibt es eine Android-Version?
 
