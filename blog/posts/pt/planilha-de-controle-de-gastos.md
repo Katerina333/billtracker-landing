@@ -1,10 +1,11 @@
 ---
-title: Planilha de controle de gastos: um modelo simples que funciona
-description: Como montar uma planilha de controle de gastos no Excel ou Planilhas Google: aba de lançamentos, resumo com SOMASES e quando um app no celular é melhor.
+title: Planilha de controle de gastos: modelo para copiar e usar
+description: Como fazer uma planilha de controle de gastos no Excel ou Planilhas Google: modelo para copiar, fórmulas com SOMASES, um mês de exemplo e quando o app é melhor.
 date: 2026-11-30
+updated: 2026-12-22
 key: expense-spreadsheet
 cluster: expense-tracker-no-bank
-keywords: planilha de controle de gastos, controle de gastos planilha, planilha de gastos mensais, controle de gastos excel, planilha de orçamento familiar, planilha ou aplicativo de controle de gastos, controle de gastos no planilhas google
+keywords: planilha de controle de gastos, controle de gastos planilha, planilha de gastos, planilha de gastos mensais, controle de gastos mensais excel, controle de gastos excel, planilha de orçamento familiar, controle de gastos no planilhas google, planilha ou aplicativo de controle de gastos
 ---
 
 Uma planilha de controle de gastos precisa de só duas abas: uma de lançamentos, em que cada compra vira uma linha (data, valor, categoria, quem pagou, observação), e um resumo que soma cada categoria com SOMASES e compara com o seu orçamento. Isso basta para controlar os gastos mensais no Excel, no Planilhas Google ou no Numbers. O problema raramente é a planilha — difícil é colocar os números nela todo dia. É aí que um app no celular pode ajudar.
@@ -56,6 +57,31 @@ Uma casa com duas pessoas no fim do mês, com orçamento planejado de R$ 6.500:
 
 O resumo responde às perguntas importantes em segundos. Restaurantes e delivery estouraram R$ 86, o mercado ficou R$ 68 abaixo, e ainda sobram R$ 286 do planejado. No mês seguinte, talvez você passe um pouco do mercado para restaurantes — ou perceba que o delivery era o verdadeiro problema. Nos dois casos, a decisão se apoia em números reais.
 
+## Modelo de planilha de controle de gastos para copiar
+
+Não quer ler as fórmulas linha por linha? Aqui está a estrutura inteira como modelo. Abra um arquivo em branco no Excel ou no Planilhas Google e digite exatamente isto:
+
+| Onde | O que digitar |
+|---|---|
+| Lançamentos, linha 1 | Data · Valor · Categoria · Quem · Observação |
+| Resumo, linha 1 | Categoria · Orçado · Gasto · Saldo |
+| Resumo, A2 a A9 | suas categorias, uma por linha |
+| Resumo, B2 a B9 | o valor mensal de cada categoria |
+| Resumo, C2 | `=SOMASES(Lançamentos!B:B; Lançamentos!C:C; A2)` |
+| Resumo, D2 | `=B2-C2` |
+| Resumo, linha 10 | “Total” em A10, `=SOMA(B2:B9)` em B10, e copie a fórmula para C10 e D10 |
+
+Depois, seis passos rápidos deixam a planilha pronta para usar:
+
+1. **Arraste C2 e D2 até a linha 9**, para cada categoria ter a sua soma. Com mais de oito categorias, insira linhas acima da linha 10 antes.
+2. **Transforme a coluna C de Lançamentos numa lista suspensa** que puxa as opções de Resumo A2:A9. Assim, categoria nova se cadastra num lugar só.
+3. **Formate a coluna A como data** e a B como número com duas casas decimais.
+4. **Congele a linha 1** nas duas abas, para os títulos continuarem à vista quando a lista crescer.
+5. **Crie uma formatação condicional que pinte o Saldo de vermelho quando ficar abaixo de 0.** É a única cor de que a planilha precisa.
+6. **Lance as contas fixas do mês** — aluguel, condomínio, luz, internet, celular —, para a planilha começar com números reais.
+
+No Planilhas Google o modelo funciona do mesmo jeito, e, compartilhando o arquivo, todo mundo da casa vê os mesmos totais. Pelo app do Planilhas Google dá para lançar linhas no celular também, mas digitar em célula pequena na fila do caixa é chato.
+
 ## Planilha ou aplicativo de controle de gastos: o que combina com você?
 
 A planilha é uma boa ferramenta de controle de gastos. A questão é se você vai alimentá-la. Comparando com sinceridade:
@@ -72,7 +98,7 @@ Se você planeja o orçamento no computador e lança só algumas contas, a plani
 
 {{app-cta}}
 
-Você não precisa escolher um só. O [Bill Tracker](/pt/) cuida da parte do dia a dia: você digita o valor num teclado numérico grande, escolhe o envelope e salva — sem conectar banco, sem cadastro e funcionando offline. Cada envelope pode ter seu próprio orçamento mensal, então você vê o saldo enquanto gasta, e o mês pode começar no dia do pagamento. Quando quiser a visão de planilha, exporte todas as transações de um espaço em CSV e abra o arquivo no Excel ou no Planilhas Google — dá para montar nele o mesmo tipo de resumo com SOMASES (SUMIFS no Planilhas Google). Se vocês dividem as despesas, no plano gratuito duas pessoas podem lançar no mesmo orçamento num espaço compartilhado.
+Você não precisa escolher um só. O [Bill Tracker](/pt/) cuida da parte do dia a dia: você digita o valor num teclado numérico grande, escolhe o envelope e salva — sem conectar banco, sem cadastro e funcionando offline. Cada envelope pode ter seu próprio orçamento mensal, então você vê o saldo enquanto gasta, e o mês pode começar no dia do pagamento. Quando quiser a visão de planilha, exporte todas as transações de um espaço em CSV e abra o arquivo no Excel ou no Planilhas Google — dá para montar nele o mesmo tipo de resumo com SOMASES. Se vocês dividem as despesas, no plano gratuito duas pessoas podem lançar no mesmo orçamento num espaço compartilhado.
 
 ## Como não abandonar a planilha de gastos mensais
 
@@ -107,3 +133,7 @@ No Bill Tracker você pode exportar a qualquer momento todas as transações de 
 ### A planilha de orçamento familiar precisa de uma aba por pessoa?
 
 Não — um único registro para a casa toda, com uma coluna Quem, funciona melhor. Abas separadas complicam os totais e escondem o quadro geral. Para ver os gastos de uma pessoa, basta filtrar a coluna Quem.
+
+### Quais colunas uma planilha de gastos mensais precisa ter?
+
+Para os lançamentos, cinco bastam: data, valor, categoria, quem pagou e uma observação curta. O resumo precisa de quatro: categoria, orçado, gasto e saldo. O resto — forma de pagamento, loja, número do cupom — é opcional, e cada coluna a mais deixa o lançamento do dia a dia um pouco mais lento.

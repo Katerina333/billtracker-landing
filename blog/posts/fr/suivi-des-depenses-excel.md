@@ -1,10 +1,11 @@
 ---
-title: Suivi des dépenses sur Excel : un tableau simple et efficace
-description: Créer un suivi des dépenses sur Excel ou Google Sheets : un onglet journal, un récapitulatif avec SOMME.SI.ENS, et quand une appli mobile est plus simple.
+title: Suivi des dépenses Excel : modèle de tableau en 6 étapes
+description: Suivi des dépenses sur Excel ou Google Sheets : un modèle de tableau à recopier, les formules SOMME.SI.ENS, un mois chiffré et quand une appli est plus simple.
 date: 2026-11-30
+updated: 2026-12-22
 key: expense-spreadsheet
 cluster: expense-tracker-no-bank
-keywords: suivi des dépenses excel, suivre ses dépenses excel, budget mensuel excel, comment faire un budget sur excel, tableau suivi des dépenses, budget familial excel, excel ou application budget
+keywords: suivi des dépenses excel, suivre ses dépenses excel, tableau suivi des dépenses, modèle suivi des dépenses excel, budget mensuel excel, comment faire un budget sur excel, budget familial excel, suivre ses dépenses mensuelles, excel ou application budget
 ---
 
 Un suivi des dépenses sur Excel n'a besoin que de deux onglets : un journal où chaque achat occupe une ligne (date, montant, catégorie, qui a payé, note), et un récapitulatif qui additionne chaque catégorie avec SOMME.SI.ENS et la compare à votre budget. Cela suffit pour suivre ses dépenses sur Excel, Google Sheets ou Numbers. Le tableau pose rarement problème : le plus dur, c'est d'y entrer les chiffres chaque jour. C'est là qu'une application sur le téléphone peut aider.
@@ -54,7 +55,32 @@ Un foyer de deux personnes en fin de mois, avec un budget prévu de 2 700 € :
 | Divers | 450 | 392 | 58 |
 | **Total** | **2 700** | **2 609** | **91** |
 
-Le récap répond en quelques secondes aux vraies questions. Le transport dépasse de 16 €, les restaurants de 28 €, les courses restent 29 € sous le budget, et 91 € du plan ne sont pas encore dépensés. Le mois prochain, vous déplacerez peut-être un peu des courses vers les sorties – ou vous constaterez que ce sont les livraisons le vrai sujet. Dans les deux cas, la décision repose sur des chiffres réels.
+Le récap répond en quelques secondes aux vraies questions. Le transport dépasse de 16 €, les restaurants de 28 €, les courses restent 29 € sous le budget, et 91 € du plan ne sont pas encore dépensés. Le mois prochain, vous déplacerez peut-être un peu des courses vers les sorties – ou vous constaterez que le vrai sujet, ce sont les livraisons. Dans les deux cas, la décision repose sur des chiffres réels.
+
+## Modèle de tableau de suivi des dépenses à recopier
+
+Pas envie de lire les formules ligne par ligne ? Voici toute la structure sous forme de modèle. Ouvrez un fichier vierge dans Excel ou Google Sheets et tapez exactement ceci :
+
+| Où | Quoi taper |
+|---|---|
+| Journal, ligne 1 | Date · Montant · Catégorie · Qui · Note |
+| Récap, ligne 1 | Catégorie · Budget · Dépensé · Reste |
+| Récap, A2 à A9 | vos catégories, une par ligne |
+| Récap, B2 à B9 | le montant mensuel de chaque catégorie |
+| Récap, C2 | `=SOMME.SI.ENS(Journal!B:B; Journal!C:C; A2)` |
+| Récap, D2 | `=B2-C2` |
+| Récap, ligne 10 | « Total » en A10, `=SOMME(B2:B9)` en B10, puis recopiez la formule en C10 et D10 |
+
+Ensuite, six étapes courtes rendent le tableau prêt à l'emploi :
+
+1. **Recopiez C2 et D2 jusqu'à la ligne 9**, pour que chaque catégorie ait sa propre somme. Avec plus de huit catégories, insérez d'abord des lignes au-dessus de la ligne 10.
+2. **Transformez la colonne C du Journal en liste déroulante** qui reprend les valeurs de Récap A2:A9. Une nouvelle catégorie ne s'ajoute alors qu'à un seul endroit.
+3. **Mettez la colonne A au format date** et la colonne B au format nombre à deux décimales.
+4. **Figez la première ligne** des deux onglets (Affichage → Figer les volets), pour garder les en-têtes visibles quand le journal s'allonge.
+5. **Ajoutez une mise en forme conditionnelle qui passe Reste en rouge sous 0.** C'est la seule couleur dont le tableau a besoin.
+6. **Saisissez les charges fixes du mois** – loyer ou crédit immobilier, électricité, box internet, forfait mobile – pour que le journal démarre avec de vrais chiffres.
+
+Dans Google Sheets, le modèle fonctionne de la même façon, et en partageant le fichier, tout le foyer voit les mêmes totaux. L'appli Google Sheets permet aussi d'ajouter des lignes depuis le téléphone, même si taper dans de petites cellules à la caisse reste laborieux.
 
 ## Excel ou application budget : que choisir ?
 
@@ -72,7 +98,7 @@ Si vous préparez votre budget au bureau et ne saisissez que quelques factures, 
 
 {{app-cta}}
 
-Inutile de choisir l'un ou l'autre. [Bill Tracker](/fr/) prend en charge le quotidien : vous tapez le montant sur un grand pavé numérique, choisissez l'enveloppe et enregistrez – sans connexion bancaire, sans compte à créer, et ça fonctionne hors ligne. Chaque enveloppe peut avoir son propre budget mensuel, vous voyez donc ce qui reste au fil du mois, et le mois peut commencer le jour de la paie. Quand vous voulez la vue tableur, exportez toutes les opérations d'un espace en CSV et ouvrez le fichier dans Excel ou Google Sheets – vous pouvez y construire le même récap avec SOMME.SI.ENS (SUMIFS dans Google Sheets). Si vous partagez les frais, l'offre gratuite permet à deux personnes de tenir le même budget dans un espace commun.
+Inutile de choisir l'un ou l'autre. [Bill Tracker](/fr/) prend en charge le quotidien : vous tapez le montant sur un grand pavé numérique, choisissez l'enveloppe et enregistrez – sans connexion bancaire, sans compte à créer, et ça fonctionne hors ligne. Chaque enveloppe peut avoir son propre budget mensuel, vous voyez donc ce qui reste au fil du mois, et le mois peut commencer le jour de la paie. Quand vous voulez la vue tableur, exportez toutes les opérations d'un espace en CSV et ouvrez le fichier dans Excel ou Google Sheets – vous pouvez y construire le même récap avec SOMME.SI.ENS. Si vous partagez les frais, l'offre gratuite permet à deux personnes de tenir le même budget dans un espace commun.
 
 ## Comment tenir son tableau de suivi des dépenses
 
@@ -107,3 +133,7 @@ Avec Bill Tracker, vous pouvez à tout moment exporter toutes les opérations d'
 ### Faut-il un onglet par personne dans un budget familial Excel ?
 
 Non – un seul journal pour tout le foyer, avec une colonne Qui, fonctionne mieux. Des onglets séparés compliquent les totaux et masquent la vue d'ensemble. Pour voir les dépenses d'une personne, filtrez simplement la colonne Qui.
+
+### Quelles colonnes mettre dans un tableau de suivi des dépenses ?
+
+Pour le journal, cinq suffisent : date, montant, catégorie, qui a payé et une courte note. Le récap en demande quatre : catégorie, budget, dépensé et reste. Le reste – moyen de paiement, magasin, numéro de ticket – est facultatif, et chaque colonne en plus ralentit un peu la saisie quotidienne.

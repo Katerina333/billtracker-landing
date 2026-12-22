@@ -1,10 +1,11 @@
 ---
-title: Haushaltsbuch in Excel: Aufbau, Formeln und wann eine App hilft
-description: Haushaltsbuch in Excel oder Google Tabellen anlegen: ein Blatt für Buchungen, eine Übersicht mit SUMMEWENNS – und wann eine App auf dem Handy einfacher ist.
+title: Haushaltsbuch Excel: Vorlage zum Nachbauen in 6 Schritten
+description: Haushaltsbuch in Excel oder Google Tabellen: eine Vorlage zum Abtippen, Formeln mit SUMMEWENNS, ein Beispielmonat und wann eine App am Handy einfacher ist.
 date: 2026-11-30
+updated: 2026-12-22
 key: expense-spreadsheet
 cluster: expense-tracker-no-bank
-keywords: Haushaltsbuch Excel, Haushaltsbuch Excel Vorlage, Ausgaben tracken Excel, Haushaltsbuch Vorlage, Budgetplanung Excel, Haushaltsbuch App oder Excel, Haushaltsbuch Google Tabellen
+keywords: Haushaltsbuch Excel, Haushaltsbuch Excel Vorlage, Haushaltsbuch Vorlage, Haushaltsbuch anlegen, Ausgaben tracken Excel, Budgetplanung Excel, Haushaltsbuch Google Tabellen, Haushaltsbuch App oder Excel
 ---
 
 Ein Haushaltsbuch in Excel braucht nur zwei Tabellenblätter: eine Liste, in der jeder Einkauf eine Zeile bekommt (Datum, Betrag, Kategorie, wer bezahlt hat, Notiz), und eine Übersicht, die mit SUMMEWENNS jede Kategorie zusammenzählt und mit deinem Budget vergleicht. Das reicht, um deine Ausgaben in Excel, Google Tabellen oder Numbers zu tracken. Die Tabelle ist selten das Problem – schwierig ist, die Zahlen jeden Tag hineinzubekommen. Genau da kann eine App auf dem Handy helfen.
@@ -56,6 +57,31 @@ Ein Zwei-Personen-Haushalt am Monatsende, geplantes Budget 2.600 €:
 
 Die Übersicht beantwortet die wichtigen Fragen in Sekunden: Essen gehen lag 32 € drüber, Lebensmittel 37 € drunter, und 107 € vom Plan sind noch übrig. Nächsten Monat schiebst du vielleicht 20 € von Lebensmitteln zum Essen gehen – oder du merkst, dass der Lieferdienst das eigentliche Thema war. In beiden Fällen entscheidest du anhand echter Zahlen.
 
+## Haushaltsbuch-Excel-Vorlage zum Abtippen
+
+Keine Lust, die Formeln Zeile für Zeile nachzulesen? Hier ist der komplette Aufbau als Vorlage. Öffne eine leere Datei in Excel oder Google Tabellen und tipp genau das ein:
+
+| Wo | Was du eintippst |
+|---|---|
+| Buchungen, Zeile 1 | Datum · Betrag · Kategorie · Wer · Notiz |
+| Übersicht, Zeile 1 | Kategorie · Budget · Ausgegeben · Übrig |
+| Übersicht, A2 bis A9 | deine Kategorien, eine pro Zeile |
+| Übersicht, B2 bis B9 | den Monatsbetrag je Kategorie |
+| Übersicht, C2 | `=SUMMEWENNS(Buchungen!B:B; Buchungen!C:C; A2)` |
+| Übersicht, D2 | `=B2-C2` |
+| Übersicht, Zeile 10 | „Summe“ in A10, `=SUMME(B2:B9)` in B10, Formel nach C10 und D10 kopieren |
+
+Mit sechs kurzen Schritten wird daraus ein Haushaltsbuch, das du sofort nutzen kannst:
+
+1. **C2 und D2 bis Zeile 9 nach unten ziehen**, damit jede Kategorie ihre eigene Summe bekommt. Hast du mehr als acht Kategorien, fügst du vorher Zeilen über Zeile 10 ein.
+2. **Spalte C in Buchungen zur Dropdown-Liste machen**, die ihre Werte aus Übersicht A2:A9 holt. Neue Kategorien trägst du dann nur an einer Stelle ein.
+3. **Spalte A als Datum formatieren**, Spalte B als Zahl mit zwei Nachkommastellen.
+4. **Zeile 1 fixieren** (Ansicht → Fenster fixieren), damit die Überschriften sichtbar bleiben, wenn die Liste wächst.
+5. **Eine bedingte Formatierung anlegen, die Übrig rot färbt, sobald der Wert unter 0 fällt.** Mehr Farbe braucht das Haushaltsbuch nicht.
+6. **Die Fixkosten des Monats eintragen** – Miete, Nebenkosten-Abschlag, Strom, Internet, Handy –, damit die Liste mit echten Zahlen startet.
+
+In Google Tabellen funktioniert die Vorlage genauso, und wenn ihr die Datei teilt, seht ihr alle dieselben Summen. Über die Google-Tabellen-App kannst du auch am Handy Zeilen ergänzen – an der Kasse sind die kleinen Zellen allerdings mühsam.
+
 ## Haushaltsbuch-App oder Excel: Was passt zu dir?
 
 Excel ist ein gutes Haushaltsbuch. Die Frage ist nur, ob du es regelmäßig fütterst. Ein ehrlicher Vergleich:
@@ -72,7 +98,7 @@ Planst du am Schreibtisch und trägst nur ein paar Rechnungen ein, ist Excel ein
 
 {{app-cta}}
 
-Du musst dich nicht für eins entscheiden. [Bill Tracker](/de/) übernimmt den täglichen Teil: Betrag auf dem großen Ziffernblock eintippen, Umschlag wählen, speichern – ohne Kontoanbindung, ohne Registrierung, und es funktioniert offline. Jeder Umschlag kann ein eigenes Monatsbudget haben, sodass du unterwegs siehst, was übrig ist, und der Monat kann am Zahltag beginnen. Willst du die Excel-Ansicht, exportierst du alle Buchungen eines Bereichs als CSV und öffnest sie in Excel oder Google Tabellen – darauf baust du dieselbe Art von Übersicht mit SUMMEWENNS (in Google Tabellen SUMIFS). Teilt ihr euch Kosten, können im kostenlosen Plan zwei Personen in einem gemeinsamen Bereich ins selbe Budget eintragen.
+Du musst dich nicht für eins entscheiden. [Bill Tracker](/de/) übernimmt den täglichen Teil: Betrag auf dem großen Ziffernblock eintippen, Umschlag wählen, speichern – ohne Kontoanbindung, ohne Registrierung, und es funktioniert offline. Jeder Umschlag kann ein eigenes Monatsbudget haben, sodass du unterwegs siehst, was übrig ist, und der Monat kann am Zahltag beginnen. Willst du die Excel-Ansicht, exportierst du alle Buchungen eines Bereichs als CSV und öffnest sie in Excel oder Google Tabellen – darauf baust du dieselbe Art von Übersicht mit SUMMEWENNS. Teilt ihr euch Kosten, können im kostenlosen Plan zwei Personen in einem gemeinsamen Bereich ins selbe Budget eintragen.
 
 ## So bleibst du mit dem Excel-Haushaltsbuch dran
 
@@ -98,7 +124,7 @@ Vor allem SUMMEWENNS: `=SUMMEWENNS(Buchungen!B:B; Buchungen!C:C; A2)` addiert al
 
 ### Funktioniert der Aufbau auch in Google Tabellen?
 
-Ja. Summenfunktion, Dropdown-Listen und Datumsbedingungen funktionieren in Google Tabellen genauso (dort heißt die Funktion SUMIFS), und über eine geteilte Tabelle kann auch dein Partner Zeilen ergänzen. Auf dem Handy ist das Eintippen in eine Tabelle allerdings langsamer als in eine App, die fürs Erfassen gebaut ist.
+Ja. Summenfunktion, Dropdown-Listen und Datumsbedingungen funktionieren in Google Tabellen genauso, und über eine geteilte Tabelle kann auch dein Partner Zeilen ergänzen. Auf dem Handy ist das Eintippen in eine Tabelle allerdings langsamer als in eine App, die fürs Erfassen gebaut ist.
 
 ### Kann ich von einer Haushaltsbuch-App zurück zu Excel wechseln?
 
@@ -107,3 +133,7 @@ Mit Bill Tracker kannst du jederzeit alle Buchungen eines Bereichs als CSV expor
 ### Braucht ein Familien-Haushaltsbuch ein Blatt pro Person?
 
 Nein – eine gemeinsame Liste für den ganzen Haushalt mit einer Spalte Wer funktioniert besser. Getrennte Blätter machen die Summen umständlich und verstecken das Gesamtbild. Wenn du die Ausgaben einer Person sehen willst, filterst du nach der Spalte Wer.
+
+### Welche Spalten braucht ein Haushaltsbuch in Excel?
+
+Für die Buchungen reichen fünf: Datum, Betrag, Kategorie, wer bezahlt hat und eine kurze Notiz. Die Übersicht braucht vier: Kategorie, Budget, Ausgegeben und Übrig. Alles Weitere – Zahlungsart, Geschäft, Belegnummer – ist optional, und jede zusätzliche Spalte macht das tägliche Eintragen etwas langsamer.

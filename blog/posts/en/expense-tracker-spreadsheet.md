@@ -1,10 +1,11 @@
 ---
-title: Expense Tracker Spreadsheet: A Simple Layout That Works
-description: How to build an expense tracker spreadsheet in Excel or Google Sheets: one log tab, one summary tab with SUMIFS, and when a phone app is the easier choice.
+title: Expense Tracker Spreadsheet: How to Make One, With a Template
+description: How to make an expense tracker spreadsheet in Excel or Google Sheets: a template to copy, SUMIFS formulas, a worked month and when a phone app is easier.
 date: 2026-11-30
+updated: 2026-12-22
 key: expense-spreadsheet
 cluster: expense-tracker-no-bank
-keywords: expense tracker spreadsheet, how to track monthly expenses in excel, monthly expense tracker template, family budget spreadsheet, budget spreadsheet vs app, track expenses in google sheets, household expenses spreadsheet
+keywords: expense tracker spreadsheet, how to make an expense spreadsheet, how to set up a spreadsheet to track spending, spreadsheet to keep track of expenses, how to track monthly expenses in excel, monthly expense tracker template, track expenses in google sheets, family budget spreadsheet, budget spreadsheet vs app
 ---
 
 An expense tracker spreadsheet needs only two tabs: a log where every purchase gets one row (date, amount, category, who paid, note), and a summary that adds up each category with SUMIFS and compares it with your budget. That's enough to track monthly expenses in Excel, Google Sheets or Numbers. The spreadsheet itself is rarely the problem — getting the numbers into it every day is, and that's where a phone app can help.
@@ -55,6 +56,31 @@ Here is a household of two at the end of a month, with a planned budget of 2,800
 | **Total** | **2,800** | **2,690** | **110** |
 
 The summary answers the questions that matter in seconds. Eating out went 25 over, groceries came in 38 under, and 110 of the plan is still unspent. Next month you might move 20 from groceries to eating out — or decide the takeaways were the problem. Either way, the decision rests on real numbers.
+
+## How to make an expense spreadsheet: a template to copy
+
+If you'd rather not read the formulas line by line, here is the whole setup as a template. Open a blank file in Excel or Google Sheets and type exactly this:
+
+| Where | What to type |
+|---|---|
+| Log, row 1 | Date · Amount · Category · Who · Note |
+| Summary, row 1 | Category · Budget · Spent · Left |
+| Summary, A2 to A9 | your categories, one per row |
+| Summary, B2 to B9 | the monthly amount for each category |
+| Summary, C2 | `=SUMIFS(Log!B:B, Log!C:C, A2)` |
+| Summary, D2 | `=B2-C2` |
+| Summary, row 10 | "Total" in A10, `=SUM(B2:B9)` in B10, then copy the formula to C10 and D10 |
+
+Then six short steps turn it into a spreadsheet to keep track of expenses every day:
+
+1. **Copy C2 and D2 down to row 9**, so every category gets its own sum. With more than eight categories, insert rows above row 10 first.
+2. **Turn column C of the Log into a drop-down** that takes its options from Summary A2:A9. A new category then only needs adding in one place.
+3. **Format Log column A as a date** and column B as a number with two decimals.
+4. **Freeze row 1** on both tabs (View → Freeze Panes in Excel, View → Freeze in Google Sheets), so the headings stay visible as the log grows.
+5. **Add conditional formatting that turns Left red below 0.** It's the only colour the tracker needs.
+6. **Enter this month's fixed bills** — rent or mortgage, energy, internet, phone — so the log starts with real numbers.
+
+The template works the same way in Google Sheets, and if you share the file, everyone in the household sees the same totals. The Google Sheets app lets you add rows on your phone too, although typing into small cells at the checkout is slow.
 
 ## Spreadsheet or app: which one fits you?
 
@@ -107,3 +133,7 @@ With Bill Tracker you can export every transaction in a space as a CSV file at a
 ### Should a family budget spreadsheet have one tab per person?
 
 No — one log for the whole household works better, with a Who column. Separate tabs make the totals harder to add up and hide the shared picture. Filter by the Who column when you want to see one person's spending.
+
+### What columns should an expense tracker spreadsheet have?
+
+Five are enough for the log: date, amount, category, who paid and a short note. The summary needs four: category, budget, spent and left. Anything else — payment method, shop, receipt number — is optional, and every extra column makes daily logging a little slower.

@@ -1,10 +1,11 @@
 ---
-title: Budsjettmal i Excel: et enkelt oppsett som faktisk brukes
-description: Slik lager du en budsjettmal i Excel eller Google Regneark: ett ark for utgifter, et sammendrag med SUMMER.HVIS.SETT, og når en app på mobilen er enklere.
+title: Budsjett mal Excel: en privat budsjettmal du kan kopiere
+description: Budsjett mal i Excel eller Google Regneark: en privat budsjettmal du kan kopiere, formler med SUMMER.HVIS.SETT, en gjennomregnet måned og når en app er enklere.
 date: 2026-11-30
+updated: 2026-12-22
 key: expense-spreadsheet
 cluster: expense-tracker-no-bank
-keywords: budsjett mal excel, budsjettmal, familiebudsjett excel, hvordan lage budsjett i excel, budsjett i regneark, budsjett mal gratis, budsjett app eller excel
+keywords: budsjett mal excel, budsjettmal excel, budsjett mal excel privat, budsjett mal google regneark, budsjettmal, familiebudsjett excel, hvordan lage budsjett i excel, budsjett i regneark, budsjett app eller excel
 ---
 
 En budsjettmal i Excel trenger bare to ark: en logg der hvert kjøp får én rad (dato, beløp, kategori, hvem som betalte, notat), og et sammendrag som summerer hver kategori med SUMMER.HVIS.SETT og sammenligner med budsjettet ditt. Mer skal ikke til for å føre utgiftene i Excel, Google Regneark eller Numbers. Det er sjelden regnearket som er problemet – det vanskelige er å få tallene inn hver dag. Der kan en app på mobilen hjelpe.
@@ -54,11 +55,36 @@ En husstand på to ved slutten av måneden, med et planlagt budsjett på 42 000 
 | Annet | 7 000 | 5 910 | 1 090 |
 | **Totalt** | **42 000** | **40 100** | **1 900** |
 
-Sammendraget svarer på det viktigste på sekunder. Kafé og takeaway gikk 350 kr over, mat og dagligvarer 360 kr under, og 1 900 kr av planen er fortsatt ubrukt. Neste måned flytter du kanskje litt fra mat til kafé – eller innser at det var takeawayen som var problemet. Uansett tar du beslutningen på ekte tall.
+Sammendraget svarer på det viktigste på sekunder. Kafé og takeaway gikk 350 kr over, mat og dagligvarer 360 kr under, og 1 900 kr av planen er fortsatt ubrukt. Neste måned flytter du kanskje litt fra mat til kafé – eller innser at det var takeawayen som var problemet. Uansett tar du beslutningen basert på ekte tall.
+
+## Budsjettmal til å kopiere – for privat budsjett eller hele familien
+
+Vil du slippe å lese formlene linje for linje? Her er hele oppsettet som en mal. Åpne en tom fil i Excel eller Google Regneark og skriv inn nøyaktig dette:
+
+| Hvor | Hva du skriver |
+|---|---|
+| Logg, rad 1 | Dato · Beløp · Kategori · Hvem · Notat |
+| Sammendrag, rad 1 | Kategori · Budsjett · Brukt · Igjen |
+| Sammendrag, A2 til A9 | kategoriene dine, én per rad |
+| Sammendrag, B2 til B9 | månedsbeløpet for hver kategori |
+| Sammendrag, C2 | `=SUMMER.HVIS.SETT(Logg!B:B; Logg!C:C; A2)` |
+| Sammendrag, D2 | `=B2-C2` |
+| Sammendrag, rad 10 | «Sum» i A10, `=SUMMER(B2:B9)` i B10, og kopier formelen til C10 og D10 |
+
+Deretter gjør seks korte steg malen klar til bruk:
+
+1. **Kopier C2 og D2 ned til rad 9**, så hver kategori får sin egen sum. Har du flere enn åtte kategorier, setter du inn rader over rad 10 først.
+2. **Gjør kolonne C i Logg til en nedtrekksliste** som henter valgene fra Sammendrag A2:A9. Da legger du inn nye kategorier på ett sted.
+3. **Formater kolonne A i Logg som dato** og kolonne B som tall med to desimaler.
+4. **Frys rad 1** på begge arkene, så overskriftene blir stående når loggen vokser.
+5. **Legg inn betinget formatering som farger Igjen rødt under 0.** Det er den eneste fargen malen trenger.
+6. **Før månedens faste regninger** – husleie eller boliglån, strøm, internett, mobil – så starter loggen med ekte tall.
+
+Et privat budsjett for én person trenger ikke Hvem-kolonnen; la den stå tom eller slett den. I Google Regneark fungerer malen på samme måte, og deler du arket, ser alle i husstanden de samme summene. Med Google Regneark-appen kan du også legge inn rader på mobilen, men det er tungvint å taste i små celler ved kassa.
 
 ## Budsjett-app eller Excel: hva passer for deg?
 
-Et regneark er et godt verktøy for å føre utgifter. Spørsmålet er om du faktisk fyller det. En ærlig sammenligning:
+Et regneark er et godt verktøy for å føre utgifter. Spørsmålet er om du faktisk fører i det. En ærlig sammenligning:
 
 | | Excel eller Google Regneark | Budsjett-app på mobilen |
 |---|---|---|
@@ -72,7 +98,7 @@ Planlegger du ved skrivebordet og fører bare noen få regninger, er regnearket 
 
 {{app-cta}}
 
-Du trenger ikke velge. [Bill Tracker](/nb/) tar den daglige delen: du taster beløpet på et stort talltastatur, velger konvolutt og lagrer – uten bankkobling, uten konto og uten nett. Hver konvolutt kan ha sitt eget månedsbudsjett, så du ser hva som er igjen underveis, og måneden kan starte på lønningsdagen. Når du vil se alt i regneark, eksporterer du alle transaksjonene i et område som CSV og åpner filen i Excel eller Google Regneark – der kan du bygge samme type sammendrag (i Google Regneark heter funksjonen SUMIFS). Deler dere utgifter, kan to personer føre i samme budsjett i et felles område på gratisplanen.
+Du trenger ikke velge. [Bill Tracker](/nb/) tar den daglige delen: du taster beløpet på et stort talltastatur, velger konvolutt og lagrer – uten bankkobling, uten konto og uten nett. Hver konvolutt kan ha sitt eget månedsbudsjett, så du ser hva som er igjen underveis, og måneden kan starte på lønningsdagen. Når du vil se alt i regneark, eksporterer du alle transaksjonene i et område som CSV og åpner filen i Excel eller Google Regneark – der kan du bygge samme type sammendrag. Deler dere utgifter, kan to personer føre i samme budsjett i et felles område på gratisplanen.
 
 ## Slik holder du budsjettmalen i gang
 
@@ -107,3 +133,7 @@ I Bill Tracker kan du når som helst eksportere alle transaksjonene i et område
 ### Bør et familiebudsjett i Excel ha ett ark per person?
 
 Nei – én felles logg for hele husstanden med en Hvem-kolonne fungerer bedre. Egne ark gjør summene tungvinte og skjuler helheten. Vil du se én persons forbruk, filtrerer du på Hvem-kolonnen.
+
+### Hvilke kolonner bør en budsjettmal i Excel ha?
+
+Loggen klarer seg med fem: dato, beløp, kategori, hvem som betalte og et kort notat. Sammendraget trenger fire: kategori, budsjett, brukt og igjen. Alt annet – betalingsmåte, butikk, kvitteringsnummer – er valgfritt, og hver ekstra kolonne gjør den daglige føringen litt tregere.
