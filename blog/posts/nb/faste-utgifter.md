@@ -1,15 +1,16 @@
 ---
-title: Faste utgifter i måneden: full liste for husholdningen
-description: Faste utgifter i måneden for husholdningen: listen å sjekke, faste og variable utgifter, de årlige regningene folk glemmer og et regneeksempel i kroner.
+title: Faste utgifter i måneden: liste og mal for husholdningen
+description: Faste utgifter i måneden: full liste, hva du betaler når du leier og når du eier bolig, en tabell å kopiere, årlige regninger og et regneeksempel i kroner.
 date: 2026-12-04
+updated: 2026-12-26
 key: monthly-bills-list
 cluster: family-budget-app
-keywords: faste utgifter, faste utgifter i måneden, faste utgifter husholdning, faste utgifter budsjett, faste og variable utgifter, faste utgifter familie, årlige utgifter budsjett
+keywords: faste utgifter, faste utgifter i måneden, faste utgifter bolig, faste utgifter husholdning, faste utgifter enebolig, faste utgifter budsjett, faste og variable utgifter, faste utgifter familie, årlige utgifter budsjett
 ---
 
 Faste utgifter er alle betalingene som kommer igjen i husholdningen hver måned — husleie eller boliglån, strøm, forsikringer, internett og mobil, barnehage, kollektivkort og abonnementer — skrevet ned på ett sted med beløp. Lag listen én gang, legg til en månedlig andel av regningene som kommer bare én eller to ganger i året, og du vet nøyaktig hvor mye av lønna som allerede er bundet før du bruker penger på noe annet.
 
-Her får du hele listen å krysse av, forskjellen på faste og variable utgifter, de årlige regningene folk glemmer, et regneeksempel og hvordan du holder listen oppdatert.
+Her får du hele listen å krysse av, hva som regnes som en fast utgift, forskjellen på å leie og å eie bolig, de årlige regningene folk glemmer, et regneeksempel og en tabell du kan kopiere.
 
 ## Faste utgifter i måneden: listen
 
@@ -53,17 +54,37 @@ Gå gjennom kontoutskriftene for de siste to–tre månedene og kryss av det du 
 
 Ikke alle har alle linjene, og det er helt greit. Poenget er å ikke glemme noen av dem du faktisk har.
 
+## Hva regnes som faste utgifter?
+
+En fast utgift er en regning som kommer til avtalt tid og med omtrent samme beløp, uansett hvor sparsommelig du er den måneden: husleie, internett, mobil, forsikring. Matvarer kjøper du også hver uke, men der bestemmer du beløpet selv i kassen. Derfor hører mat til de variable utgiftene.
+
+De som lettest blir glemt, er de små og de sjeldne: årsgebyret på bankkortet, garasjeplassen, ekstra skylagring, kontingenten som trekkes én gang i halvåret. Trekkes pengene etter en fast plan, skal utgiften på listen.
+
+### Faste utgifter til bolig: leie eller eie
+
+| Utgift | Når du leier | Når du eier |
+|---|---|---|
+| Selve boligen | Husleie | Renter og avdrag på boliglånet |
+| Felleskostnader | Vanligvis inkludert i husleien | Du betaler i borettslag og sameie |
+| Kommunale avgifter | Vanligvis utleiers ansvar | Du betaler, direkte eller via felleskostnadene |
+| Eiendomsskatt | Utleiers ansvar | Du betaler, i kommuner som har det |
+| Forsikring | Innboforsikring | Innboforsikring, og husforsikring i enebolig |
+| Strøm og internett | Ofte utenom husleien – sjekk kontrakten | Du betaler |
+| Vedlikehold | For det meste utleiers ansvar | Bør ha sin egen konvolutt |
+
+Leier du, står det i leiekontrakten om strøm og internett er inkludert. Eier du enebolig, må du selv ta høyde for kommunale avgifter, husforsikring og vedlikehold. Skal dere flytte sammen? Da kan guiden om [samboerøkonomi](/nb/blog/samboer-okonomi/) være nyttig.
+
 ## Faste og variable utgifter: forskjellen
 
 **Faste utgifter** koster det samme, eller nesten det samme, hver måned: husleie, internett, forsikringer, kollektivkort, abonnementer. Beløpet skriver du ned én gang.
 
 **Variable utgifter** varierer fra måned til måned: mat, drivstoff, restaurant, klær, gaver. Noen ligger midt imellom — strømregningen kommer hver måned, men er mye høyere i januar enn i juli.
 
-I budsjettet behandler du disse mellomtingene som faste utgifter, men med et forsiktig beløp: ta utgangspunkt i vintermånedene eller del årsforbruket på 12. En liste som er litt for høy gir en liten rest på slutten av måneden; en som er for lav spiser av matbudsjettet.
+I budsjettet behandler du disse mellomtingene som faste utgifter, men med et forsiktig beløp: ta utgangspunkt i vintermånedene eller del årsforbruket på 12. En liste som er litt for høy, gir en liten rest på slutten av måneden; en som er for lav, spiser av matbudsjettet.
 
 ## Årlige utgifter: regningene folk glemmer
 
-Det som velter et budsjett er sjelden de månedlige regningene. Det er betalingene som kommer bare noen få ganger i året og overrasker hver gang:
+Det som velter et budsjett, er sjelden de månedlige regningene. Det er betalingene som kommer bare noen få ganger i året og overrasker hver gang:
 
 - Kommunale avgifter som kommer kvartalsvis
 - Service og EU-kontroll på bilen
@@ -71,7 +92,7 @@ Det som velter et budsjett er sjelden de månedlige regningene. Det er betalinge
 - Sommerferien — feriepengene i juni hjelper, men dekker ikke alltid alt
 - Jul, bursdager og gaver
 
-Legg dem sammen for et helt år og del på 12. Den månedlige andelen kommer inn i listen som én utgift til — en konvolutt for årlige utgifter — så pengene er der når den store regningen kommer.
+Legg dem sammen for et helt år og del på 12. Den månedlige andelen kommer inn i listen som én utgift til — en konvolutt for årlige utgifter — så pengene er der når den store regningen kommer. En mer detaljert liste finner du i guiden om [årlige utgifter](/nb/blog/arlige-utgifter/).
 
 ## Regneeksempel: de faste utgiftene til en familie
 
@@ -89,18 +110,32 @@ Et par med ett barn har 52 000 kroner utbetalt i måneden til sammen. Først de 
 
 | Fast utgift | Per måned (kr) |
 |---|---|
-| Husleie | 15 000 |
+| Boliglån (renter og avdrag) | 15 000 |
 | Strøm & nettleie | 1 500 |
 | Internett | 650 |
 | Mobil (2) | 700 |
-| Barnehage | 2 500 |
-| Forsikringer (innbo & bil) | 1 100 |
+| Barnehage (med kostpenger) | 1 600 |
+| Forsikringer (hus, innbo & bil) | 1 100 |
 | Strømmetjenester & abonnementer | 450 |
 | Kollektivkort | 900 |
 | Konvolutt for årlige utgifter | 2 100 |
-| **Sum** | **24 900** |
+| **Sum** | **24 000** |
 
-Av 52 000 kroner er altså 24 900 borte før måneden begynner. De 27 100 kronene som er igjen, er det familien faktisk har til mat, drivstoff, klær, fritid og sparing — og det er det tallet hverdagsbudsjettet bygger på. Guiden vår om [familiebudsjett](/nb/blog/familiebudsjett/) viser hvordan du fordeler resten, og [matbudsjett](/nb/blog/matbudsjett/) hjelper med den største variable posten.
+Av 52 000 kroner er altså 24 000 borte før måneden begynner. De 28 000 kronene som er igjen, er det familien faktisk har til mat, drivstoff, klær, fritid og sparing — og det er det tallet hverdagsbudsjettet bygger på. Guiden vår om [familiebudsjett](/nb/blog/familiebudsjett/) viser hvordan du fordeler resten, og [matbudsjett](/nb/blog/matbudsjett/) hjelper med den største variable posten.
+
+## Mal: tabell over faste utgifter
+
+Kopier tabellen til en notatbok, et notat eller et regneark, og bytt ut radene med dine egne. Beløpene er hentet fra eksemplet over.
+
+| Utgift | Beløp (kr) | Forfall | Hvor ofte | Per måned (kr) |
+|---|---|---|---|---|
+| Boliglån (renter og avdrag) | 15 000 | den 1. | hver måned | 15 000 |
+| Internett | 650 | den 15. | hver måned | 650 |
+| Kommunale avgifter | 2 400 | den 20. | hvert kvartal | 800 |
+| Bil: service & EU-kontroll | 4 200 | i april | én gang i året | 350 |
+| … | | | | |
+
+Det er den siste kolonnen som teller. Månedlige regninger fører du rett inn, kvartalsregninger deler du på 3, halvårlige på 6 og årlige på 12. Legg sammen kolonnen, så ser du hva de faste utgiftene egentlig koster i måneden. Vil du at tabellen skal regne for deg, viser guiden om [budsjettmal i Excel](/nb/blog/budsjett-mal-excel/) hvordan du setter opp formlene.
 
 ## Slik holder du listen oppdatert
 
@@ -122,6 +157,14 @@ Bill Tracker sender ikke påminnelser om forfall og betaler ikke regninger — a
 ### Hva er faste utgifter i en husholdning?
 
 Bolig (husleie eller boliglån, felleskostnader, forsikring), strøm og kommunale avgifter, internett og mobil, barnehage og SFO, transport (billån, bilforsikring, kollektivkort), abonnementer og avdrag på gjeld. Legg til en månedlig andel av regningene som kommer én gang i året.
+
+### Hvilke faste utgifter har man når man leier bolig?
+
+Som regel husleie, strøm, internett, mobil og innboforsikring. I noen leieforhold er strøm eller internett inkludert, så sjekk kontrakten. I tillegg kommer transport, barnehage, abonnementer og eventuelle lån.
+
+### Hvordan lager jeg en oversikt over faste utgifter?
+
+Gå gjennom kontoutskriftene for de siste tre månedene og noter hver regning som går igjen, med beløp, forfall og hvor ofte den kommer. Regn om kvartalsvise og årlige regninger til et månedsbeløp, og legg alt sammen. Deretter holder det å gå gjennom oversikten to ganger i året.
 
 ### Hva er forskjellen på faste og variable utgifter?
 

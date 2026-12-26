@@ -1,15 +1,16 @@
 ---
-title: Monthly Bills List: Every Household Bill to Budget For
-description: A monthly bills list for households: fixed vs variable expenses, the yearly bills people forget, a worked example and how to keep every bill in your budget.
+title: Monthly Bills List: Household Bills to Pay, With a Template
+description: A monthly bills list with every household bill to pay, renting or owning: examples, a template to copy, the yearly bills people forget and a worked budget.
 date: 2026-12-04
+updated: 2026-12-26
 key: monthly-bills-list
 cluster: family-budget-app
-keywords: monthly bills list, list of household bills, fixed expenses list, fixed vs variable expenses, list of monthly bills to pay, monthly expenses list, yearly bills to budget for
+keywords: monthly bills list, list of household bills, list of bills to pay every month, household bills examples, monthly bills list template, fixed expenses list, fixed vs variable expenses, bills you pay when renting
 ---
 
 A monthly bills list is every payment your household makes on a regular schedule — housing, utilities, insurance, phone and internet, childcare, transport and subscriptions — written down with its amount in one place. Make the list once, add a monthly share of the bills that come only once or twice a year, and you know exactly how much of each paycheck is already spoken for before you spend anything else.
 
-Below: the full list to check against, how fixed and variable expenses differ, the yearly bills people forget, a worked example and how to keep the list up to date.
+Below: the full list to check against, what counts as a household bill, which bills come with renting and which with owning, how fixed and variable expenses differ, the yearly bills people forget, a worked example and a template to copy.
 
 ## The monthly bills list: what to check
 
@@ -54,6 +55,26 @@ Go through your bank statements for the last two or three months and tick off wh
 
 Not every household has every line, and that's fine. The point is not to miss any that you do have.
 
+## What is a household bill? Common examples
+
+A household bill is a payment you owe on a regular schedule for running your home and family life: someone sends you an invoice, or the money leaves your account on a set date. Rent or a mortgage, electricity, water, internet and phone plans are the bills almost every household pays. Groceries and fuel are regular spending too, but nobody bills you for them, so they belong in your day-to-day budget.
+
+Some household bills are easy to overlook because they are small or don't come every month: trash collection, a parking permit, pest control, a water filter subscription, a storage unit, an extra cloud storage plan. If money leaves on a schedule, put it on the list.
+
+### Bills to pay when you rent and when you own
+
+| Bill | Renting | Owning |
+|---|---|---|
+| Housing payment | Rent | Mortgage, if you have one |
+| Property tax | Usually covered by the landlord | Yours, sometimes paid with the mortgage |
+| Insurance | Renters insurance | Home insurance |
+| Building or HOA fees | Usually part of the rent | Yours, where they apply |
+| Water, sewer, trash | Yours or included — check the lease | Yours |
+| Electricity, gas, internet | Usually yours | Yours |
+| Repairs | Mostly the landlord's | Yours — worth its own envelope |
+
+If you rent, read the lease before you fill in the list: it says which utilities are included. If you own, the lines to add are property tax, home insurance and a monthly amount for repairs. Setting up a first home with a partner? See our [moving in together budget](/blog/moving-in-together-budget/).
+
 ## Fixed vs variable expenses
 
 **Fixed expenses** cost the same, or almost the same, every month: rent, internet, insurance, a transport pass, subscriptions. You can write down their exact amount once.
@@ -73,7 +94,7 @@ The bills that wreck a budget are rarely the monthly ones. They are the payments
 - Holidays, birthdays and seasonal gifts
 - A utility settlement bill at the end of the year
 
-Add them up for a whole year and divide by 12. That monthly share goes into your list as one more bill — a yearly-costs envelope — so the money is there when the big payment arrives.
+Add them up for a whole year and divide by 12. That monthly share goes into your list as one more bill — a yearly-costs envelope — so the money is there when the big payment arrives. For a longer checklist and a month-by-month plan, see our guide to [yearly expenses](/blog/yearly-expenses/).
 
 ## A worked example: one family's monthly bills
 
@@ -97,7 +118,7 @@ A family of three with a take-home pay of 4,200 a month. Their yearly bills firs
 | Internet | 60 |
 | Phone plans (2) | 70 |
 | Car insurance | 110 |
-| Home & life insurance | 55 |
+| Renters & life insurance | 55 |
 | Childcare | 400 |
 | Transport pass | 90 |
 | Streaming & subscriptions | 35 |
@@ -105,6 +126,20 @@ A family of three with a take-home pay of 4,200 a month. Their yearly bills firs
 | **Total** | **2,500** |
 
 So 2,500 of the 4,200 is gone before the month begins. The 1,700 left over is what this family really has for groceries, fuel, clothes, eating out and savings — and that's the number their day-to-day budget is built on. Our guide on [how to make a family budget](/blog/how-to-make-a-family-budget/) shows how to split it, and [how much to budget for groceries](/blog/grocery-budget-for-a-family/) helps with the biggest variable line.
+
+## Monthly bills list template to copy
+
+Copy this table into a notebook, a note or a spreadsheet and replace the rows with your own. The amounts come from the example above, with the water bill arriving every two months.
+
+| Bill | Amount | Paid on | How often | Per month |
+|---|---|---|---|---|
+| Rent | 1,350 | 1st | monthly | 1,350 |
+| Internet | 60 | 12th | monthly | 60 |
+| Water & sewer | 90 | 20th | every 2 months | 45 |
+| Car registration & inspection | 300 | March | yearly | 25 |
+| … | | | | |
+
+The last column does the work. Leave monthly bills as they are, divide a two-monthly bill by 2, a quarterly one by 3 and a yearly one by 12. Add up that column and you have the true monthly cost of your bills. The yearly rows together make up your yearly-costs envelope. If you'd rather have the sums done for you, our [expense tracker spreadsheet](/blog/expense-tracker-spreadsheet/) guide shows how to set up the formulas.
 
 ## How to keep your bills list up to date
 
@@ -126,6 +161,14 @@ Bill Tracker doesn't send due-date reminders and doesn't pay bills; it shows whe
 ### What bills should be on a monthly bills list?
 
 Housing (rent or mortgage, service charges, home insurance), utilities (electricity, gas, water), internet and phone, childcare and school costs, transport (car payment, insurance, passes), health insurance you pay yourself, subscriptions and debt payments. Add a monthly share of the bills you pay once a year.
+
+### What is an example of a household bill?
+
+Electricity is a typical example: you use it at home, and the supplier charges you on a regular schedule. Rent, water, gas, internet, phone plans, home insurance and trash collection are household bills too.
+
+### What bills do you pay every month when renting?
+
+Usually rent, electricity, gas or heating, internet, phone and renters insurance. Water and trash are often included in the rent, but not always, so check the lease. Add your personal bills on top: transport, childcare, subscriptions and debt payments.
 
 ### What is the difference between fixed and variable expenses?
 
