@@ -1,20 +1,20 @@
 ---
-title: Como fazer orçamento familiar: exemplo, modelo e passo a passo
-description: Como fazer orçamento familiar: renda real, 8 a 10 envelopes e gastos anuais, com exemplo para família de 3 e 4 pessoas e um modelo para copiar.
+title: Como fazer orçamento familiar: passo a passo, modelo e dicas
+description: Como fazer orçamento familiar passo a passo: exemplos para família de 3 e 4 pessoas, modelo para copiar e oito dicas para manter as contas em dia.
 date: 2026-11-13
-updated: 2026-12-05
+updated: 2026-12-28
 key: family-budget
 cluster: family-budget-app
-keywords: como fazer orçamento familiar, orçamento familiar, orçamento familiar exemplo, modelo de orçamento familiar, orçamento familiar mensal, orçamento familiar para 3 pessoas, controle de gastos da família, planejamento financeiro familiar
+keywords: como fazer orçamento familiar, orçamento familiar, orçamento familiar exemplo, modelo de orçamento familiar, orçamento familiar mensal, orçamento familiar para 3 pessoas, controle de gastos da família, planejamento financeiro familiar, dicas para orçamento familiar, como organizar as finanças da família, como fazer orçamento familiar mensal
 ---
 
-Como fazer orçamento familiar? Anote quanto a casa realmente recebe no mês, divida esse dinheiro em 8 a 10 categorias ("envelopes") com um limite para cada uma e confira se os limites somados dão exatamente a renda. Depois, registre cada compra na hora e olhem os números juntos uma vez por semana. O primeiro mês vai sair impreciso; lá pelo terceiro, o plano se ajusta à sua família.
+Como fazer orçamento familiar? Anotem quanto a casa realmente recebe no mês, dividam esse dinheiro em 8 a 10 categorias ("envelopes") com um limite para cada uma e confiram se os limites somados dão exatamente a renda. Depois, registrem cada compra na hora e olhem os números juntos uma vez por semana. O primeiro mês vai sair impreciso; lá pelo terceiro, o plano se ajusta à sua família.
 
 O orçamento familiar não é diferente do pessoal por causa da conta. É que várias pessoas gastam do mesmo dinheiro, os filhos trazem gastos que ninguém planejou e as contas grandes chegam uma vez por ano. Os passos abaixo foram pensados justamente para esses três problemas.
 
 ## Passo 1: comece pelo dinheiro que de fato entra
 
-Use o valor que cai nas contas num mês normal, já líquido, depois dos descontos. Some benefícios regulares, se vocês recebem. Deixem de fora PLR, restituição do imposto de renda e tudo de que não têm certeza: se vier, é extra, não um buraco a tapar.
+Usem o valor que cai nas contas num mês normal, já líquido, depois dos descontos. Somem benefícios regulares, se vocês recebem. Deixem de fora PLR, restituição do imposto de renda e tudo de que não têm certeza: se vier, é extra, não um buraco a tapar.
 
 Se a renda de alguém varia (comissão, plantões, trabalho como autônomo ou MEI), usem o mês mais baixo dos últimos três. Orçamento montado em cima de mês bom é o caminho mais rápido para entrar no cheque especial no dia 20.
 
@@ -100,6 +100,31 @@ No fim do mês, comparem o planejado com o real e ajustem os valores do mês seg
 
 Montando o orçamento a dois pela primeira vez? O guia do [método dos envelopes para casais](/pt/blog/metodo-dos-envelopes-para-casais/) mostra como combinar os envelopes sem briga.
 
+## Dicas para o orçamento familiar: oito hábitos que funcionam
+
+Montar o plano é o começo; são os pequenos hábitos que organizam as finanças da família no dia a dia. Vocês não precisam dos oito. Escolham dois para o primeiro mês.
+
+1. **Transformem o mercado em valor semanal.** R$ 1.800 ÷ 30 × 7 = R$ 420 por semana. Uma semana ainda dá para corrigir; um mês, não.
+2. **Primeiro o cardápio, depois o mercado.** Cinco jantares e uma lista, partindo do que já está na geladeira. Uma compra grande por semana abre menos espaço para extras do que quatro idas rápidas.
+3. **Dividam o dinheiro no dia do pagamento.** A reserva e a parte mensal dos gastos anuais saem primeiro. A ordem está no guia [como dividir o salário](/pt/blog/como-dividir-o-salario/).
+4. **Combinem um valor a partir do qual um consulta o outro.** Por exemplo, compras acima de R$ 300 pedem uma mensagem rápida. Abaixo disso, ninguém precisa se explicar.
+5. **Revisem as assinaturas a cada três meses.** Quatro esquecidas de R$ 35 são R$ 140 por mês, ou R$ 1.680 por ano.
+6. **Adiantem as compras de escola e de roupa.** Anotem o que ainda serve e o que os filhos vão perder, e procurem primeiro em brechós, grupos de troca de livros e entre os primos.
+7. **Façam um plano à parte para os meses caros.** Dezembro e janeiro, com festas, IPVA e material escolar, pedem valores diferentes de abril. Presentes e material escolar saem do envelope de gastos anuais, mas mercado e lazer também costumam subir. Mudem os envelopes antes de o mês começar.
+8. **Quando um gasto acaba, deem uma nova função ao dinheiro.** Terminaram as parcelas do carro ou da geladeira? Decidam na mesma semana para qual envelope vai esse valor.
+
+Querem recomeçar do zero? Experimentem juntos o [desafio sem gastar](/pt/blog/desafio-sem-gastar/): contas e mercado continuam, o resto espera.
+
+### Plano para o primeiro mês
+
+| Quando | O que fazer | Tempo |
+|---|---|---|
+| Alguns dias antes do pagamento | Passos 1 a 4: renda, envelopes, valores, gastos anuais | 1 a 2 horas |
+| Dia do pagamento | Separar a reserva e a parte mensal dos gastos anuais, lançar as contas fixas | 15 minutos |
+| Todo dia | Registrar cada compra | alguns segundos |
+| Uma vez por semana | Ver o ritmo e remanejar, se preciso | 15 minutos |
+| Último dia do mês de orçamento | Comparar o previsto com o real e ajustar | 30 minutos |
+
 ## Exemplo de orçamento familiar para 3 pessoas
 
 O exemplo acima é para quatro pessoas. Aqui está o mesmo plano para uma casa menor — dois adultos e um filho — com renda líquida de R$ 7.000 por mês:
@@ -175,3 +200,11 @@ Não existe um número único: aluguel ou financiamento, cidade e escola das cri
 ### Quais gastos devem entrar no orçamento familiar?
 
 Moradia e contas (aluguel ou financiamento, condomínio, luz, água, internet, celulares), mercado, transporte, filhos, saúde, lazer, uma parte mensal dos gastos anuais, reserva e um pouco de dinheiro pessoal para cada adulto. Uma lista das [despesas fixas de uma casa](/pt/blog/despesas-fixas-de-uma-casa/) ajuda a conferir se não falta nenhum pagamento regular.
+
+### Como fazer um orçamento familiar simples?
+
+Somem a renda líquida, escolham de 8 a 10 envelopes e definam os valores pelos extratos do mês passado. Separem um doze avos dos gastos anuais num envelope próprio e confiram se tudo junto dá a renda. Depois, registrem as compras todo dia e revisem juntos uma vez por semana.
+
+### Como organizar as finanças da família com uma renda só?
+
+Os envelopes são os mesmos, mas o plano parte só dessa renda e começa por moradia, contas, mercado e transporte. Se vocês sabem que a segunda renda vai parar, por exemplo com a chegada de um bebê, vivam um mês com o valor menor como teste. Assim dá para ver quais envelopes ficam apertados enquanto ainda há folga.

@@ -1,11 +1,11 @@
 ---
-title: Családi költségvetés készítése: minta, sablon, lépések
-description: Családi költségvetés készítése: valós bevétel, 8–10 boríték, éves kiadások — mintával három- és négytagú családra, és egy sablonnal, amit átmásolhattok.
+title: Családi költségvetés készítése: minta, sablon és tippek
+description: Családi költségvetés készítése lépésről lépésre: minta három- és négytagú családra, átmásolható sablon és nyolc spórolási tipp a hétköznapokra.
 date: 2026-11-13
-updated: 2026-12-05
+updated: 2026-12-28
 key: family-budget
 cluster: family-budget-app
-keywords: családi költségvetés készítése, családi költségvetés, családi költségvetés minta, családi költségvetés sablon, háromtagú család havi kiadásai, havi kiadások táblázat, háztartási költségvetés
+keywords: családi költségvetés készítése, családi költségvetés, családi költségvetés minta, családi költségvetés sablon, háromtagú család havi kiadásai, havi kiadások táblázat, háztartási költségvetés, családi költségvetés tervezése, spórolási tippek családoknak, családi kassza kezelése
 ---
 
 A családi költségvetés készítése így néz ki: írjátok fel, mennyi pénz érkezik valójában egy hónapban, osszátok fel 8–10 kategóriára („borítékra”), mindegyiknek legyen kerete, és a keretek összege pontosan egyezzen a bevétellel. Utána minden vásárlást rögtön rögzítsetek, és hetente egyszer nézzétek meg együtt a számokat. Az első hónap pontatlan lesz, a harmadikra a terv a családotokra szabódik.
@@ -101,6 +101,31 @@ A hónap végén vessétek össze a tervet a valósággal, és igazítsátok a k
 
 Ha párként most álltok neki először, a [borítékos költségvetés pároknak](/hu/blog/boritekos-koltsegvetes-paroknak/) cikkben arról is írunk, hogyan egyezzetek meg a borítékokban veszekedés nélkül.
 
+## Spórolási tippek családoknak: nyolc szokás, ami beválik
+
+A családi költségvetés tervezése csak a kezdet, utána az apró szokások tartják életben. Nem kell mind a nyolc egyszerre: az első hónapra válasszatok ki kettőt.
+
+1. **Az élelmiszerkeretet számoljátok át hetire.** 220 000 forint ÷ 30 × 7, vagyis nagyjából 51 000 forint hetente. Egy hetet még könnyű helyrehozni, egy hónapot már nem.
+2. **Előbb a menü, aztán a bolt.** Öt vacsora és egy lista, abból kiindulva, ami már ott van a hűtőben. Heti egy nagybevásárlásnál kevesebb felesleges dolog kerül a kosárba, mint négy kicsinél.
+3. **Fizetésnapon osszátok el a pénzt.** Először a megtakarítás és az éves kiadások havi része, utána a többi. A sorrendről a [fizetés beosztása](/hu/blog/fizetes-beosztasa/) cikkben írunk.
+4. **Egyezzetek meg egy összegben, ami fölött szóltok egymásnak.** Például 20 000 forint felett egy gyors üzenet a másiknak. Alatta senkinek nem kell magyarázkodnia.
+5. **Negyedévente nézzétek át az előfizetéseket.** Négy elfelejtett, egyenként 3 000 forintos előfizetés havi 12 000, évi 144 000 forint.
+6. **Készüljetek előre a következő évszakra.** Írjátok fel, mit nőnek ki a gyerekek, és előbb nézzetek szét a rokonoktól kapott és a használt ruhák között.
+7. **A drága hónapoknak legyen külön tervük.** A decemberhez és az iskolakezdéshez más összegek kellenek, mint a márciushoz. Az ajándékok és a tanszerek az éves kiadások borítékjából mennek, de ilyenkor az élelmiszer és a szórakozás is gyakran többe kerül. Még a hónap előtt írjátok át a borítékokat.
+8. **Ha megszűnik egy kiadás, adjatok új feladatot a pénznek.** Lejárt a hitel, vagy véget ért a fizetős különóra? Még azon a héten döntsétek el, melyik borítékba kerül az összeg.
+
+Ha gyors újrakezdésre vágytok, próbáljatok ki együtt egy [vásárlásmentes hónapot](/hu/blog/vasarlasmentes-honap/): a számlák és az élelmiszer mennek tovább, minden más vár.
+
+### Terv az első hónapra
+
+| Mikor | Teendő | Idő |
+|---|---|---|
+| Néhány nappal fizetés előtt | 1–4. lépés: bevétel, borítékok, keretek, éves kiadások | 1–2 óra |
+| Fizetésnap | A megtakarítás és az éves kiadások havi részének félretétele, fix számlák beírása | 15 perc |
+| Minden nap | Minden vásárlás rögzítése | pár másodperc |
+| Hetente egyszer | A tempó ellenőrzése, szükség esetén átcsoportosítás | 15 perc |
+| A költségvetési hónap utolsó napja | Terv és valóság összevetése, új keretek | 30 perc |
+
 ## Családi költségvetés minta háromtagú családra
 
 A fenti példa négy főre szól. Itt ugyanez a terv egy kisebb háztartásra — két felnőtt, egy gyerek —, havi 700 000 forint közös nettó jövedelemmel, a családi pótlékkal együtt:
@@ -176,3 +201,11 @@ Egyetlen jó szám nincs: a lakhatás, a település és a gyerekek ellátása m
 ### Milyen kiadások kerüljenek a családi költségvetésbe?
 
 Lakhatás és rezsi (albérlet vagy hiteltörlesztés, áram, gáz, víz, internet, telefon), élelmiszer, közlekedés, gyerekek, egészség, szórakozás, az éves kiadások havi része, megtakarítás és egy kis saját pénz minden felnőttnek. A [havi fix kiadások](/hu/blog/havi-fix-kiadasok/) listájával ellenőrizhetitek, hogy nem hiányzik-e egy rendszeres fizetés.
+
+### Hogyan készítsünk családi költségvetést lépésről lépésre?
+
+Adjátok össze a nettó bevételt, válasszatok 8–10 borítékot, és a múlt havi kivonatok alapján adjatok nekik keretet. Az éves kiadások tizenketted része kapjon külön borítékot, és ellenőrizzétek, hogy az egész kiadja a bevételt. Ezután naponta rögzítsetek, és hetente egyszer nézzétek át együtt.
+
+### Hogyan osszuk be a pénzt, ha csak egy fizetés van?
+
+A borítékok ugyanazok, de a tervet erre az egy jövedelemre építsétek, és a lakhatással, a rezsivel, az élelmiszerrel és a közlekedéssel kezdjétek. Ha tudjátok, hogy a második fizetés hamarosan kiesik, például gyermekvállalás miatt, éljetek próbaképpen egy hónapig a kisebb összegből. Így kiderül, melyik boríték túl szűk, amíg még van mozgásteretek.
