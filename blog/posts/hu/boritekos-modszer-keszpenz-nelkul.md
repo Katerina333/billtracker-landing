@@ -1,10 +1,11 @@
 ---
-title: Borítékos módszer készpénz nélkül: kártyával is működik?
-description: Borítékos módszer készpénz nélkül vagy készpénzzel? Hogyan működik a kettő, mik a valódi hátrányok, mi a vegyes megoldás – és egy teljes hónap forintban.
+title: Borítékos módszer készpénz nélkül: digitális borítékok 5 lépésben
+description: Borítékos módszer készpénz nélkül: miért nem kell hozzá bankjegy, mik a készpénzes és digitális borítékok előnyei és hátrányai, és hogyan kezdj bele 5 lépésben.
 date: 2026-12-03
+updated: 2026-12-29
 key: cash-vs-digital-envelopes
 cluster: envelope-budgeting-app
-keywords: borítékos módszer készpénz nélkül, borítékos módszer kártyával, digitális borítékok, borítékos módszer készpénzzel, készpénzes borítékos módszer hátrányai, borítékos módszer kezdőknek, virtuális borítékok
+keywords: borítékos módszer készpénz nélkül, borítékos módszer, digitális borítékok, borítékos módszer kártyával, borítékos módszer hitelkártyával, borítékos módszer készpénzzel, készpénzes borítékos módszer hátrányai, borítékos módszer kezdőknek, virtuális borítékok
 ---
 
 A borítékos módszer készpénz nélkül is működik: a módszerhez nem kell sem bankjegy, sem papírboríték. Egy boríték egyszerűen egy költési keret egy kategóriára. Lehet valódi borítékban lévő pénz, vagy egy szám egy appban vagy táblázatban, miközben a pénz a számládon marad – a szabály ugyanaz: ha a boríték kiürült, az a kategória arra a hónapra lezárult.
@@ -13,11 +14,19 @@ Az alábbiakban: hogyan működik a két változat, miben jók és miben gyengé
 
 ## Borítékos módszer készpénz nélkül vagy készpénzzel: a rövid válasz
 
-**A készpénz** akkor működik a legjobban, ha egy-két kategória minden hónapban elszalad, és ott amúgy is szívesen fizetsz készpénzzel – a piacon, a pékségben, a sarki boltban. Látni, ahogy fogynak a bankjegyek, a legerősebb fék.
+**A készpénz** akkor működik a legjobban, ha egy-két kategória minden hónapban kicsúszik a kezedből, és ott amúgy is szívesen fizetsz készpénzzel – a piacon, a pékségben, a sarki boltban. Látni, ahogy fogynak a bankjegyek, a legerősebb fék.
 
 **A digitális borítékok** akkor működnek a legjobban, ha szinte mindent kártyával, telefonnal, csoportos beszedéssel vagy átutalással fizetsz, ha ketten vagy többen költetek ugyanabból a keretből, vagy ha egyszerűen nem akarsz készpénzt hordani.
 
-Igaz vagy hamis tehát, hogy „a borítékos módszerhez mindent készpénzzel kell fizetni”? **Hamis.** A lényeg, hogy a hónap elején minden forintnak feladatot adsz, és megállsz, amikor egy feladat pénze elfogyott. Hogy ez a pénz fizikailag hol van, ezen nem változtat.
+## A borítékos módszer csak készpénzzel működik? Igaz vagy hamis
+
+**Hamis.** A lényeg, hogy a hónap elején minden forintnak feladatot adsz, és megállsz, amikor az arra szánt pénz elfogyott. A készpénz ennek csak az egyik módja, nem feltétele. Három ok:
+
+- **A boríték keret, nem tárgy.** Az „ebben a hónapban 160 000 Ft élelmiszerre” ugyanaz a szabály papíron, táblázatban vagy appban.
+- **Egy teljes költségvetést nem lehet csak készpénzből vinni.** A lakbér, az előfizetések és a netes rendelések átutalással, csoportos beszedéssel vagy kártyával mennek, és nekik is kell boríték.
+- **A megálláshoz nem kell bankjegy.** Ha a boríték nullán áll, abbahagyod a költést, vagy tudatosan átteszel pénzt egy másikból.
+
+A módszer valóban papírborítékokkal indult, és a készpénz ma is erősebben fékez. Ezért egy-két kategóriánál jól jöhet, de a teljes költségvetéshez nem szükséges.
 
 ## Így működik a borítékos módszer készpénzzel
 
@@ -66,6 +75,25 @@ Nem kell egyetlen rendszert választanod. Bevált megoldás: a teljes költségv
 
 A trükk: a felvett pénzt tekintsd már elköltöttnek. Rögzítsd a felvételt a borítékban abban a pillanatban, amikor az automatánál vagy, és nem kell minden készpénzes vásárlást külön felírnod – ami a pénztárcában maradt, annyi van még a borítékban.
 
+## Digitális borítékok beállítása 5 lépésben
+
+1. **Indulj ki abból, ami már megvan.** Ha papírborítékokat használsz, vidd át ugyanazokat a neveket és összegeket. Ha most kezded, nézd át a múlt havi kiadásokat, és válassz hat–tíz kategóriát.
+2. **Fizetésnapon oszd be az egészet.** A keretek összege egyezzen meg a nettó jövedelemmel, a megtakarítással és az éves kiadásokkal együtt. Ebben segít a [fizetés beosztásáról](/hu/blog/fizetes-beosztasa/) szóló cikkünk.
+3. **Döntsd el, mi legyen a megmaradt készpénzzel.** Költsd el előbb, ami a régi borítékokban van, vagy fizesd be a számládra, és az első hónapban add hozzá a megfelelő boríték keretéhez.
+4. **A pénztárnál rögzíts, ne vasárnap.** Pár másodperc az egész, és mindenkinek meg kell tennie, aki abból a borítékból költ.
+5. **Hetente egyszer vesd össze a bankszámláddal.** Öt perc elég, hogy pótold, ami kimaradt.
+
+Így néz ki egy digitális boríték, itt a „Gyerek” 35 000 forintos kerettel:
+
+| Vásárlás | Elköltve | Maradt |
+|---|---|---|
+| Hónap eleje | 0 Ft | 35 000 Ft |
+| Cipő | 14 000 Ft | 21 000 Ft |
+| Úszás | 9 000 Ft | 12 000 Ft |
+| Születésnapi ajándék egy barátnak | 5 000 Ft | 7 000 Ft |
+
+Fizetés előtt a jobb oldali oszlopot érdemes megnézni. Ha a téli nadrág 10 000 forint, látod, hogy a 7 000 kevés, és ott helyben eldöntheted, honnan jön a hiányzó 3 000. Arról, hogyan lesz a rögzítésből szokás, a [kiadások követése](/hu/blog/kiadasok-kovetese/) című cikkben olvashatsz.
+
 ## Egy hónap számokkal: két rendszer egyszerre
 
 Egy pár egy gyerekkel, együtt havi 760 000 Ft nettó jövedelemmel, a költségvetési hónap fizetésnapon kezdődik:
@@ -90,17 +118,13 @@ A 760 000 forintból csak 220 000 megy készpénzben – élelmiszer, szórakoz�
 
 ## Digitális borítékok a Bill Trackerben
 
-A [Bill Tracker](/) olyan digitális borítékokra készült, amelyeket te magad vezetsz. Minden boríték saját nevet, ikont, színt és havi keretet kap, a hónap pedig kezdődhet fizetésnapon. Egy költés rögzítése: összeg egy nagy számbillentyűzeten, boríték, mentés – internet nélkül is; Sirivel az app megnyitása nélkül is rögzíthetsz költést. Mivel az app soha nem kapcsolódik a bankodhoz, a kártyás és a készpénzes vásárlást ugyanúgy rögzíted, így a vegyes megoldás is egyszerű: rögzítsd a pénzfelvételt az Élelmiszer borítékban, és az a valódi maradékot mutatja.
+A [Bill Tracker](/hu/) olyan digitális borítékokra készült, amelyeket te magad vezetsz. Minden boríték saját nevet, ikont, színt és havi keretet kap, a hónap pedig kezdődhet fizetésnapon. Egy költés rögzítése: összeg egy nagy számbillentyűzeten, boríték, mentés – internet nélkül is; Sirivel az app megnyitása nélkül is rögzíthetsz költést. Mivel az app soha nem kapcsolódik a bankodhoz, a kártyás és a készpénzes vásárlást ugyanúgy rögzíted, így a vegyes megoldás is egyszerű: rögzítsd a pénzfelvételt az Élelmiszer borítékban, és az a valódi maradékot mutatja.
 
 A lakbér, a fizetés és más rendszeres összegek havonta ismétlődhetnek, így csak a napi költéseket kell begépelni. Ha párban vagy családként vezetitek a költségvetést, hívd meg a többieket egy közös munkaterületre egy linkkel: mindenki ugyanazokba a borítékokba rögzít, ugyanazokat a számokat látja, és az elemzések megmutatják, ki mire költött. Az ingyenes verzióban egy munkaterület van legfeljebb két főnek és legfeljebb 10 borítékkal – ez pont elég a fenti példához; a Premium feloldja ezeket a korlátokat.
 
 Továbbolvasásra: [a borítékos módszer előnyei és hátrányai](/hu/blog/boritekos-modszer-elonyei-es-hatranyai/), egy [kezdő lista a borítékos módszer kategóriáihoz](/hu/blog/boritekos-modszer-kategoriak/), és hogy mit tud egy [borítékos módszer app](/hu/boritekos-modszer-app/) iPhone-on.
 
 ## GYIK
-
-### Csak készpénzzel lehet csinálni a borítékos módszert?
-
-Nem. A módszer lényege, hogy minden kategória fix havi keretet kap, és ha elfogyott, megállsz. A borítékok lehetnek papírborítékok bankjegyekkel, sorok egy Excel-táblázatban vagy borítékok egy appban, miközben kártyával fizetsz.
 
 ### Mi a készpénzes borítékok egyik hátránya?
 
@@ -117,3 +141,11 @@ Ezt te döntöd el. Sokan a megtakarításhoz vagy az éves kiadások borítékj
 ### Jó kezdőknek a készpénzes borítékos módszer?
 
 Egy-két hónapig jó módja annak, hogy megérezd a módszert, főleg egy problémás kategóriánál. A legtöbb kezdő utána egy-két borítékra megtartja a készpénzt, a többit digitális borítékokba viszi, mert így a számlákat és a közös költéseket könnyebb követni.
+
+### Működik a borítékos módszer hitelkártyával?
+
+Igen, ha a vásárlást aznap rögzíted, amikor fizettél, és nem akkor, amikor a hitelkártya-elszámolás megérkezik. Az összeg így rögtön kikerül a borítékból, tehát a törlesztésre szánt pénz már félre van téve. Magát a törlesztést ne írd fel új kiadásként, mert akkor kétszer számolnád.
+
+### Borítékos módszer vagy költségvetés app: melyik jobb a mindennapi költésekhez?
+
+A kettő nem zárja ki egymást: az egyik a módszer, a másik a hely, ahol vezeted. Ha szinte mindent kártyával fizetsz, a digitális borítékokkal kevesebb a dolgod. Ha egy kategória mindig kicsúszik a kezedből, próbáld ki a készpénzt csak annál az egynél.

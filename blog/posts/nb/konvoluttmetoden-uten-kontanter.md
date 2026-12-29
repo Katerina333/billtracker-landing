@@ -1,10 +1,11 @@
 ---
-title: Konvoluttmetoden uten kontanter: slik gjør du det digitalt
-description: Konvoluttmetoden uten kontanter fungerer fint i Norge. Kontanter mot digitale konvolutter, de reelle ulempene, en mellomløsning og en hel måned i kroner.
+title: Konvoluttmetoden uten kontanter: digitale konvolutter i 5 steg
+description: Konvoluttmetoden uten kontanter fungerer fint med kort. Se hvorfor metoden ikke krever sedler, fordeler og ulemper, og sett opp digitale konvolutter i 5 steg.
 date: 2026-12-03
+updated: 2026-12-29
 key: cash-vs-digital-envelopes
 cluster: envelope-budgeting-app
-keywords: konvoluttmetoden uten kontanter, konvoluttmetoden med kort, digitale konvolutter, konvoluttmetoden kontanter, ulemper med kontantkonvolutter, konvoluttmetoden for nybegynnere, kontanter eller kort budsjett
+keywords: konvoluttmetoden uten kontanter, digitale konvolutter, konvoluttmetoden digitalt, konvoluttmetoden med kort, konvoluttmetoden kontanter, konvoluttmetoden med kredittkort, ulemper med kontantkonvolutter, konvoluttmetoden for nybegynnere, kontanter eller kort budsjett
 ---
 
 Konvoluttmetoden uten kontanter fungerer like godt som med: metoden krever verken sedler eller papirkonvolutter. En konvolutt er bare en grense for hvor mye du kan bruke på én kategori. Den kan være sedler i en ekte konvolutt, eller et tall i en app eller et regneark mens pengene blir stående på brukskontoen — regelen er den samme: når konvolutten er tom, er den kategorien ferdig for måneden.
@@ -17,7 +18,15 @@ Nedenfor: hvordan kontanter og digitale konvolutter fungerer, hva de er gode og 
 
 **Digitale konvolutter** fungerer best når nesten alt betales med kort, Vipps, AvtaleGiro eller nettbank, når to eller flere bruker penger fra samme budsjett, eller når du rett og slett ikke vil gå rundt med kontanter.
 
-Så, riktig eller galt: «konvoluttmetoden betyr at du må betale alt med kontanter»? **Galt.** Metoden handler om å gi hver krone en jobb før måneden starter, og stoppe når pengene til den jobben er brukt opp. Hvor pengene fysisk ligger, endrer ikke det.
+## Konvoluttmetoden er bare for kontanter: riktig eller galt?
+
+**Galt.** Metoden går ut på å gi hver krone en jobb før måneden starter, og stoppe når pengene til den jobben er brukt opp. Kontanter er én måte å gjøre det på, ikke et krav. Tre grunner:
+
+- **En konvolutt er en grense, ikke en ting.** «11 000 kroner til mat denne måneden» er samme regel på papir, i et regneark eller i en app.
+- **Et helt budsjett lar seg ikke betale kontant.** Husleie, abonnementer og netthandel går via AvtaleGiro, eFaktura eller kort, og de trenger også en konvolutt.
+- **Du trenger ikke sedler for å stoppe.** Når konvolutten står på null, stopper du, eller du flytter penger fra en annen med vilje.
+
+Metoden kommer riktignok fra tiden med papirkonvolutter, og kontanter bremser fortsatt best. Det kan være en grunn til å bruke dem på en kategori eller to, men ikke på hele budsjettet.
 
 ## Slik fungerer konvoluttmetoden med kontanter
 
@@ -25,8 +34,8 @@ På lønningsdagen tar du ut beløpet for hver kontantkategori, fordeler det i m
 
 Det kontanter er gode på:
 
-- **Du kjenner hvert kjøp.** Å gi fra seg sedler svir mer enn å holde kortet mot terminalen, og det alene stopper mange impulskjøp.
-- **Grensen er fysisk.** Du kan ikke bruke mer enn det som ligger i en tom konvolutt.
+- **Du merker hvert kjøp.** Å gi fra seg sedler svir mer enn å holde kortet mot terminalen, og det alene stopper mange impulskjøp.
+- **Grensen er fysisk.** Er konvolutten tom, er det ikke mer å bruke.
 - **Ingenting å føre.** Konvolutten er regnskapet: det som er igjen i den, er det som er igjen.
 
 Ulempene med kontantkonvolutter:
@@ -64,9 +73,28 @@ Svakheten: **kortet stopper deg ikke.** En digital konvolutt virker bare hvis du
 
 Du trenger ikke velge ett system for alt. En vanlig løsning: hele budsjettet føres som digitale konvolutter, og du tar bare ut kontanter til én til tre kategorier der du ofte bommer — gjerne mat, kos og uteliv eller lommepenger. Faste utgifter som husleie og strøm blir på AvtaleGiro; kontanter gjør ingen forskjell der.
 
-Har dere ikke lyst til å bruke kontanter i det hele tatt, kan dere få samme effekt ved å overføre matpengene til et eget kort på lønningsdagen. Det viktige er at pengene til den kategorien er skilt ut.
+Har du ikke lyst til å bruke kontanter i det hele tatt, kan du få samme effekt ved å overføre matpengene til et eget kort på lønningsdagen. Det viktige er at pengene til den kategorien er skilt ut.
 
 Trikset ved kontanter: regn pengene du tar ut som allerede brukt. Før uttaket på konvolutten idet du står ved minibanken, så slipper du å føre hvert kontantkjøp — det som er igjen i lommeboka, er det som er igjen i konvolutten.
+
+## Slik setter du opp digitale konvolutter i 5 steg
+
+1. **Bruk det du allerede har.** Har du papirkonvolutter, tar du med deg de samme navnene og beløpene. Starter du fra null, ser du på forrige måneds utgifter og velger seks til ti kategorier.
+2. **Fordel alt på lønningsdagen.** Grensene skal til sammen bli like mye som du får utbetalt, med sparing og årlige utgifter inkludert. Se hvordan i guiden om å [fordele lønnen](/nb/blog/fordele-lonn/).
+3. **Bestem hva som skjer med sedlene som er igjen.** Bruk opp de gamle konvoluttene først, eller sett pengene inn på konto og legg dem til grensen for riktig konvolutt den første måneden.
+4. **Før utgiften i kassa, ikke på søndag.** Det tar noen sekunder, og alle som bruker av konvolutten, må gjøre det.
+5. **Sjekk mot nettbanken én gang i uka.** Fem minutter holder for å få med det som ble glemt.
+
+Slik ser én digital konvolutt ut, her «Barnehage og barn» med en grense på 4 300 kroner:
+
+| Kjøp | Brukt | Igjen |
+|---|---|---|
+| Starten av måneden | 0 kr | 4 300 kr |
+| Barnehage | 1 200 kr | 3 100 kr |
+| Vinterdress | 1 300 kr | 1 800 kr |
+| Bursdagsgave til en venn | 250 kr | 1 550 kr |
+
+Det er kolonnen til høyre du skal se på før du betaler. Koster skiutstyret 1 900 kroner, ser du at 1 550 ikke holder, og kan bestemme med en gang hvor de siste 350 skal komme fra. Vil du få føringen inn som en vane, les om å få [oversikt over utgiftene](/nb/blog/oversikt-over-utgifter/).
 
 ## Et regneeksempel: én måned, to systemer
 
@@ -92,17 +120,13 @@ Bare 16 000 av de 64 000 kronene går som kontanter — mat, kos og uteliv og lo
 
 ## Digitale konvolutter i Bill Tracker
 
-[Bill Tracker](/) er laget for digitale konvolutter du fører selv. Hver konvolutt får navn, ikon, farge og månedsbudsjett, og måneden kan starte på lønningsdagen. Å føre en utgift er beløp på et stort talltastatur, konvolutt, lagre — også uten nett; med Siri kan du føre en utgift uten å åpne appen. Fordi appen aldri kobles til banken, føres kortkjøp og kontantkjøp på samme måte, og det gjør mellomløsningen enkel: før uttaket på Mat-konvolutten, så viser den riktig beløp igjen.
+[Bill Tracker](/nb/) er laget for digitale konvolutter du fører selv. Hver konvolutt får navn, ikon, farge og månedsbudsjett, og måneden kan starte på lønningsdagen. Å føre en utgift er beløp på et stort talltastatur, konvolutt, lagre — også uten nett; med Siri kan du føre en utgift uten å åpne appen. Fordi appen aldri kobles til banken, føres kortkjøp og kontantkjøp på samme måte, og det gjør mellomløsningen enkel: før uttaket på Mat-konvolutten, så viser den riktig beløp igjen.
 
 Husleie, lønn og andre faste beløp kan gjentas hver måned, så du taster bare de daglige utgiftene. Fører dere budsjett som par eller familie, inviterer du de andre til et felles område med en lenke: alle fører i de samme konvoluttene, ser de samme tallene, og innsikten viser hvem som brukte hva. Gratisversjonen har ett område for opptil to personer med opptil 10 konvolutter — nok til eksempelet over; Premium fjerner disse grensene.
 
 Les videre: [fordeler og ulemper med konvoluttmetoden](/nb/blog/konvoluttmetoden-fordeler-og-ulemper/), en [startliste med kategorier i konvoluttbudsjettet](/nb/blog/konvoluttbudsjett-kategorier/) og hva en [konvoluttbudsjett-app](/nb/konvoluttbudsjett-app/) gjør på iPhone.
 
 ## Ofte stilte spørsmål
-
-### Må konvoluttmetoden gjøres med kontanter?
-
-Nei. Metoden går ut på at hver kategori får en fast månedsgrense, og at du stopper når den er brukt opp. Konvoluttene kan være papirkonvolutter med sedler, rader i et Excel-ark eller konvolutter i en app mens du betaler med kort.
 
 ### Hva er en ulempe med kontantkonvolutter?
 
@@ -119,3 +143,11 @@ Det bestemmer du. Mange flytter restene til sparing eller til konvolutten for å
 ### Er kontantkonvolutter lurt for nybegynnere?
 
 Det er en fin måte å kjenne på metoden i en måned eller to, særlig for én problemkategori. De fleste beholder deretter kontanter for én eller to konvolutter — eller dropper dem helt — og fører resten digitalt, fordi regninger og felles utgifter er lettere å holde oversikt over sånn.
+
+### Fungerer konvoluttmetoden med kredittkort?
+
+Ja, hvis du fører kjøpet den dagen du handler, og ikke når kredittkortregningen kommer. Da går beløpet ut av konvolutten med en gang, og pengene til regningen er allerede satt av. Selve betalingen av regningen skal du ikke føre som en ny utgift, for da teller du den to ganger.
+
+### Konvoluttmetoden eller budsjettapp: hva passer best i hverdagen?
+
+Du kan bruke begge deler, for det ene er en metode og det andre er stedet du fører den. Betaler du nesten alt med kort, er digitale konvolutter minst jobb. Er det én kategori som alltid sprekker, kan du prøve kontanter bare der.
