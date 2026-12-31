@@ -2,10 +2,10 @@
 title: A borítékos módszer előnyei és hátrányai: nektek való?
 description: A borítékos módszer előnyei és hátrányai: a legfőbb előny, a valódi hátrányok és a megoldásuk, kell-e hozzá készpénz, és egy teljes havi példa forintban.
 date: 2026-11-14
-updated: 2026-12-08
+updated: 2026-12-31
 key: envelope-budgeting-pros-cons
 cluster: envelope-budgeting-app
-keywords: borítékos módszer előnyei és hátrányai, borítékos módszer, borítékos költségvetés, borítékos módszer legnagyobb előnye, borítékos módszer hátrányai, borítékos módszer vagy kiadáskövetés, borítékrendszer, borítékos módszer példa
+keywords: borítékos módszer előnyei és hátrányai, borítékos módszer, borítékos költségvetés, borítékos módszer legnagyobb előnye, borítékos módszer hátrányai, borítékos módszer vagy kiadáskövetés, borítékrendszer, borítékos módszer példa, borítékos módszer előnyei
 ---
 
 A borítékos módszer legnagyobb előnye, hogy *vásárlás előtt* megmondja, belefér-e valami a keretbe, és nem utólag. A legnagyobb hátránya, hogy kell hozzá egy este a beállításhoz, és rá kell szokni, hogy minden kiadást rögzítsetek. Jól illik azokhoz a háztartásokhoz, amelyek néhány kategóriában rendszeresen túlköltekeznek, vagy közös pénzből élnek. Kevésbé hasznos annak, akinek szinte minden kiadása fix számla.
@@ -17,6 +17,18 @@ Az alábbiakban: hogyan működik a módszer, az előnyök és hátrányok őszi
 A borítékos módszer legnagyobb előnye, hogy *még költés előtt* látod, mennyi maradt egy kategóriában — amikor a döntésen még lehet változtatni. Ha az étterem boríték péntek este 4 000 Ft-ot mutat, tudod, hogy egy 10 000 forintos vacsora nem fér bele. Nem kell hozzá táblázat, és nem kell a hónap végéig várni.
 
 Szorosan mögötte jön még három: a túlköltés a hónap közepén kiderül, nem utólag; mindenki, aki ugyanabból a pénzből költ, ugyanazokat a számokat látja; és az éves számlákra már félre van téve a pénz, mire megérkeznek. Az egyes előnyöket lejjebb részletezzük.
+
+## A borítékos módszer előnyei és hátrányai dióhéjban
+
+| Előnyök | Hátrányok |
+|---|---|
+| Költés előtt látod, mennyi maradt | A beállítás egy estét igényel |
+| A túlköltés már a hónap közepén kiderül | Minden kiadást rögzíteni kell |
+| Könnyű elmagyarázni, ezért pároknak és családoknak is jó | A készpénzes boríték a mindennapokban nehézkes |
+| Bűntudat nélkül költhetsz a saját borítékodból | A fix kategóriák merevnek tűnhetnek |
+| Az éves számlákra már félre van téve a pénz | Változó jövedelemnél több figyelem kell |
+
+Mindegyik hátrányra van megoldás, ezeket lejjebb, a hátrányoknál találod. Hogy nálatok az előnyök nyomnak-e többet, azt egy próbahónap mutatja meg a legjobban — erről a cikk vége felé olvashatsz.
 
 ## Hogyan működik a borítékos módszer?
 
@@ -36,7 +48,7 @@ Régen fizetésnapon tényleg papírborítékokba tették a készpénzt. Ma a bo
 
 **5. Az időszakos kiadások nem okoznak pánikot.** Ha az „éves kiadások” borítékba minden hónapban kerül pénz, a kötelező biztosítás vagy a nyaralás már ki van fizetve, mire esedékes.
 
-## Hátrányok — és hogyan kerüld meg őket
+## A borítékos módszer hátrányai — és hogyan kerüld meg őket
 
 **1. A beállítás egy estét igényel.** Kellenek a múlt havi számlakivonatok, egy kategórialista és őszinte számok. *Megoldás:* kezdjetek 6–10 borítékkal a valós költéseitek alapján, ne a vágyott számokból.
 
@@ -99,6 +111,17 @@ A [Bill Tracker](/hu/) pont erre a módszerre épül. Borítékokat hozol létre
 
 Ha párban állítjátok be, olvasd el a [borítékos költségvetés pároknak](/hu/blog/boritekos-koltsegvetes-paroknak/) útmutatót; gyerekes családnak pedig a [családi költségvetés készítése](/hu/blog/csaladi-koltsegvetes-keszitese/) cikk mutat be egy teljes tervet.
 
+## Próbáld ki a borítékos módszert egy hónapig
+
+Nem egy lista alapján kell eldönteni. Egy hónap elég ahhoz, hogy kiderüljön, beválik-e nálatok:
+
+1. **Válaszd ki azt a három kategóriát, ahol a leggyakrabban elszalad a költés** — ez többnyire az élelmiszer, az étterem és az „egyéb”. A fix számlákat egyelőre hagyd ki.
+2. **Mindegyiknek adj keretet a múlt havi valós költés alapján**, ne a vágyott számokból. Kezdő listát a [borítékos módszer kategóriái](/hu/blog/boritekos-modszer-kategoriak/) cikkben találsz.
+3. **Kezdd fizetésnapon, és ebben a három kategóriában minden kiadást rögzíts** azonnal, amikor fizetsz. A többi pénz elosztásában [a fizetés beosztásáról](/hu/blog/fizetes-beosztasa/) szóló útmutató segít.
+4. **Nézd át félidőben és a következő fizetésnap előtti utolsó napon.** Megváltoztatott-e akár egyetlen döntést is az, hogy láttad, mennyi maradt? Ha igen, a következő hónapban vedd be a többi kategóriát is. Ha a rögzítés csak nyűg volt, és semmin nem változtatott, lehet, hogy a sima kiadáskövetés jobban illik hozzád.
+
+Ha papír helyett inkább iPhone-on próbálnád ki, a [borítékos módszerhez készült app](/hu/boritekos-modszer-app/) oldalán megnézheted, hogyan néznek ki a borítékok a Bill Trackerben.
+
 ## Gyakori kérdések
 
 ### Tényleg működik a borítékos módszer?
@@ -124,3 +147,11 @@ A rögzítés. A borítékok csak akkor mutatják a valóságot, ha minden kiad�
 ### Csak készpénzzel és papírborítékkal működik a borítékos módszer?
 
 Nem. A borítékok kategóriánkénti keretek, és ugyanúgy működnek füzetben, táblázatban vagy appban, miközben kártyával vagy átutalással fizetsz. A készpénz csak az egyik módja a keret betartásának, nem a módszer feltétele.
+
+### Kezdőknek is való a borítékos módszer?
+
+Igen. Az egyik legkönnyebben elkezdhető módszer, mert egyetlen szabálya van: kategóriánként egy keret, és költés előtt egy pillantás arra, mennyi maradt. Kezdd a próbahónap három borítékjával, és bővítsd hat-tízre, amikor a rögzítés már szokássá vált.
+
+### Röviden mik a borítékos módszer előnyei és hátrányai?
+
+Előnyök: költés előtt látod, mennyi maradt, a túlköltés a hónap közepén kiderül, a közös pénzt könnyű elmagyarázni, és az éves számlákra előre félre van téve a pénz. Hátrányok: egy estényi beállítás, minden kiadás rögzítése, és több figyelem, ha változó a jövedelmed.
